@@ -1,7 +1,7 @@
 {
   "name": "dynamics-web-api-wiki",
   "version": "1.0.0",
-  "description": "",
+  "description": "wiki",
   "main": "index.js",
   "dependencies": {
     "jsdoc-to-markdown": "^3.0.2"

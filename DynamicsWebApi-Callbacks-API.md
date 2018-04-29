@@ -45,6 +45,7 @@ Microsoft Dynamics CRM Web API helper library written in JavaScript.It is compa
     * [.utility](#DynamicsWebApi+utility)
         * [.getCollectionName](#DynamicsWebApi+utility.getCollectionName) ⇒ <code>string</code>
     * [.setConfig(config)](#DynamicsWebApi+setConfig)
+    * [.createRequest(request, successCallback, errorCallback)](#DynamicsWebApi+createRequest)
     * [.create(object, collection, successCallback, errorCallback, [prefer], [select])](#DynamicsWebApi+create)
     * [.updateRequest(request, successCallback, errorCallback)](#DynamicsWebApi+updateRequest)
     * [.update(key, collection, object, successCallback, errorCallback, [prefer], [select])](#DynamicsWebApi+update)
@@ -66,8 +67,16 @@ Microsoft Dynamics CRM Web API helper library written in JavaScript.It is compa
     * [.disassociateSingleValued(collection, key, singleValuedNavigationPropertyName, successCallback, errorCallback, [impersonateUserId])](#DynamicsWebApi+disassociateSingleValued)
     * [.executeUnboundFunction(functionName, [parameters], successCallback, errorCallback, [impersonateUserId])](#DynamicsWebApi+executeUnboundFunction)
     * [.executeBoundFunction(id, collection, functionName, successCallback, errorCallback, [parameters], [impersonateUserId])](#DynamicsWebApi+executeBoundFunction)
-    * [.executeUnboundAction(actionName, requestObject, successCallback, errorCallback, [impersonateUserId])](#DynamicsWebApi+executeUnboundAction)
-    * [.executeBoundAction(id, collection, actionName, requestObject, successCallback, errorCallback, [impersonateUserId])](#DynamicsWebApi+executeBoundAction)
+    * [.executeUnboundAction(actionName, [requestObject], successCallback, errorCallback, [impersonateUserId])](#DynamicsWebApi+executeUnboundAction)
+    * [.executeBoundAction(id, collection, actionName, [requestObject], successCallback, errorCallback, [impersonateUserId])](#DynamicsWebApi+executeBoundAction)
+    * [.createEntity(entityDefinition, successCallback, errorCallback)](#DynamicsWebApi+createEntity)
+    * [.updateEntity(entityDefinition, successCallback, errorCallback, [mergeLabels])](#DynamicsWebApi+updateEntity)
+    * [.retrieveEntity(entityKey, successCallback, errorCallback, [select], [expand])](#DynamicsWebApi+retrieveEntity)
+    * [.retrieveEntities(successCallback, errorCallback, [select], [filter])](#DynamicsWebApi+retrieveEntities)
+    * [.createAttribute(entityKey, attributeDefinition, successCallback, errorCallback)](#DynamicsWebApi+createAttribute)
+    * [.updateAttribute(entityKey, attributeDefinition, successCallback, errorCallback, [attributeType], [mergeLabels])](#DynamicsWebApi+updateAttribute)
+    * [.retrieveAttributes(entityKey, successCallback, errorCallback, [attributeType], [select], [filter], [expand])](#DynamicsWebApi+retrieveAttributes)
+    * [.retrieveAttribute(entityKey, attributeKey, successCallback, errorCallback, [attributeType], [select], [expand])](#DynamicsWebApi+retrieveAttribute)
     * [.initializeInstance([config])](#DynamicsWebApi+initializeInstance) ⇒ [<code>DynamicsWebApi</code>](#DynamicsWebApi)
 
 <a name="new_DynamicsWebApi_new"></a>
@@ -80,6 +89,18 @@ Constructor.
 | --- | --- | --- |
 | [config] | [<code>DWAConfig</code>](#DWAConfig) | configuration object |
 
+**Example**  
+```js
+//Empty constructor (will work only inside CRM/D365)var dynamicsWebApi = new DynamicsWebApi();
+```
+**Example**  
+```js
+//Constructor with a configuration parameter (only for CRM/D365)var dynamicsWebApi = new DynamicsWebApi({ webApiVersion: '9.0' });
+```
+**Example**  
+```js
+//Constructor with a configuration parameter for CRM/D365 and Node.jsvar dynamicsWebApi = new DynamicsWebApi({   webApiUrl: 'https:/myorg.api.crm.dynamics.com/api/data/v9.0/',   includeAnnotations: 'OData.Community.Display.V1.FormattedValue'});
+```
 <a name="DynamicsWebApi+retrieveMultipleRequest"></a>
 
 ### dynamicsWebApi.retrieveMultipleRequest
@@ -191,6 +212,27 @@ Sets the configuration parameters for DynamicsWebApi helper.
 | --- | --- | --- |
 | config | [<code>DWAConfig</code>](#DWAConfig) | configuration object |
 
+**Example**  
+```js
+dynamicsWebApi.setConfig({ webApiVersion: '9.0' });
+```
+<a name="DynamicsWebApi+createRequest"></a>
+
+### dynamicsWebApi.createRequest(request, successCallback, errorCallback)
+Sends an asynchronous request to create a new record.
+
+**Kind**: instance method of [<code>DynamicsWebApi</code>](#DynamicsWebApi)  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| request | [<code>DWARequest</code>](#DWARequest) | An object that represents all possible options for a current request. |
+| successCallback | <code>function</code> | The function that will be passed through and be called by a successful response. |
+| errorCallback | <code>function</code> | The function that will be passed through and be called by a failed response. |
+
+**Example**  
+```js
+var lead = {   subject: "Test WebAPI",   firstname: "Test",   lastname: "WebAPI",   jobtitle: "Title"};var request = {   entity: lead,   collection: "leads",   returnRepresentation: true}dynamicsWebApi.createRequest(request, function (response) {}, function (error) {});
+```
 <a name="DynamicsWebApi+create"></a>
 
 ### dynamicsWebApi.create(object, collection, successCallback, errorCallback, [prefer], [select])
@@ -207,6 +249,10 @@ Sends an asynchronous request to create a new record.
 | [prefer] | <code>string</code> \| <code>Array</code> | Sets a Prefer header value. For example: ['retrun=representation', 'odata.include-annotations="*"']. |
 | [select] | <code>Array</code> | An Array representing the $select Query Option to control which attributes will be returned. |
 
+**Example**  
+```js
+var lead = {   subject: "Test WebAPI",   firstname: "Test",   lastname: "WebAPI",   jobtitle: "Title"};dynamicsWebApi.create(lead, "leads", function (id) {}, function (error) {});
+```
 <a name="DynamicsWebApi+updateRequest"></a>
 
 ### dynamicsWebApi.updateRequest(request, successCallback, errorCallback)
@@ -517,7 +563,7 @@ Executes a bound function
 
 <a name="DynamicsWebApi+executeUnboundAction"></a>
 
-### dynamicsWebApi.executeUnboundAction(actionName, requestObject, successCallback, errorCallback, [impersonateUserId])
+### dynamicsWebApi.executeUnboundAction(actionName, [requestObject], successCallback, errorCallback, [impersonateUserId])
 Executes an unbound Web API action (not bound to a particular entity record)
 
 **Kind**: instance method of [<code>DynamicsWebApi</code>](#DynamicsWebApi)  
@@ -525,14 +571,14 @@ Executes an unbound Web API action (not bound to a particular entity record)
 | Param | Type | Description |
 | --- | --- | --- |
 | actionName | <code>string</code> | The name of the Web API action. |
-| requestObject | <code>Object</code> | Action request body object. |
+| [requestObject] | <code>Object</code> | Action request body object. |
 | successCallback | <code>function</code> | The function that will be passed through and be called by a successful response. |
 | errorCallback | <code>function</code> | The function that will be passed through and be called by a failed response. |
 | [impersonateUserId] | <code>string</code> | A String representing the GUID value for the Dynamics 365 system user id. Impersonates the user. |
 
 <a name="DynamicsWebApi+executeBoundAction"></a>
 
-### dynamicsWebApi.executeBoundAction(id, collection, actionName, requestObject, successCallback, errorCallback, [impersonateUserId])
+### dynamicsWebApi.executeBoundAction(id, collection, actionName, [requestObject], successCallback, errorCallback, [impersonateUserId])
 Executes a bound Web API action (bound to a particular entity record)
 
 **Kind**: instance method of [<code>DynamicsWebApi</code>](#DynamicsWebApi)  
@@ -542,10 +588,130 @@ Executes a bound Web API action (bound to a particular entity record)
 | id | <code>string</code> | A String representing the GUID value for the record. |
 | collection | <code>string</code> | The name of the Entity Collection or Entity Logical name. |
 | actionName | <code>string</code> | The name of the Web API action. |
-| requestObject | <code>Object</code> | Action request body object. |
+| [requestObject] | <code>Object</code> | Action request body object. |
 | successCallback | <code>function</code> | The function that will be passed through and be called by a successful response. |
 | errorCallback | <code>function</code> | The function that will be passed through and be called by a failed response. |
 | [impersonateUserId] | <code>string</code> | A String representing the GUID value for the Dynamics 365 system user id. Impersonates the user. |
+
+<a name="DynamicsWebApi+createEntity"></a>
+
+### dynamicsWebApi.createEntity(entityDefinition, successCallback, errorCallback)
+Sends an asynchronous request to create an entity definition.
+
+**Kind**: instance method of [<code>DynamicsWebApi</code>](#DynamicsWebApi)  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| entityDefinition | <code>string</code> | Entity Definition. |
+| successCallback | <code>function</code> | The function that will be passed through and be called by a successful response. |
+| errorCallback | <code>function</code> | The function that will be passed through and be called by a failed response. |
+
+<a name="DynamicsWebApi+updateEntity"></a>
+
+### dynamicsWebApi.updateEntity(entityDefinition, successCallback, errorCallback, [mergeLabels])
+Sends an asynchronous request to update an entity definition.
+
+**Kind**: instance method of [<code>DynamicsWebApi</code>](#DynamicsWebApi)  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| entityDefinition | <code>string</code> | Entity Definition. |
+| successCallback | <code>function</code> | The function that will be passed through and be called by a successful response. |
+| errorCallback | <code>function</code> | The function that will be passed through and be called by a failed response. |
+| [mergeLabels] | <code>boolean</code> | Sets MSCRM.MergeLabels header that controls whether to overwrite the existing labels or merge your new label with any existing language labels. Default value is false. |
+
+<a name="DynamicsWebApi+retrieveEntity"></a>
+
+### dynamicsWebApi.retrieveEntity(entityKey, successCallback, errorCallback, [select], [expand])
+Sends an asynchronous request to retrieve a specific entity definition.
+
+**Kind**: instance method of [<code>DynamicsWebApi</code>](#DynamicsWebApi)  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| entityKey | <code>string</code> | The Entity MetadataId or Alternate Key (such as LogicalName). |
+| successCallback | <code>function</code> | The function that will be passed through and be called by a successful response. |
+| errorCallback | <code>function</code> | The function that will be passed through and be called by a failed response. |
+| [select] | <code>Array</code> | Use the $select system query option to limit the properties returned. |
+| [expand] | <code>string</code> \| <code>Array</code> | A String or Array of Expand Objects representing the $expand Query Option value to control which related records need to be returned. |
+
+<a name="DynamicsWebApi+retrieveEntities"></a>
+
+### dynamicsWebApi.retrieveEntities(successCallback, errorCallback, [select], [filter])
+Sends an asynchronous request to retrieve entity definitions.
+
+**Kind**: instance method of [<code>DynamicsWebApi</code>](#DynamicsWebApi)  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| successCallback | <code>function</code> | The function that will be passed through and be called by a successful response. |
+| errorCallback | <code>function</code> | The function that will be passed through and be called by a failed response. |
+| [select] | <code>Array</code> | Use the $select system query option to limit the properties returned. |
+| [filter] | <code>string</code> | Use the $filter system query option to set criteria for which entity definitions will be returned. |
+
+<a name="DynamicsWebApi+createAttribute"></a>
+
+### dynamicsWebApi.createAttribute(entityKey, attributeDefinition, successCallback, errorCallback)
+Sends an asynchronous request to create an attribute.
+
+**Kind**: instance method of [<code>DynamicsWebApi</code>](#DynamicsWebApi)  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| entityKey | <code>string</code> | The Entity MetadataId or Alternate Key (such as LogicalName). |
+| attributeDefinition | <code>Object</code> | Object that describes the attribute. |
+| successCallback | <code>function</code> | The function that will be passed through and be called by a successful response. |
+| errorCallback | <code>function</code> | The function that will be passed through and be called by a failed response. |
+
+<a name="DynamicsWebApi+updateAttribute"></a>
+
+### dynamicsWebApi.updateAttribute(entityKey, attributeDefinition, successCallback, errorCallback, [attributeType], [mergeLabels])
+Sends an asynchronous request to update an attribute.
+
+**Kind**: instance method of [<code>DynamicsWebApi</code>](#DynamicsWebApi)  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| entityKey | <code>string</code> | The Entity MetadataId or Alternate Key (such as LogicalName). |
+| attributeDefinition | <code>Object</code> | Object that describes the attribute. |
+| successCallback | <code>function</code> | The function that will be passed through and be called by a successful response. |
+| errorCallback | <code>function</code> | The function that will be passed through and be called by a failed response. |
+| [attributeType] | <code>string</code> | Use this parameter to cast the Attribute to a specific type. |
+| [mergeLabels] | <code>boolean</code> | Sets MSCRM.MergeLabels header that controls whether to overwrite the existing labels or merge your new label with any existing language labels. Default value is false. |
+
+<a name="DynamicsWebApi+retrieveAttributes"></a>
+
+### dynamicsWebApi.retrieveAttributes(entityKey, successCallback, errorCallback, [attributeType], [select], [filter], [expand])
+Sends an asynchronous request to retrieve attribute metadata for a specified entity definition.
+
+**Kind**: instance method of [<code>DynamicsWebApi</code>](#DynamicsWebApi)  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| entityKey | <code>string</code> | The Entity MetadataId or Alternate Key (such as LogicalName). |
+| successCallback | <code>function</code> | The function that will be passed through and be called by a successful response. |
+| errorCallback | <code>function</code> | The function that will be passed through and be called by a failed response. |
+| [attributeType] | <code>string</code> | Use this parameter to cast the Attributes to a specific type. |
+| [select] | <code>Array</code> | Use the $select system query option to limit the properties returned. |
+| [filter] | <code>string</code> | Use the $filter system query option to set criteria for which attribute definitions will be returned. |
+| [expand] | <code>string</code> \| <code>Array</code> | A String or Array of Expand Objects representing the $expand Query Option value to control which related records need to be returned. |
+
+<a name="DynamicsWebApi+retrieveAttribute"></a>
+
+### dynamicsWebApi.retrieveAttribute(entityKey, attributeKey, successCallback, errorCallback, [attributeType], [select], [expand])
+Sends an asynchronous request to retrieve a specific attribute metadata for a specified entity definition.
+
+**Kind**: instance method of [<code>DynamicsWebApi</code>](#DynamicsWebApi)  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| entityKey | <code>string</code> | The Entity MetadataId or Alternate Key (such as LogicalName). |
+| attributeKey | <code>string</code> | The Attribute Metadata id. |
+| successCallback | <code>function</code> | The function that will be passed through and be called by a successful response. |
+| errorCallback | <code>function</code> | The function that will be passed through and be called by a failed response. |
+| [attributeType] | <code>string</code> | Use this parameter to cast the Attribute to a specific type. |
+| [select] | <code>Array</code> | Use the $select system query option to limit the properties returned. |
+| [expand] | <code>string</code> \| <code>Array</code> | A String or Array of Expand Objects representing the $expand Query Option value to control which related records need to be returned. |
 
 <a name="DynamicsWebApi+initializeInstance"></a>
 
@@ -605,7 +771,10 @@ Dynamics Web Api Request
 | entity | <code>Object</code> | A JavaScript object with properties corresponding to the logical name of entity attributes (exceptions are lookups and single-valued navigation properties). |
 | impersonate | <code>string</code> | Impersonates the user. A String representing the GUID value for the Dynamics 365 system user id. |
 | navigationProperty | <code>string</code> | A String representing the name of a single-valued navigation property. Useful when needed to retrieve information about a related record in a single request. |
+| navigationPropertyKey | <code>string</code> | v.1.4.3+ A String representing navigation property's Primary Key (GUID) or Alternate Key(s). (For example, to retrieve Attribute Metadata). |
+| metadataAttributeType | <code>string</code> | v.1.4.3+ Casts the AttributeMetadata to a specific type. (Used in requests to Attribute Metadata). |
 | noCache | <code>boolean</code> | If set to 'true', DynamicsWebApi adds a request header 'Cache-Control: no-cache'. Default value is 'false'. |
 | savedQuery | <code>string</code> | A String representing the GUID value of the saved query. |
 | userQuery | <code>string</code> | A String representing the GUID value of the user query. |
+| mergeLabels | <code>boolean</code> | If set to 'true', DynamicsWebApi adds a request header 'MSCRM.MergeLabels: true'. Default value is 'false' |
 
