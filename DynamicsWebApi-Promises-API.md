@@ -63,7 +63,7 @@ Microsoft Dynamics CRM Web API helper library written in JavaScript.It is compa
     * [.retrieveAll(collection, [select], [filter])](#DynamicsWebApi+retrieveAll) ⇒ <code>Promise</code>
     * [.associate(collection, primaryKey, relationshipName, relatedCollection, relatedKey, [impersonateUserId])](#DynamicsWebApi+associate) ⇒ <code>Promise</code>
     * [.disassociate(collection, primaryKey, relationshipName, relatedKey, [impersonateUserId])](#DynamicsWebApi+disassociate) ⇒ <code>Promise</code>
-    * [.associateSingleValued(collection, key, singleValuedNavigationPropertyName, relatedCollection, relatedId, [impersonateUserId])](#DynamicsWebApi+associateSingleValued) ⇒ <code>Promise</code>
+    * [.associateSingleValued(collection, key, singleValuedNavigationPropertyName, relatedCollection, relatedKey, [impersonateUserId])](#DynamicsWebApi+associateSingleValued) ⇒ <code>Promise</code>
     * [.disassociateSingleValued(collection, key, singleValuedNavigationPropertyName, [impersonateUserId])](#DynamicsWebApi+disassociateSingleValued) ⇒ <code>Promise</code>
     * [.executeUnboundFunction(functionName, [parameters], [impersonateUserId])](#DynamicsWebApi+executeUnboundFunction) ⇒ <code>Promise</code>
     * [.executeBoundFunction(id, collection, functionName, [parameters], [impersonateUserId])](#DynamicsWebApi+executeBoundFunction) ⇒ <code>Promise</code>
@@ -77,6 +77,16 @@ Microsoft Dynamics CRM Web API helper library written in JavaScript.It is compa
     * [.updateAttribute(entityKey, attributeDefinition, [attributeType], [mergeLabels])](#DynamicsWebApi+updateAttribute) ⇒ <code>Promise</code>
     * [.retrieveAttributes(entityKey, [attributeType], [select], [filter], [expand])](#DynamicsWebApi+retrieveAttributes) ⇒ <code>Promise</code>
     * [.retrieveAttribute(entityKey, attributeKey, [attributeType], [select], [expand])](#DynamicsWebApi+retrieveAttribute) ⇒ <code>Promise</code>
+    * [.createRelationship(relationshipDefinition)](#DynamicsWebApi+createRelationship) ⇒ <code>Promise</code>
+    * [.updateRelationship(relationshipDefinition, [relationshipType], [mergeLabels])](#DynamicsWebApi+updateRelationship) ⇒ <code>Promise</code>
+    * [.deleteRelationship(metadataId)](#DynamicsWebApi+deleteRelationship) ⇒ <code>Promise</code>
+    * [.retrieveRelationships([relationshipType], [select], [filter])](#DynamicsWebApi+retrieveRelationships) ⇒ <code>Promise</code>
+    * [.retrieveRelationship(metadataId, [relationshipType], [select])](#DynamicsWebApi+retrieveRelationship) ⇒ <code>Promise</code>
+    * [.createGlobalOptionSet(globalOptionSetDefinition)](#DynamicsWebApi+createGlobalOptionSet) ⇒ <code>Promise</code>
+    * [.updateGlobalOptionSet(globalOptionSetDefinition, [mergeLabels])](#DynamicsWebApi+updateGlobalOptionSet) ⇒ <code>Promise</code>
+    * [.deleteGlobalOptionSet(globalOptionSetKey)](#DynamicsWebApi+deleteGlobalOptionSet) ⇒ <code>Promise</code>
+    * [.retrieveGlobalOptionSet(globalOptionSetKey, [castType], [select])](#DynamicsWebApi+retrieveGlobalOptionSet) ⇒ <code>Promise</code>
+    * [.retrieveGlobalOptionSets([castType], [select])](#DynamicsWebApi+retrieveGlobalOptionSets) ⇒ <code>Promise</code>
     * [.initializeInstance([config])](#DynamicsWebApi+initializeInstance) ⇒ [<code>DynamicsWebApi</code>](#DynamicsWebApi)
 
 <a name="new_DynamicsWebApi_new"></a>
@@ -107,6 +117,7 @@ Constructor.
 Sends an asynchronous request to retrieve records.
 
 **Kind**: instance property of [<code>DynamicsWebApi</code>](#DynamicsWebApi)  
+**Returns**: <code>Promise</code> - D365 Web Api result  
 
 | Param | Type | Description |
 | --- | --- | --- |
@@ -119,6 +130,7 @@ Sends an asynchronous request to retrieve records.
 Sends an asynchronous request to execute FetchXml to retrieve records. Returns: DWA.Types.FetchXmlResponse
 
 **Kind**: instance property of [<code>DynamicsWebApi</code>](#DynamicsWebApi)  
+**Returns**: <code>Promise</code> - D365 Web Api result  
 
 | Param | Type | Description |
 | --- | --- | --- |
@@ -135,6 +147,7 @@ Sends an asynchronous request to execute FetchXml to retrieve records. Returns: 
 Sends an asynchronous request to execute FetchXml to retrieve records. Returns: DWA.Types.FetchXmlResponse
 
 **Kind**: instance property of [<code>DynamicsWebApi</code>](#DynamicsWebApi)  
+**Returns**: <code>Promise</code> - D365 Web Api result  
 
 | Param | Type | Description |
 | --- | --- | --- |
@@ -151,6 +164,7 @@ Sends an asynchronous request to execute FetchXml to retrieve records. Returns: 
 Sends an asynchronous request to execute FetchXml to retrieve all records.
 
 **Kind**: instance property of [<code>DynamicsWebApi</code>](#DynamicsWebApi)  
+**Returns**: <code>Promise</code> - D365 Web Api result  
 
 | Param | Type | Description |
 | --- | --- | --- |
@@ -165,6 +179,7 @@ Sends an asynchronous request to execute FetchXml to retrieve all records.
 Sends an asynchronous request to execute FetchXml to retrieve all records.
 
 **Kind**: instance property of [<code>DynamicsWebApi</code>](#DynamicsWebApi)  
+**Returns**: <code>Promise</code> - D365 Web Api result  
 
 | Param | Type | Description |
 | --- | --- | --- |
@@ -212,6 +227,7 @@ dynamicsWebApi.setConfig({ webApiVersion: '9.0' });
 Sends an asynchronous request to create a new record.
 
 **Kind**: instance method of [<code>DynamicsWebApi</code>](#DynamicsWebApi)  
+**Returns**: <code>Promise</code> - D365 Web Api result  
 
 | Param | Type | Description |
 | --- | --- | --- |
@@ -227,6 +243,7 @@ var lead = {   subject: "Test WebAPI",   firstname: "Test",   lastname: "WebA
 Sends an asynchronous request to create a new record.
 
 **Kind**: instance method of [<code>DynamicsWebApi</code>](#DynamicsWebApi)  
+**Returns**: <code>Promise</code> - D365 Web Api result  
 
 | Param | Type | Description |
 | --- | --- | --- |
@@ -245,6 +262,7 @@ var lead = {   subject: "Test WebAPI",   firstname: "Test",   lastname: "WebA
 Sends an asynchronous request to retrieve a record.
 
 **Kind**: instance method of [<code>DynamicsWebApi</code>](#DynamicsWebApi)  
+**Returns**: <code>Promise</code> - D365 Web Api result  
 
 | Param | Type | Description |
 | --- | --- | --- |
@@ -260,6 +278,7 @@ var request = {   key: '7d577253-3ef0-4a0a-bb7f-8335c2596e70',   collection: "
 Sends an asynchronous request to retrieve a record.
 
 **Kind**: instance method of [<code>DynamicsWebApi</code>](#DynamicsWebApi)  
+**Returns**: <code>Promise</code> - D365 Web Api result  
 
 | Param | Type | Description |
 | --- | --- | --- |
@@ -274,6 +293,7 @@ Sends an asynchronous request to retrieve a record.
 Sends an asynchronous request to update a record.
 
 **Kind**: instance method of [<code>DynamicsWebApi</code>](#DynamicsWebApi)  
+**Returns**: <code>Promise</code> - D365 Web Api result  
 
 | Param | Type | Description |
 | --- | --- | --- |
@@ -285,6 +305,7 @@ Sends an asynchronous request to update a record.
 Sends an asynchronous request to update a record.
 
 **Kind**: instance method of [<code>DynamicsWebApi</code>](#DynamicsWebApi)  
+**Returns**: <code>Promise</code> - D365 Web Api result  
 
 | Param | Type | Description |
 | --- | --- | --- |
@@ -300,6 +321,7 @@ Sends an asynchronous request to update a record.
 Sends an asynchronous request to update a single value in the record.
 
 **Kind**: instance method of [<code>DynamicsWebApi</code>](#DynamicsWebApi)  
+**Returns**: <code>Promise</code> - D365 Web Api result  
 
 | Param | Type | Description |
 | --- | --- | --- |
@@ -315,6 +337,7 @@ Sends an asynchronous request to update a single value in the record.
 Sends an asynchronous request to delete a record.
 
 **Kind**: instance method of [<code>DynamicsWebApi</code>](#DynamicsWebApi)  
+**Returns**: <code>Promise</code> - D365 Web Api result  
 
 | Param | Type | Description |
 | --- | --- | --- |
@@ -326,6 +349,7 @@ Sends an asynchronous request to delete a record.
 Sends an asynchronous request to delete a record.
 
 **Kind**: instance method of [<code>DynamicsWebApi</code>](#DynamicsWebApi)  
+**Returns**: <code>Promise</code> - D365 Web Api result  
 
 | Param | Type | Description |
 | --- | --- | --- |
@@ -339,6 +363,7 @@ Sends an asynchronous request to delete a record.
 Sends an asynchronous request to upsert a record.
 
 **Kind**: instance method of [<code>DynamicsWebApi</code>](#DynamicsWebApi)  
+**Returns**: <code>Promise</code> - D365 Web Api result  
 
 | Param | Type | Description |
 | --- | --- | --- |
@@ -350,6 +375,7 @@ Sends an asynchronous request to upsert a record.
 Sends an asynchronous request to upsert a record.
 
 **Kind**: instance method of [<code>DynamicsWebApi</code>](#DynamicsWebApi)  
+**Returns**: <code>Promise</code> - D365 Web Api result  
 
 | Param | Type | Description |
 | --- | --- | --- |
@@ -365,6 +391,7 @@ Sends an asynchronous request to upsert a record.
 Sends an asynchronous request to retrieve all records.
 
 **Kind**: instance method of [<code>DynamicsWebApi</code>](#DynamicsWebApi)  
+**Returns**: <code>Promise</code> - D365 Web Api result  
 
 | Param | Type | Description |
 | --- | --- | --- |
@@ -376,6 +403,7 @@ Sends an asynchronous request to retrieve all records.
 Sends an asynchronous request to count records. IMPORTANT! The count value does not represent the total number of entities in the system. It is limited by the maximum number of entities that can be returned. Returns: Number
 
 **Kind**: instance method of [<code>DynamicsWebApi</code>](#DynamicsWebApi)  
+**Returns**: <code>Promise</code> - D365 Web Api result  
 
 | Param | Type | Description |
 | --- | --- | --- |
@@ -388,6 +416,7 @@ Sends an asynchronous request to count records. IMPORTANT! The count value does 
 Sends an asynchronous request to count records. Returns: Number
 
 **Kind**: instance method of [<code>DynamicsWebApi</code>](#DynamicsWebApi)  
+**Returns**: <code>Promise</code> - D365 Web Api result  
 
 | Param | Type | Description |
 | --- | --- | --- |
@@ -401,6 +430,7 @@ Sends an asynchronous request to count records. Returns: Number
 Sends an asynchronous request to retrieve records.
 
 **Kind**: instance method of [<code>DynamicsWebApi</code>](#DynamicsWebApi)  
+**Returns**: <code>Promise</code> - D365 Web Api result  
 
 | Param | Type | Description |
 | --- | --- | --- |
@@ -415,6 +445,7 @@ Sends an asynchronous request to retrieve records.
 Sends an asynchronous request to retrieve all records.
 
 **Kind**: instance method of [<code>DynamicsWebApi</code>](#DynamicsWebApi)  
+**Returns**: <code>Promise</code> - D365 Web Api result  
 
 | Param | Type | Description |
 | --- | --- | --- |
@@ -428,6 +459,7 @@ Sends an asynchronous request to retrieve all records.
 Associate for a collection-valued navigation property. (1:N or N:N)
 
 **Kind**: instance method of [<code>DynamicsWebApi</code>](#DynamicsWebApi)  
+**Returns**: <code>Promise</code> - D365 Web Api result  
 
 | Param | Type | Description |
 | --- | --- | --- |
@@ -444,6 +476,7 @@ Associate for a collection-valued navigation property. (1:N or N:N)
 Disassociate for a collection-valued navigation property.
 
 **Kind**: instance method of [<code>DynamicsWebApi</code>](#DynamicsWebApi)  
+**Returns**: <code>Promise</code> - D365 Web Api result  
 
 | Param | Type | Description |
 | --- | --- | --- |
@@ -455,10 +488,11 @@ Disassociate for a collection-valued navigation property.
 
 <a name="DynamicsWebApi+associateSingleValued"></a>
 
-### dynamicsWebApi.associateSingleValued(collection, key, singleValuedNavigationPropertyName, relatedCollection, relatedId, [impersonateUserId]) ⇒ <code>Promise</code>
+### dynamicsWebApi.associateSingleValued(collection, key, singleValuedNavigationPropertyName, relatedCollection, relatedKey, [impersonateUserId]) ⇒ <code>Promise</code>
 Associate for a single-valued navigation property. (1:N)
 
 **Kind**: instance method of [<code>DynamicsWebApi</code>](#DynamicsWebApi)  
+**Returns**: <code>Promise</code> - D365 Web Api result  
 
 | Param | Type | Description |
 | --- | --- | --- |
@@ -466,7 +500,7 @@ Associate for a single-valued navigation property. (1:N)
 | key | <code>string</code> | Entity record Id that contains an attribute. |
 | singleValuedNavigationPropertyName | <code>string</code> | Single-valued navigation property name (usually it's a Schema Name of the lookup attribute). |
 | relatedCollection | <code>string</code> | Related collection name that the lookup (attribute) points to. |
-| relatedId | <code>string</code> | Related entity record id that needs to be associated. |
+| relatedKey | <code>string</code> | Related entity record id that needs to be associated. |
 | [impersonateUserId] | <code>string</code> | A String representing the GUID value for the Dynamics 365 system user id. Impersonates the user. |
 
 <a name="DynamicsWebApi+disassociateSingleValued"></a>
@@ -475,6 +509,7 @@ Associate for a single-valued navigation property. (1:N)
 Removes a reference to an entity for a single-valued navigation property. (1:N)
 
 **Kind**: instance method of [<code>DynamicsWebApi</code>](#DynamicsWebApi)  
+**Returns**: <code>Promise</code> - D365 Web Api result  
 
 | Param | Type | Description |
 | --- | --- | --- |
@@ -489,6 +524,7 @@ Removes a reference to an entity for a single-valued navigation property. (1:N)
 Executes an unbound function (not bound to a particular entity record)
 
 **Kind**: instance method of [<code>DynamicsWebApi</code>](#DynamicsWebApi)  
+**Returns**: <code>Promise</code> - D365 Web Api result  
 
 | Param | Type | Description |
 | --- | --- | --- |
@@ -502,6 +538,7 @@ Executes an unbound function (not bound to a particular entity record)
 Executes a bound function
 
 **Kind**: instance method of [<code>DynamicsWebApi</code>](#DynamicsWebApi)  
+**Returns**: <code>Promise</code> - D365 Web Api result  
 
 | Param | Type | Description |
 | --- | --- | --- |
@@ -517,6 +554,7 @@ Executes a bound function
 Executes an unbound Web API action (not bound to a particular entity record)
 
 **Kind**: instance method of [<code>DynamicsWebApi</code>](#DynamicsWebApi)  
+**Returns**: <code>Promise</code> - D365 Web Api result  
 
 | Param | Type | Description |
 | --- | --- | --- |
@@ -530,6 +568,7 @@ Executes an unbound Web API action (not bound to a particular entity record)
 Executes a bound Web API action (bound to a particular entity record)
 
 **Kind**: instance method of [<code>DynamicsWebApi</code>](#DynamicsWebApi)  
+**Returns**: <code>Promise</code> - D365 Web Api result  
 
 | Param | Type | Description |
 | --- | --- | --- |
@@ -545,6 +584,7 @@ Executes a bound Web API action (bound to a particular entity record)
 Sends an asynchronous request to create an entity definition.
 
 **Kind**: instance method of [<code>DynamicsWebApi</code>](#DynamicsWebApi)  
+**Returns**: <code>Promise</code> - D365 Web Api result  
 
 | Param | Type | Description |
 | --- | --- | --- |
@@ -556,6 +596,7 @@ Sends an asynchronous request to create an entity definition.
 Sends an asynchronous request to update an entity definition.
 
 **Kind**: instance method of [<code>DynamicsWebApi</code>](#DynamicsWebApi)  
+**Returns**: <code>Promise</code> - D365 Web Api result  
 
 | Param | Type | Description |
 | --- | --- | --- |
@@ -568,6 +609,7 @@ Sends an asynchronous request to update an entity definition.
 Sends an asynchronous request to retrieve a specific entity definition.
 
 **Kind**: instance method of [<code>DynamicsWebApi</code>](#DynamicsWebApi)  
+**Returns**: <code>Promise</code> - D365 Web Api result  
 
 | Param | Type | Description |
 | --- | --- | --- |
@@ -581,6 +623,7 @@ Sends an asynchronous request to retrieve a specific entity definition.
 Sends an asynchronous request to retrieve entity definitions.
 
 **Kind**: instance method of [<code>DynamicsWebApi</code>](#DynamicsWebApi)  
+**Returns**: <code>Promise</code> - D365 Web Api result  
 
 | Param | Type | Description |
 | --- | --- | --- |
@@ -593,6 +636,7 @@ Sends an asynchronous request to retrieve entity definitions.
 Sends an asynchronous request to create an attribute.
 
 **Kind**: instance method of [<code>DynamicsWebApi</code>](#DynamicsWebApi)  
+**Returns**: <code>Promise</code> - D365 Web Api result  
 
 | Param | Type | Description |
 | --- | --- | --- |
@@ -605,6 +649,7 @@ Sends an asynchronous request to create an attribute.
 Sends an asynchronous request to update an attribute.
 
 **Kind**: instance method of [<code>DynamicsWebApi</code>](#DynamicsWebApi)  
+**Returns**: <code>Promise</code> - D365 Web Api result  
 
 | Param | Type | Description |
 | --- | --- | --- |
@@ -619,6 +664,7 @@ Sends an asynchronous request to update an attribute.
 Sends an asynchronous request to retrieve attribute metadata for a specified entity definition.
 
 **Kind**: instance method of [<code>DynamicsWebApi</code>](#DynamicsWebApi)  
+**Returns**: <code>Promise</code> - D365 Web Api result  
 
 | Param | Type | Description |
 | --- | --- | --- |
@@ -634,6 +680,7 @@ Sends an asynchronous request to retrieve attribute metadata for a specified ent
 Sends an asynchronous request to retrieve a specific attribute metadata for a specified entity definition.
 
 **Kind**: instance method of [<code>DynamicsWebApi</code>](#DynamicsWebApi)  
+**Returns**: <code>Promise</code> - D365 Web Api result  
 
 | Param | Type | Description |
 | --- | --- | --- |
@@ -643,12 +690,143 @@ Sends an asynchronous request to retrieve a specific attribute metadata for a sp
 | [select] | <code>Array</code> | Use the $select system query option to limit the properties returned. |
 | [expand] | <code>string</code> \| <code>Array</code> | A String or Array of Expand Objects representing the $expand Query Option value to control which related records need to be returned. |
 
+<a name="DynamicsWebApi+createRelationship"></a>
+
+### dynamicsWebApi.createRelationship(relationshipDefinition) ⇒ <code>Promise</code>
+Sends an asynchronous request to create a relationship definition.
+
+**Kind**: instance method of [<code>DynamicsWebApi</code>](#DynamicsWebApi)  
+**Returns**: <code>Promise</code> - D365 Web Api result  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| relationshipDefinition | <code>string</code> | Relationship Definition. |
+
+<a name="DynamicsWebApi+updateRelationship"></a>
+
+### dynamicsWebApi.updateRelationship(relationshipDefinition, [relationshipType], [mergeLabels]) ⇒ <code>Promise</code>
+Sends an asynchronous request to update a relationship definition.
+
+**Kind**: instance method of [<code>DynamicsWebApi</code>](#DynamicsWebApi)  
+**Returns**: <code>Promise</code> - D365 Web Api result  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| relationshipDefinition | <code>string</code> | Relationship Definition. |
+| [relationshipType] | <code>string</code> | Use this parameter to cast the Relationship to a specific type. |
+| [mergeLabels] | <code>boolean</code> | Sets MSCRM.MergeLabels header that controls whether to overwrite the existing labels or merge your new label with any existing language labels. Default value is false. |
+
+<a name="DynamicsWebApi+deleteRelationship"></a>
+
+### dynamicsWebApi.deleteRelationship(metadataId) ⇒ <code>Promise</code>
+Sends an asynchronous request to delete a relationship definition.
+
+**Kind**: instance method of [<code>DynamicsWebApi</code>](#DynamicsWebApi)  
+**Returns**: <code>Promise</code> - D365 Web Api result  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| metadataId | <code>string</code> | A String representing the GUID value. |
+
+<a name="DynamicsWebApi+retrieveRelationships"></a>
+
+### dynamicsWebApi.retrieveRelationships([relationshipType], [select], [filter]) ⇒ <code>Promise</code>
+Sends an asynchronous request to retrieve relationship definitions.
+
+**Kind**: instance method of [<code>DynamicsWebApi</code>](#DynamicsWebApi)  
+**Returns**: <code>Promise</code> - D365 Web Api result  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| [relationshipType] | <code>string</code> | Use this parameter to cast a Relationship to a specific type: 1:M or M:M. |
+| [select] | <code>Array</code> | Use the $select system query option to limit the properties returned. |
+| [filter] | <code>string</code> | Use the $filter system query option to set criteria for which relationships will be returned. |
+
+<a name="DynamicsWebApi+retrieveRelationship"></a>
+
+### dynamicsWebApi.retrieveRelationship(metadataId, [relationshipType], [select]) ⇒ <code>Promise</code>
+Sends an asynchronous request to retrieve a specific relationship definition.
+
+**Kind**: instance method of [<code>DynamicsWebApi</code>](#DynamicsWebApi)  
+**Returns**: <code>Promise</code> - D365 Web Api result  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| metadataId | <code>string</code> | String representing the Metadata Id GUID. |
+| [relationshipType] | <code>string</code> | Use this parameter to cast a Relationship to a specific type: 1:M or M:M. |
+| [select] | <code>Array</code> | Use the $select system query option to limit the properties returned. |
+
+<a name="DynamicsWebApi+createGlobalOptionSet"></a>
+
+### dynamicsWebApi.createGlobalOptionSet(globalOptionSetDefinition) ⇒ <code>Promise</code>
+Sends an asynchronous request to create a Global Option Set definition
+
+**Kind**: instance method of [<code>DynamicsWebApi</code>](#DynamicsWebApi)  
+**Returns**: <code>Promise</code> - D365 Web Api result  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| globalOptionSetDefinition | <code>string</code> | Global Option Set Definition. |
+
+<a name="DynamicsWebApi+updateGlobalOptionSet"></a>
+
+### dynamicsWebApi.updateGlobalOptionSet(globalOptionSetDefinition, [mergeLabels]) ⇒ <code>Promise</code>
+Sends an asynchronous request to update a Global Option Set.
+
+**Kind**: instance method of [<code>DynamicsWebApi</code>](#DynamicsWebApi)  
+**Returns**: <code>Promise</code> - D365 Web Api result  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| globalOptionSetDefinition | <code>string</code> | Global Option Set Definition. |
+| [mergeLabels] | <code>boolean</code> | Sets MSCRM.MergeLabels header that controls whether to overwrite the existing labels or merge your new label with any existing language labels. Default value is false. |
+
+<a name="DynamicsWebApi+deleteGlobalOptionSet"></a>
+
+### dynamicsWebApi.deleteGlobalOptionSet(globalOptionSetKey) ⇒ <code>Promise</code>
+Sends an asynchronous request to delete a Global Option Set.
+
+**Kind**: instance method of [<code>DynamicsWebApi</code>](#DynamicsWebApi)  
+**Returns**: <code>Promise</code> - D365 Web Api result  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| globalOptionSetKey | <code>string</code> | A String representing the GUID value or Alternate Key (such as Name). |
+
+<a name="DynamicsWebApi+retrieveGlobalOptionSet"></a>
+
+### dynamicsWebApi.retrieveGlobalOptionSet(globalOptionSetKey, [castType], [select]) ⇒ <code>Promise</code>
+Sends an asynchronous request to retrieve Global Option Set definitions.
+
+**Kind**: instance method of [<code>DynamicsWebApi</code>](#DynamicsWebApi)  
+**Returns**: <code>Promise</code> - D365 Web Api result  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| globalOptionSetKey | <code>string</code> | The Global Option Set MetadataID or Alternate Key (such as Name). |
+| [castType] | <code>string</code> | Use this parameter to cast a Global Option Set to a specific type. |
+| [select] | <code>Array</code> | Use the $select system query option to limit the properties returned |
+
+<a name="DynamicsWebApi+retrieveGlobalOptionSets"></a>
+
+### dynamicsWebApi.retrieveGlobalOptionSets([castType], [select]) ⇒ <code>Promise</code>
+Sends an asynchronous request to retrieve Global Option Set definitions.
+
+**Kind**: instance method of [<code>DynamicsWebApi</code>](#DynamicsWebApi)  
+**Returns**: <code>Promise</code> - D365 Web Api result  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| [castType] | <code>string</code> | Use this parameter to cast a Global Option Set to a specific type. |
+| [select] | <code>Array</code> | Use the $select system query option to limit the properties returned |
+
 <a name="DynamicsWebApi+initializeInstance"></a>
 
 ### dynamicsWebApi.initializeInstance([config]) ⇒ [<code>DynamicsWebApi</code>](#DynamicsWebApi)
 Creates a new instance of DynamicsWebApi
 
 **Kind**: instance method of [<code>DynamicsWebApi</code>](#DynamicsWebApi)  
+**Returns**: [<code>DynamicsWebApi</code>](#DynamicsWebApi) - The new instance of a DynamicsWebApi  
 
 | Param | Type | Description |
 | --- | --- | --- |

@@ -58,14 +58,14 @@ Microsoft Dynamics CRM Web API helper library written in JavaScript.It is compa
     * [.upsert(key, collection, object, successCallback, errorCallback, [prefer], [select])](#DynamicsWebApi+upsert)
     * [.count(collection, successCallback, errorCallback, [filter])](#DynamicsWebApi+count)
     * [.countAll(collection, successCallback, errorCallback, [filter], [select])](#DynamicsWebApi+countAll)
-    * [.retrieveMultiple(collection, [select], successCallback, errorCallback, [filter], [nextPageLink])](#DynamicsWebApi+retrieveMultiple)
+    * [.retrieveMultiple(collection, successCallback, errorCallback, [select], [filter], [nextPageLink])](#DynamicsWebApi+retrieveMultiple)
     * [.retrieveAll(collection, successCallback, errorCallback, [select], [filter])](#DynamicsWebApi+retrieveAll)
     * [.retrieveAllRequest(request, successCallback, errorCallback)](#DynamicsWebApi+retrieveAllRequest)
     * [.associate(collection, primaryKey, relationshipName, relatedCollection, relatedKey, successCallback, errorCallback, [impersonateUserId])](#DynamicsWebApi+associate)
     * [.disassociate(collection, primaryKey, relationshipName, relatedKey, successCallback, errorCallback, [impersonateUserId])](#DynamicsWebApi+disassociate)
     * [.associateSingleValued(collection, key, singleValuedNavigationPropertyName, relatedCollection, relatedKey, successCallback, errorCallback, [impersonateUserId])](#DynamicsWebApi+associateSingleValued)
     * [.disassociateSingleValued(collection, key, singleValuedNavigationPropertyName, successCallback, errorCallback, [impersonateUserId])](#DynamicsWebApi+disassociateSingleValued)
-    * [.executeUnboundFunction(functionName, [parameters], successCallback, errorCallback, [impersonateUserId])](#DynamicsWebApi+executeUnboundFunction)
+    * [.executeUnboundFunction(functionName, successCallback, errorCallback, [parameters], [impersonateUserId])](#DynamicsWebApi+executeUnboundFunction)
     * [.executeBoundFunction(id, collection, functionName, successCallback, errorCallback, [parameters], [impersonateUserId])](#DynamicsWebApi+executeBoundFunction)
     * [.executeUnboundAction(actionName, [requestObject], successCallback, errorCallback, [impersonateUserId])](#DynamicsWebApi+executeUnboundAction)
     * [.executeBoundAction(id, collection, actionName, [requestObject], successCallback, errorCallback, [impersonateUserId])](#DynamicsWebApi+executeBoundAction)
@@ -77,6 +77,16 @@ Microsoft Dynamics CRM Web API helper library written in JavaScript.It is compa
     * [.updateAttribute(entityKey, attributeDefinition, successCallback, errorCallback, [attributeType], [mergeLabels])](#DynamicsWebApi+updateAttribute)
     * [.retrieveAttributes(entityKey, successCallback, errorCallback, [attributeType], [select], [filter], [expand])](#DynamicsWebApi+retrieveAttributes)
     * [.retrieveAttribute(entityKey, attributeKey, successCallback, errorCallback, [attributeType], [select], [expand])](#DynamicsWebApi+retrieveAttribute)
+    * [.createRelationship(relationshipDefinition, successCallback, errorCallback)](#DynamicsWebApi+createRelationship)
+    * [.updateRelationship(relationshipDefinition, successCallback, errorCallback, [relationshipType], [mergeLabels])](#DynamicsWebApi+updateRelationship)
+    * [.deleteRelationship(metadataId, successCallback, errorCallback)](#DynamicsWebApi+deleteRelationship)
+    * [.retrieveRelationships(successCallback, errorCallback, [relationshipType], [select], [filter])](#DynamicsWebApi+retrieveRelationships)
+    * [.retrieveRelationship(metadataId, successCallback, errorCallback, [relationshipType], [select])](#DynamicsWebApi+retrieveRelationship)
+    * [.createGlobalOptionSet(globalOptionSetDefinition, successCallback, errorCallback)](#DynamicsWebApi+createGlobalOptionSet)
+    * [.updateGlobalOptionSet(globalOptionSetDefinition, successCallback, errorCallback, [mergeLabels])](#DynamicsWebApi+updateGlobalOptionSet)
+    * [.deleteGlobalOptionSet(globalOptionSetKey, successCallback, errorCallback)](#DynamicsWebApi+deleteGlobalOptionSet)
+    * [.retrieveGlobalOptionSet(globalOptionSetKey, successCallback, errorCallback, [castType], [select])](#DynamicsWebApi+retrieveGlobalOptionSet)
+    * [.retrieveGlobalOptionSets(successCallback, errorCallback, [castType], [select])](#DynamicsWebApi+retrieveGlobalOptionSets)
     * [.initializeInstance([config])](#DynamicsWebApi+initializeInstance) ⇒ [<code>DynamicsWebApi</code>](#DynamicsWebApi)
 
 <a name="new_DynamicsWebApi_new"></a>
@@ -418,7 +428,7 @@ Sends an asynchronous request to count records. Returns: Number
 
 <a name="DynamicsWebApi+retrieveMultiple"></a>
 
-### dynamicsWebApi.retrieveMultiple(collection, [select], successCallback, errorCallback, [filter], [nextPageLink])
+### dynamicsWebApi.retrieveMultiple(collection, successCallback, errorCallback, [select], [filter], [nextPageLink])
 Sends an asynchronous request to retrieve records.
 
 **Kind**: instance method of [<code>DynamicsWebApi</code>](#DynamicsWebApi)  
@@ -426,9 +436,9 @@ Sends an asynchronous request to retrieve records.
 | Param | Type | Description |
 | --- | --- | --- |
 | collection | <code>string</code> | The name of the Entity Collection or Entity Logical name. |
-| [select] | <code>Array</code> | Use the $select system query option to limit the properties returned. |
 | successCallback | <code>function</code> | The function that will be passed through and be called by a successful response. |
 | errorCallback | <code>function</code> | The function that will be passed through and be called by a failed response. |
+| [select] | <code>Array</code> | Use the $select system query option to limit the properties returned. |
 | [filter] | <code>string</code> | Use the $filter system query option to set criteria for which entities will be returned. |
 | [nextPageLink] | <code>string</code> | Use the value of the @odata.nextLink property with a new GET request to return the next page of data. Pass null to retrieveMultipleOptions. |
 
@@ -531,7 +541,7 @@ Removes a reference to an entity for a single-valued navigation property. (1:N)
 
 <a name="DynamicsWebApi+executeUnboundFunction"></a>
 
-### dynamicsWebApi.executeUnboundFunction(functionName, [parameters], successCallback, errorCallback, [impersonateUserId])
+### dynamicsWebApi.executeUnboundFunction(functionName, successCallback, errorCallback, [parameters], [impersonateUserId])
 Executes an unbound function (not bound to a particular entity record)
 
 **Kind**: instance method of [<code>DynamicsWebApi</code>](#DynamicsWebApi)  
@@ -539,9 +549,9 @@ Executes an unbound function (not bound to a particular entity record)
 | Param | Type | Description |
 | --- | --- | --- |
 | functionName | <code>string</code> | The name of the function. |
-| [parameters] | <code>Object</code> | Function's input parameters. Example: { param1: "test", param2: 3 }. |
 | successCallback | <code>function</code> | The function that will be passed through and be called by a successful response. |
 | errorCallback | <code>function</code> | The function that will be passed through and be called by a failed response. |
+| [parameters] | <code>Object</code> | Function's input parameters. Example: { param1: "test", param2: 3 }. |
 | [impersonateUserId] | <code>string</code> | A String representing the GUID value for the Dynamics 365 system user id. Impersonates the user. |
 
 <a name="DynamicsWebApi+executeBoundFunction"></a>
@@ -713,12 +723,153 @@ Sends an asynchronous request to retrieve a specific attribute metadata for a sp
 | [select] | <code>Array</code> | Use the $select system query option to limit the properties returned. |
 | [expand] | <code>string</code> \| <code>Array</code> | A String or Array of Expand Objects representing the $expand Query Option value to control which related records need to be returned. |
 
+<a name="DynamicsWebApi+createRelationship"></a>
+
+### dynamicsWebApi.createRelationship(relationshipDefinition, successCallback, errorCallback)
+Sends an asynchronous request to create a relationship definition.
+
+**Kind**: instance method of [<code>DynamicsWebApi</code>](#DynamicsWebApi)  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| relationshipDefinition | <code>string</code> | Relationship Definition. |
+| successCallback | <code>function</code> | The function that will be passed through and be called by a successful response. |
+| errorCallback | <code>function</code> | The function that will be passed through and be called by a failed response. |
+
+<a name="DynamicsWebApi+updateRelationship"></a>
+
+### dynamicsWebApi.updateRelationship(relationshipDefinition, successCallback, errorCallback, [relationshipType], [mergeLabels])
+Sends an asynchronous request to update a relationship definition.
+
+**Kind**: instance method of [<code>DynamicsWebApi</code>](#DynamicsWebApi)  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| relationshipDefinition | <code>string</code> | Relationship Definition. |
+| successCallback | <code>function</code> | The function that will be passed through and be called by a successful response. |
+| errorCallback | <code>function</code> | The function that will be passed through and be called by a failed response. |
+| [relationshipType] | <code>string</code> | Use this parameter to cast the Relationship to a specific type. |
+| [mergeLabels] | <code>boolean</code> | Sets MSCRM.MergeLabels header that controls whether to overwrite the existing labels or merge your new label with any existing language labels. Default value is false. |
+
+<a name="DynamicsWebApi+deleteRelationship"></a>
+
+### dynamicsWebApi.deleteRelationship(metadataId, successCallback, errorCallback)
+Sends an asynchronous request to delete a relationship definition.
+
+**Kind**: instance method of [<code>DynamicsWebApi</code>](#DynamicsWebApi)  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| metadataId | <code>string</code> | A String representing the GUID value. |
+| successCallback | <code>function</code> | The function that will be passed through and be called by a successful response. |
+| errorCallback | <code>function</code> | The function that will be passed through and be called by a failed response. |
+
+<a name="DynamicsWebApi+retrieveRelationships"></a>
+
+### dynamicsWebApi.retrieveRelationships(successCallback, errorCallback, [relationshipType], [select], [filter])
+Sends an asynchronous request to retrieve relationship definitions.
+
+**Kind**: instance method of [<code>DynamicsWebApi</code>](#DynamicsWebApi)  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| successCallback | <code>function</code> | The function that will be passed through and be called by a successful response. |
+| errorCallback | <code>function</code> | The function that will be passed through and be called by a failed response. |
+| [relationshipType] | <code>string</code> | Use this parameter to cast a Relationship to a specific type: 1:M or M:M. |
+| [select] | <code>Array</code> | Use the $select system query option to limit the properties returned. |
+| [filter] | <code>string</code> | Use the $filter system query option to set criteria for which relationships will be returned. |
+
+<a name="DynamicsWebApi+retrieveRelationship"></a>
+
+### dynamicsWebApi.retrieveRelationship(metadataId, successCallback, errorCallback, [relationshipType], [select])
+Sends an asynchronous request to retrieve a specific relationship definition.
+
+**Kind**: instance method of [<code>DynamicsWebApi</code>](#DynamicsWebApi)  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| metadataId | <code>string</code> | String representing the Metadata Id GUID. |
+| successCallback | <code>function</code> | The function that will be passed through and be called by a successful response. |
+| errorCallback | <code>function</code> | The function that will be passed through and be called by a failed response. |
+| [relationshipType] | <code>string</code> | Use this parameter to cast a Relationship to a specific type: 1:M or M:M. |
+| [select] | <code>Array</code> | Use the $select system query option to limit the properties returned. |
+
+<a name="DynamicsWebApi+createGlobalOptionSet"></a>
+
+### dynamicsWebApi.createGlobalOptionSet(globalOptionSetDefinition, successCallback, errorCallback)
+Sends an asynchronous request to create a Global Option Set definition
+
+**Kind**: instance method of [<code>DynamicsWebApi</code>](#DynamicsWebApi)  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| globalOptionSetDefinition | <code>string</code> | Global Option Set Definition. |
+| successCallback | <code>function</code> | The function that will be passed through and be called by a successful response. |
+| errorCallback | <code>function</code> | The function that will be passed through and be called by a failed response. |
+
+<a name="DynamicsWebApi+updateGlobalOptionSet"></a>
+
+### dynamicsWebApi.updateGlobalOptionSet(globalOptionSetDefinition, successCallback, errorCallback, [mergeLabels])
+Sends an asynchronous request to update a Global Option Set.
+
+**Kind**: instance method of [<code>DynamicsWebApi</code>](#DynamicsWebApi)  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| globalOptionSetDefinition | <code>string</code> | Global Option Set Definition. |
+| successCallback | <code>function</code> | The function that will be passed through and be called by a successful response. |
+| errorCallback | <code>function</code> | The function that will be passed through and be called by a failed response. |
+| [mergeLabels] | <code>boolean</code> | Sets MSCRM.MergeLabels header that controls whether to overwrite the existing labels or merge your new label with any existing language labels. Default value is false. |
+
+<a name="DynamicsWebApi+deleteGlobalOptionSet"></a>
+
+### dynamicsWebApi.deleteGlobalOptionSet(globalOptionSetKey, successCallback, errorCallback)
+Sends an asynchronous request to delete a Global Option Set.
+
+**Kind**: instance method of [<code>DynamicsWebApi</code>](#DynamicsWebApi)  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| globalOptionSetKey | <code>string</code> | A String representing the GUID value or Alternate Key (such as Name). |
+| successCallback | <code>function</code> | The function that will be passed through and be called by a successful response. |
+| errorCallback | <code>function</code> | The function that will be passed through and be called by a failed response. |
+
+<a name="DynamicsWebApi+retrieveGlobalOptionSet"></a>
+
+### dynamicsWebApi.retrieveGlobalOptionSet(globalOptionSetKey, successCallback, errorCallback, [castType], [select])
+Sends an asynchronous request to retrieve Global Option Set definitions.
+
+**Kind**: instance method of [<code>DynamicsWebApi</code>](#DynamicsWebApi)  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| globalOptionSetKey | <code>string</code> | The Global Option Set MetadataID or Alternate Key (such as Name). |
+| successCallback | <code>function</code> | The function that will be passed through and be called by a successful response. |
+| errorCallback | <code>function</code> | The function that will be passed through and be called by a failed response. |
+| [castType] | <code>string</code> | Use this parameter to cast a Global Option Set to a specific type. |
+| [select] | <code>Array</code> | Use the $select system query option to limit the properties returned |
+
+<a name="DynamicsWebApi+retrieveGlobalOptionSets"></a>
+
+### dynamicsWebApi.retrieveGlobalOptionSets(successCallback, errorCallback, [castType], [select])
+Sends an asynchronous request to retrieve Global Option Set definitions.
+
+**Kind**: instance method of [<code>DynamicsWebApi</code>](#DynamicsWebApi)  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| successCallback | <code>function</code> | The function that will be passed through and be called by a successful response. |
+| errorCallback | <code>function</code> | The function that will be passed through and be called by a failed response. |
+| [castType] | <code>string</code> | Use this parameter to cast a Global Option Set to a specific type. |
+| [select] | <code>Array</code> | Use the $select system query option to limit the properties returned |
+
 <a name="DynamicsWebApi+initializeInstance"></a>
 
 ### dynamicsWebApi.initializeInstance([config]) ⇒ [<code>DynamicsWebApi</code>](#DynamicsWebApi)
 Creates a new instance of DynamicsWebApi
 
 **Kind**: instance method of [<code>DynamicsWebApi</code>](#DynamicsWebApi)  
+**Returns**: [<code>DynamicsWebApi</code>](#DynamicsWebApi) - The new instance of a DynamicsWebApi  
 
 | Param | Type | Description |
 | --- | --- | --- |
