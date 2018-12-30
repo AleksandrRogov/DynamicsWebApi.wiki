@@ -68,7 +68,7 @@ Microsoft Dynamics CRM Web API helper library written in JavaScript.It is compa
     * [.executeUnboundFunction(functionName, [parameters], [impersonateUserId])](#DynamicsWebApi+executeUnboundFunction) ⇒ <code>Promise</code>
     * [.executeBoundFunction(id, collection, functionName, [parameters], [impersonateUserId])](#DynamicsWebApi+executeBoundFunction) ⇒ <code>Promise</code>
     * [.executeUnboundAction(actionName, [requestObject], [impersonateUserId])](#DynamicsWebApi+executeUnboundAction) ⇒ <code>Promise</code>
-    * [.executeBoundAction(id, collection, actionName, [requestObject], [impersonateUserId])](#DynamicsWebApi+executeBoundAction) ⇒ <code>Promise</code>
+    * [.executeBoundAction(id, collection, actionName, [requestObject], [impersonateUserId])](#DynamicsWebApi+executeBoundAction) ⇒ <code>Promise</code> \| <code>function</code>
     * [.createEntity(entityDefinition)](#DynamicsWebApi+createEntity) ⇒ <code>Promise</code>
     * [.updateEntity(entityDefinition, [mergeLabels])](#DynamicsWebApi+updateEntity) ⇒ <code>Promise</code>
     * [.retrieveEntity(entityKey, [select], [expand])](#DynamicsWebApi+retrieveEntity) ⇒ <code>Promise</code>
@@ -87,6 +87,8 @@ Microsoft Dynamics CRM Web API helper library written in JavaScript.It is compa
     * [.deleteGlobalOptionSet(globalOptionSetKey)](#DynamicsWebApi+deleteGlobalOptionSet) ⇒ <code>Promise</code>
     * [.retrieveGlobalOptionSet(globalOptionSetKey, [castType], [select])](#DynamicsWebApi+retrieveGlobalOptionSet) ⇒ <code>Promise</code>
     * [.retrieveGlobalOptionSets([castType], [select])](#DynamicsWebApi+retrieveGlobalOptionSets) ⇒ <code>Promise</code>
+    * [.startBatch()](#DynamicsWebApi+startBatch)
+    * [.executeBatch()](#DynamicsWebApi+executeBatch) ⇒ <code>Promise</code>
     * [.initializeInstance([config])](#DynamicsWebApi+initializeInstance) ⇒ [<code>DynamicsWebApi</code>](#DynamicsWebApi)
 
 <a name="new_DynamicsWebApi_new"></a>
@@ -101,15 +103,15 @@ Constructor.
 
 **Example**  
 ```js
-//Empty constructor (will work only inside CRM/D365)var dynamicsWebApi = new DynamicsWebApi();
+var dynamicsWebApi = new DynamicsWebApi();
 ```
 **Example**  
 ```js
-//Constructor with a configuration parameter (only for CRM/D365)var dynamicsWebApi = new DynamicsWebApi({ webApiVersion: '9.0' });
+var dynamicsWebApi = new DynamicsWebApi({ webApiVersion: '9.0' });
 ```
 **Example**  
 ```js
-//Constructor with a configuration parameter for CRM/D365 and Node.jsvar dynamicsWebApi = new DynamicsWebApi({   webApiUrl: 'https:/myorg.api.crm.dynamics.com/api/data/v9.0/',   includeAnnotations: 'OData.Community.Display.V1.FormattedValue'});
+var dynamicsWebApi = new DynamicsWebApi({   webApiUrl: 'https:/myorg.api.crm.dynamics.com/api/data/v9.0/',   includeAnnotations: 'OData.Community.Display.V1.FormattedValue'});
 ```
 <a name="DynamicsWebApi+retrieveMultipleRequest"></a>
 
@@ -564,11 +566,11 @@ Executes an unbound Web API action (not bound to a particular entity record)
 
 <a name="DynamicsWebApi+executeBoundAction"></a>
 
-### dynamicsWebApi.executeBoundAction(id, collection, actionName, [requestObject], [impersonateUserId]) ⇒ <code>Promise</code>
+### dynamicsWebApi.executeBoundAction(id, collection, actionName, [requestObject], [impersonateUserId]) ⇒ <code>Promise</code> \| <code>function</code>
 Executes a bound Web API action (bound to a particular entity record)
 
 **Kind**: instance method of [<code>DynamicsWebApi</code>](#DynamicsWebApi)  
-**Returns**: <code>Promise</code> - D365 Web Api result  
+**Returns**: <code>Promise</code> \| <code>function</code> - D365 Web Api result  
 
 | Param | Type | Description |
 | --- | --- | --- |
@@ -820,6 +822,19 @@ Sends an asynchronous request to retrieve Global Option Set definitions.
 | [castType] | <code>string</code> | Use this parameter to cast a Global Option Set to a specific type. |
 | [select] | <code>Array</code> | Use the $select system query option to limit the properties returned |
 
+<a name="DynamicsWebApi+startBatch"></a>
+
+### dynamicsWebApi.startBatch()
+Starts a batch request.
+
+**Kind**: instance method of [<code>DynamicsWebApi</code>](#DynamicsWebApi)  
+<a name="DynamicsWebApi+executeBatch"></a>
+
+### dynamicsWebApi.executeBatch() ⇒ <code>Promise</code>
+Executes a batch request. Please call DynamicsWebApi.startBatch() first to start a batch request.
+
+**Kind**: instance method of [<code>DynamicsWebApi</code>](#DynamicsWebApi)  
+**Returns**: <code>Promise</code> - D365 Web Api result  
 <a name="DynamicsWebApi+initializeInstance"></a>
 
 ### dynamicsWebApi.initializeInstance([config]) ⇒ [<code>DynamicsWebApi</code>](#DynamicsWebApi)
@@ -861,7 +876,7 @@ Dynamics Web Api Request
 
 | Name | Type | Description |
 | --- | --- | --- |
-| async | <code>boolean</code> | XHR requests only! Indicates whether the requests should be made synchronously or asynchronously. Default value is true (asynchronously). |
+| async | <code>boolean</code> | XHR requests only! Indicates whether the requests should be made synchronously or asynchronously. Default value is 'true' (asynchronously). |
 | collection | <code>string</code> | The name of the Entity Collection or Entity Logical name. |
 | id | <code>string</code> | A String representing the Primary Key (GUID) of the record. |
 | select | <code>Array</code> | An Array (of Strings) representing the $select OData System Query Option to control which attributes will be returned. |
@@ -884,5 +899,6 @@ Dynamics Web Api Request
 | noCache | <code>boolean</code> | If set to 'true', DynamicsWebApi adds a request header 'Cache-Control: no-cache'. Default value is 'false'. |
 | savedQuery | <code>string</code> | A String representing the GUID value of the saved query. |
 | userQuery | <code>string</code> | A String representing the GUID value of the user query. |
-| mergeLabels | <code>boolean</code> | If set to 'true', DynamicsWebApi adds a request header 'MSCRM.MergeLabels: true'. Default value is 'false' |
+| mergeLabels | <code>boolean</code> | If set to 'true', DynamicsWebApi adds a request header 'MSCRM.MergeLabels: true'. Default value is 'false'. |
+| isBatch | <code>boolean</code> | If set to 'true', DynamicsWebApi treats a request as a part of a batch request. Call ExecuteBatch to execute all requests in a batch. Default value is 'false'. |
 
