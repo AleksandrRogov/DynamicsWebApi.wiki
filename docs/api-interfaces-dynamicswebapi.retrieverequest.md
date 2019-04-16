@@ -4,36 +4,36 @@ title: RetrieveRequest
 sidebar_label: RetrieveRequest
 ---
 
-[dynamics-web-api](api-readme.md) > [DynamicsWebApi](api-classes-dynamicswebapi.md) > [RetrieveRequest](api-interfaces-dynamicswebapi.retrieverequest.md)
+[dynamics-web-api](api-readme) > [DynamicsWebApi](api-classes-dynamicswebapi) > [RetrieveRequest](api-interfaces-dynamicswebapi.retrieverequest)
 
 ## Interface
 
 ## Hierarchy
 
-↳  [CRUDRequest](api-interfaces-dynamicswebapi.crudrequest.md)
+↳  [CRUDRequest](api-interfaces-dynamicswebapi.crudrequest)
 
 **↳ RetrieveRequest**
 
 ### Properties
 
-* [async](api-interfaces-dynamicswebapi.retrieverequest.md#async)
-* [collection](api-interfaces-dynamicswebapi.retrieverequest.md#collection)
-* [expand](api-interfaces-dynamicswebapi.retrieverequest.md#expand)
-* [filter](api-interfaces-dynamicswebapi.retrieverequest.md#filter)
-* [id](api-interfaces-dynamicswebapi.retrieverequest.md#id)
-* [ifmatch](api-interfaces-dynamicswebapi.retrieverequest.md#ifmatch)
-* [ifnonematch](api-interfaces-dynamicswebapi.retrieverequest.md#ifnonematch)
-* [impersonate](api-interfaces-dynamicswebapi.retrieverequest.md#impersonate)
-* [includeAnnotations](api-interfaces-dynamicswebapi.retrieverequest.md#includeannotations)
-* [key](api-interfaces-dynamicswebapi.retrieverequest.md#key)
-* [metadataAttributeType](api-interfaces-dynamicswebapi.retrieverequest.md#metadataattributetype)
-* [navigationProperty](api-interfaces-dynamicswebapi.retrieverequest.md#navigationproperty)
-* [navigationPropertyKey](api-interfaces-dynamicswebapi.retrieverequest.md#navigationpropertykey)
-* [noCache](api-interfaces-dynamicswebapi.retrieverequest.md#nocache)
-* [savedQuery](api-interfaces-dynamicswebapi.retrieverequest.md#savedquery)
-* [select](api-interfaces-dynamicswebapi.retrieverequest.md#select)
-* [token](api-interfaces-dynamicswebapi.retrieverequest.md#token)
-* [userQuery](api-interfaces-dynamicswebapi.retrieverequest.md#userquery)
+* [async](api-interfaces-dynamicswebapi.retrieverequest#async)
+* [collection](api-interfaces-dynamicswebapi.retrieverequest#collection)
+* [expand](api-interfaces-dynamicswebapi.retrieverequest#expand)
+* [filter](api-interfaces-dynamicswebapi.retrieverequest#filter)
+* [id](api-interfaces-dynamicswebapi.retrieverequest#id)
+* [ifmatch](api-interfaces-dynamicswebapi.retrieverequest#ifmatch)
+* [ifnonematch](api-interfaces-dynamicswebapi.retrieverequest#ifnonematch)
+* [impersonate](api-interfaces-dynamicswebapi.retrieverequest#impersonate)
+* [includeAnnotations](api-interfaces-dynamicswebapi.retrieverequest#includeannotations)
+* [key](api-interfaces-dynamicswebapi.retrieverequest#key)
+* [metadataAttributeType](api-interfaces-dynamicswebapi.retrieverequest#metadataattributetype)
+* [navigationProperty](api-interfaces-dynamicswebapi.retrieverequest#navigationproperty)
+* [navigationPropertyKey](api-interfaces-dynamicswebapi.retrieverequest#navigationpropertykey)
+* [noCache](api-interfaces-dynamicswebapi.retrieverequest#nocache)
+* [savedQuery](api-interfaces-dynamicswebapi.retrieverequest#savedquery)
+* [select](api-interfaces-dynamicswebapi.retrieverequest#select)
+* [token](api-interfaces-dynamicswebapi.retrieverequest#token)
+* [userQuery](api-interfaces-dynamicswebapi.retrieverequest#userquery)
 
 ---
 
@@ -61,7 +61,7 @@ ___
 
 ### `<Optional>` expand
 
-**● expand**: *[Expand](api-interfaces-dynamicswebapi.expand.md)[]*
+**● expand**: *[Expand](api-interfaces-dynamicswebapi.expand)[]*
 
 An array of Expand Objects(described below the table) representing the $expand OData System Query Option value to control which related records are also returned.
 

@@ -4,36 +4,36 @@ title: UpsertRequest
 sidebar_label: UpsertRequest
 ---
 
-[dynamics-web-api](api-readme.md) > [DynamicsWebApi](api-classes-dynamicswebapi.md) > [UpsertRequest](api-interfaces-dynamicswebapi.upsertrequest.md)
+[dynamics-web-api](api-readme) > [DynamicsWebApi](api-classes-dynamicswebapi) > [UpsertRequest](api-interfaces-dynamicswebapi.upsertrequest)
 
 ## Interface
 
 ## Hierarchy
 
-↳  [UpdateRequestBase](api-interfaces-dynamicswebapi.updaterequestbase.md)
+↳  [UpdateRequestBase](api-interfaces-dynamicswebapi.updaterequestbase)
 
 **↳ UpsertRequest**
 
 ### Properties
 
-* [async](api-interfaces-dynamicswebapi.upsertrequest.md#async)
-* [collection](api-interfaces-dynamicswebapi.upsertrequest.md#collection)
-* [duplicateDetection](api-interfaces-dynamicswebapi.upsertrequest.md#duplicatedetection)
-* [entity](api-interfaces-dynamicswebapi.upsertrequest.md#entity)
-* [expand](api-interfaces-dynamicswebapi.upsertrequest.md#expand)
-* [id](api-interfaces-dynamicswebapi.upsertrequest.md#id)
-* [ifmatch](api-interfaces-dynamicswebapi.upsertrequest.md#ifmatch)
-* [ifnonematch](api-interfaces-dynamicswebapi.upsertrequest.md#ifnonematch)
-* [impersonate](api-interfaces-dynamicswebapi.upsertrequest.md#impersonate)
-* [includeAnnotations](api-interfaces-dynamicswebapi.upsertrequest.md#includeannotations)
-* [key](api-interfaces-dynamicswebapi.upsertrequest.md#key)
-* [metadataAttributeType](api-interfaces-dynamicswebapi.upsertrequest.md#metadataattributetype)
-* [navigationProperty](api-interfaces-dynamicswebapi.upsertrequest.md#navigationproperty)
-* [navigationPropertyKey](api-interfaces-dynamicswebapi.upsertrequest.md#navigationpropertykey)
-* [noCache](api-interfaces-dynamicswebapi.upsertrequest.md#nocache)
-* [returnRepresentation](api-interfaces-dynamicswebapi.upsertrequest.md#returnrepresentation)
-* [select](api-interfaces-dynamicswebapi.upsertrequest.md#select)
-* [token](api-interfaces-dynamicswebapi.upsertrequest.md#token)
+* [async](api-interfaces-dynamicswebapi.upsertrequest#async)
+* [collection](api-interfaces-dynamicswebapi.upsertrequest#collection)
+* [duplicateDetection](api-interfaces-dynamicswebapi.upsertrequest#duplicatedetection)
+* [entity](api-interfaces-dynamicswebapi.upsertrequest#entity)
+* [expand](api-interfaces-dynamicswebapi.upsertrequest#expand)
+* [id](api-interfaces-dynamicswebapi.upsertrequest#id)
+* [ifmatch](api-interfaces-dynamicswebapi.upsertrequest#ifmatch)
+* [ifnonematch](api-interfaces-dynamicswebapi.upsertrequest#ifnonematch)
+* [impersonate](api-interfaces-dynamicswebapi.upsertrequest#impersonate)
+* [includeAnnotations](api-interfaces-dynamicswebapi.upsertrequest#includeannotations)
+* [key](api-interfaces-dynamicswebapi.upsertrequest#key)
+* [metadataAttributeType](api-interfaces-dynamicswebapi.upsertrequest#metadataattributetype)
+* [navigationProperty](api-interfaces-dynamicswebapi.upsertrequest#navigationproperty)
+* [navigationPropertyKey](api-interfaces-dynamicswebapi.upsertrequest#navigationpropertykey)
+* [noCache](api-interfaces-dynamicswebapi.upsertrequest#nocache)
+* [returnRepresentation](api-interfaces-dynamicswebapi.upsertrequest#returnrepresentation)
+* [select](api-interfaces-dynamicswebapi.upsertrequest#select)
+* [token](api-interfaces-dynamicswebapi.upsertrequest#token)
 
 ---
 
@@ -79,7 +79,7 @@ ___
 
 ### `<Optional>` expand
 
-**● expand**: *[Expand](api-interfaces-dynamicswebapi.expand.md)[]*
+**● expand**: *[Expand](api-interfaces-dynamicswebapi.expand)[]*
 
 An array of Expand Objects(described below the table) representing the $expand OData System Query Option value to control which related records are also returned.
 

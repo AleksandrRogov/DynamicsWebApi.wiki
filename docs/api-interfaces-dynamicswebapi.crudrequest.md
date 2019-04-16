@@ -4,33 +4,33 @@ title: CRUDRequest
 sidebar_label: CRUDRequest
 ---
 
-[dynamics-web-api](api-readme.md) > [DynamicsWebApi](api-classes-dynamicswebapi.md) > [CRUDRequest](api-interfaces-dynamicswebapi.crudrequest.md)
+[dynamics-web-api](api-readme) > [DynamicsWebApi](api-classes-dynamicswebapi) > [CRUDRequest](api-interfaces-dynamicswebapi.crudrequest)
 
 ## Interface
 
 ## Hierarchy
 
- [Request](api-interfaces-dynamicswebapi.request.md)
+ [Request](api-interfaces-dynamicswebapi.request)
 
 **↳ CRUDRequest**
 
-↳  [CreateRequest](api-interfaces-dynamicswebapi.createrequest.md)
+↳  [CreateRequest](api-interfaces-dynamicswebapi.createrequest)
 
-↳  [UpdateRequestBase](api-interfaces-dynamicswebapi.updaterequestbase.md)
+↳  [UpdateRequestBase](api-interfaces-dynamicswebapi.updaterequestbase)
 
-↳  [DeleteRequest](api-interfaces-dynamicswebapi.deleterequest.md)
+↳  [DeleteRequest](api-interfaces-dynamicswebapi.deleterequest)
 
-↳  [RetrieveRequest](api-interfaces-dynamicswebapi.retrieverequest.md)
+↳  [RetrieveRequest](api-interfaces-dynamicswebapi.retrieverequest)
 
 ### Properties
 
-* [async](api-interfaces-dynamicswebapi.crudrequest.md#async)
-* [collection](api-interfaces-dynamicswebapi.crudrequest.md#collection)
-* [id](api-interfaces-dynamicswebapi.crudrequest.md#id)
-* [impersonate](api-interfaces-dynamicswebapi.crudrequest.md#impersonate)
-* [key](api-interfaces-dynamicswebapi.crudrequest.md#key)
-* [noCache](api-interfaces-dynamicswebapi.crudrequest.md#nocache)
-* [token](api-interfaces-dynamicswebapi.crudrequest.md#token)
+* [async](api-interfaces-dynamicswebapi.crudrequest#async)
+* [collection](api-interfaces-dynamicswebapi.crudrequest#collection)
+* [id](api-interfaces-dynamicswebapi.crudrequest#id)
+* [impersonate](api-interfaces-dynamicswebapi.crudrequest#impersonate)
+* [key](api-interfaces-dynamicswebapi.crudrequest#key)
+* [noCache](api-interfaces-dynamicswebapi.crudrequest#nocache)
+* [token](api-interfaces-dynamicswebapi.crudrequest#token)
 
 ---
 

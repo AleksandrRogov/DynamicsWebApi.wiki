@@ -4,30 +4,30 @@ title: RetrieveMultipleRequest
 sidebar_label: RetrieveMultipleRequest
 ---
 
-[dynamics-web-api](api-readme.md) > [DynamicsWebApi](api-classes-dynamicswebapi.md) > [RetrieveMultipleRequest](api-interfaces-dynamicswebapi.retrievemultiplerequest.md)
+[dynamics-web-api](api-readme) > [DynamicsWebApi](api-classes-dynamicswebapi) > [RetrieveMultipleRequest](api-interfaces-dynamicswebapi.retrievemultiplerequest)
 
 ## Interface
 
 ## Hierarchy
 
- [Request](api-interfaces-dynamicswebapi.request.md)
+ [Request](api-interfaces-dynamicswebapi.request)
 
 **↳ RetrieveMultipleRequest**
 
 ### Properties
 
-* [async](api-interfaces-dynamicswebapi.retrievemultiplerequest.md#async)
-* [collection](api-interfaces-dynamicswebapi.retrievemultiplerequest.md#collection)
-* [count](api-interfaces-dynamicswebapi.retrievemultiplerequest.md#count)
-* [filter](api-interfaces-dynamicswebapi.retrievemultiplerequest.md#filter)
-* [impersonate](api-interfaces-dynamicswebapi.retrievemultiplerequest.md#impersonate)
-* [includeAnnotations](api-interfaces-dynamicswebapi.retrievemultiplerequest.md#includeannotations)
-* [maxPageSize](api-interfaces-dynamicswebapi.retrievemultiplerequest.md#maxpagesize)
-* [noCache](api-interfaces-dynamicswebapi.retrievemultiplerequest.md#nocache)
-* [orderBy](api-interfaces-dynamicswebapi.retrievemultiplerequest.md#orderby)
-* [select](api-interfaces-dynamicswebapi.retrievemultiplerequest.md#select)
-* [token](api-interfaces-dynamicswebapi.retrievemultiplerequest.md#token)
-* [top](api-interfaces-dynamicswebapi.retrievemultiplerequest.md#top)
+* [async](api-interfaces-dynamicswebapi.retrievemultiplerequest#async)
+* [collection](api-interfaces-dynamicswebapi.retrievemultiplerequest#collection)
+* [count](api-interfaces-dynamicswebapi.retrievemultiplerequest#count)
+* [filter](api-interfaces-dynamicswebapi.retrievemultiplerequest#filter)
+* [impersonate](api-interfaces-dynamicswebapi.retrievemultiplerequest#impersonate)
+* [includeAnnotations](api-interfaces-dynamicswebapi.retrievemultiplerequest#includeannotations)
+* [maxPageSize](api-interfaces-dynamicswebapi.retrievemultiplerequest#maxpagesize)
+* [noCache](api-interfaces-dynamicswebapi.retrievemultiplerequest#nocache)
+* [orderBy](api-interfaces-dynamicswebapi.retrievemultiplerequest#orderby)
+* [select](api-interfaces-dynamicswebapi.retrievemultiplerequest#select)
+* [token](api-interfaces-dynamicswebapi.retrievemultiplerequest#token)
+* [top](api-interfaces-dynamicswebapi.retrievemultiplerequest#top)
 
 ---
 

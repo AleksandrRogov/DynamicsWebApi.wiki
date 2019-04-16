@@ -4,7 +4,7 @@ title: OnTokenAcquiredCallback
 sidebar_label: OnTokenAcquiredCallback
 ---
 
-[dynamics-web-api](api-readme.md) > [DynamicsWebApi](api-classes-dynamicswebapi.md) > [OnTokenAcquiredCallback](api-interfaces-dynamicswebapi.ontokenacquiredcallback.md)
+[dynamics-web-api](api-readme) > [DynamicsWebApi](api-classes-dynamicswebapi) > [OnTokenAcquiredCallback](api-interfaces-dynamicswebapi.ontokenacquiredcallback)
 
 ## Interface
 

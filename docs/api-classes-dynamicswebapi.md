@@ -4,7 +4,7 @@ title: DynamicsWebApi
 sidebar_label: DynamicsWebApi
 ---
 
-[dynamics-web-api](api-readme.md) > [DynamicsWebApi](api-classes-dynamicswebapi.md)
+[dynamics-web-api](api-readme) > [DynamicsWebApi](api-classes-dynamicswebapi)
 
 ## Class
 
@@ -14,82 +14,82 @@ sidebar_label: DynamicsWebApi
 
 ### Interfaces
 
-* [CRUDRequest](api-interfaces-dynamicswebapi.crudrequest.md)
-* [Config](api-interfaces-dynamicswebapi.config.md)
-* [CreateRequest](api-interfaces-dynamicswebapi.createrequest.md)
-* [DeleteRequest](api-interfaces-dynamicswebapi.deleterequest.md)
-* [Expand](api-interfaces-dynamicswebapi.expand.md)
-* [OnTokenAcquiredCallback](api-interfaces-dynamicswebapi.ontokenacquiredcallback.md)
-* [Request](api-interfaces-dynamicswebapi.request.md)
-* [RequestError](api-interfaces-dynamicswebapi.requesterror.md)
-* [RetrieveMultipleRequest](api-interfaces-dynamicswebapi.retrievemultiplerequest.md)
-* [RetrieveRequest](api-interfaces-dynamicswebapi.retrieverequest.md)
-* [UpdateRequest](api-interfaces-dynamicswebapi.updaterequest.md)
-* [UpdateRequestBase](api-interfaces-dynamicswebapi.updaterequestbase.md)
-* [UpsertRequest](api-interfaces-dynamicswebapi.upsertrequest.md)
-* [Utility](api-interfaces-dynamicswebapi.utility.md)
+* [CRUDRequest](api-interfaces-dynamicswebapi.crudrequest)
+* [Config](api-interfaces-dynamicswebapi.config)
+* [CreateRequest](api-interfaces-dynamicswebapi.createrequest)
+* [DeleteRequest](api-interfaces-dynamicswebapi.deleterequest)
+* [Expand](api-interfaces-dynamicswebapi.expand)
+* [OnTokenAcquiredCallback](api-interfaces-dynamicswebapi.ontokenacquiredcallback)
+* [Request](api-interfaces-dynamicswebapi.request)
+* [RequestError](api-interfaces-dynamicswebapi.requesterror)
+* [RetrieveMultipleRequest](api-interfaces-dynamicswebapi.retrievemultiplerequest)
+* [RetrieveRequest](api-interfaces-dynamicswebapi.retrieverequest)
+* [UpdateRequest](api-interfaces-dynamicswebapi.updaterequest)
+* [UpdateRequestBase](api-interfaces-dynamicswebapi.updaterequestbase)
+* [UpsertRequest](api-interfaces-dynamicswebapi.upsertrequest)
+* [Utility](api-interfaces-dynamicswebapi.utility)
 
 ### Constructors
 
-* [constructor](api-classes-dynamicswebapi.md#constructor)
+* [constructor](api-classes-dynamicswebapi#constructor)
 
 ### Properties
 
-* [utility](api-classes-dynamicswebapi.md#utility-1)
+* [utility](api-classes-dynamicswebapi#utility-1)
 
 ### Methods
 
-* [associate](api-classes-dynamicswebapi.md#associate)
-* [associateSingleValued](api-classes-dynamicswebapi.md#associatesinglevalued)
-* [count](api-classes-dynamicswebapi.md#count)
-* [countAll](api-classes-dynamicswebapi.md#countall)
-* [create](api-classes-dynamicswebapi.md#create)
-* [createAttribute](api-classes-dynamicswebapi.md#createattribute)
-* [createEntity](api-classes-dynamicswebapi.md#createentity)
-* [createGlobalOptionSet](api-classes-dynamicswebapi.md#createglobaloptionset)
-* [createRelationship](api-classes-dynamicswebapi.md#createrelationship)
-* [createRequest](api-classes-dynamicswebapi.md#createrequest-1)
-* [deleteGlobalOptionSet](api-classes-dynamicswebapi.md#deleteglobaloptionset)
-* [deleteRecord](api-classes-dynamicswebapi.md#deleterecord)
-* [deleteRelationship](api-classes-dynamicswebapi.md#deleterelationship)
-* [deleteRequest](api-classes-dynamicswebapi.md#deleterequest-1)
-* [disassociate](api-classes-dynamicswebapi.md#disassociate)
-* [disassociateSingleValued](api-classes-dynamicswebapi.md#disassociatesinglevalued)
-* [executeBatch](api-classes-dynamicswebapi.md#executebatch)
-* [executeBoundAction](api-classes-dynamicswebapi.md#executeboundaction)
-* [executeBoundFunction](api-classes-dynamicswebapi.md#executeboundfunction)
-* [executeFetchXml](api-classes-dynamicswebapi.md#executefetchxml)
-* [executeFetchXmlAll](api-classes-dynamicswebapi.md#executefetchxmlall)
-* [executeUnboundAction](api-classes-dynamicswebapi.md#executeunboundaction)
-* [executeUnboundFunction](api-classes-dynamicswebapi.md#executeunboundfunction)
-* [fetch](api-classes-dynamicswebapi.md#fetch)
-* [fetchAll](api-classes-dynamicswebapi.md#fetchall)
-* [initializeInstance](api-classes-dynamicswebapi.md#initializeinstance)
-* [retrieve](api-classes-dynamicswebapi.md#retrieve)
-* [retrieveAll](api-classes-dynamicswebapi.md#retrieveall)
-* [retrieveAllRequest](api-classes-dynamicswebapi.md#retrieveallrequest)
-* [retrieveAttribute](api-classes-dynamicswebapi.md#retrieveattribute)
-* [retrieveAttributes](api-classes-dynamicswebapi.md#retrieveattributes)
-* [retrieveEntities](api-classes-dynamicswebapi.md#retrieveentities)
-* [retrieveEntity](api-classes-dynamicswebapi.md#retrieveentity)
-* [retrieveGlobalOptionSet](api-classes-dynamicswebapi.md#retrieveglobaloptionset)
-* [retrieveGlobalOptionSets](api-classes-dynamicswebapi.md#retrieveglobaloptionsets)
-* [retrieveMultiple](api-classes-dynamicswebapi.md#retrievemultiple)
-* [retrieveMultipleRequest](api-classes-dynamicswebapi.md#retrievemultiplerequest-1)
-* [retrieveRelationship](api-classes-dynamicswebapi.md#retrieverelationship)
-* [retrieveRelationships](api-classes-dynamicswebapi.md#retrieverelationships)
-* [retrieveRequest](api-classes-dynamicswebapi.md#retrieverequest-1)
-* [setConfig](api-classes-dynamicswebapi.md#setconfig)
-* [startBatch](api-classes-dynamicswebapi.md#startbatch)
-* [update](api-classes-dynamicswebapi.md#update)
-* [updateAttribute](api-classes-dynamicswebapi.md#updateattribute)
-* [updateEntity](api-classes-dynamicswebapi.md#updateentity)
-* [updateGlobalOptionSet](api-classes-dynamicswebapi.md#updateglobaloptionset)
-* [updateRelationship](api-classes-dynamicswebapi.md#updaterelationship)
-* [updateRequest](api-classes-dynamicswebapi.md#updaterequest-1)
-* [updateSingleProperty](api-classes-dynamicswebapi.md#updatesingleproperty)
-* [upsert](api-classes-dynamicswebapi.md#upsert)
-* [upsertRequest](api-classes-dynamicswebapi.md#upsertrequest-1)
+* [associate](api-classes-dynamicswebapi#associate)
+* [associateSingleValued](api-classes-dynamicswebapi#associatesinglevalued)
+* [count](api-classes-dynamicswebapi#count)
+* [countAll](api-classes-dynamicswebapi#countall)
+* [create](api-classes-dynamicswebapi#create)
+* [createAttribute](api-classes-dynamicswebapi#createattribute)
+* [createEntity](api-classes-dynamicswebapi#createentity)
+* [createGlobalOptionSet](api-classes-dynamicswebapi#createglobaloptionset)
+* [createRelationship](api-classes-dynamicswebapi#createrelationship)
+* [createRequest](api-classes-dynamicswebapi#createrequest-1)
+* [deleteGlobalOptionSet](api-classes-dynamicswebapi#deleteglobaloptionset)
+* [deleteRecord](api-classes-dynamicswebapi#deleterecord)
+* [deleteRelationship](api-classes-dynamicswebapi#deleterelationship)
+* [deleteRequest](api-classes-dynamicswebapi#deleterequest-1)
+* [disassociate](api-classes-dynamicswebapi#disassociate)
+* [disassociateSingleValued](api-classes-dynamicswebapi#disassociatesinglevalued)
+* [executeBatch](api-classes-dynamicswebapi#executebatch)
+* [executeBoundAction](api-classes-dynamicswebapi#executeboundaction)
+* [executeBoundFunction](api-classes-dynamicswebapi#executeboundfunction)
+* [executeFetchXml](api-classes-dynamicswebapi#executefetchxml)
+* [executeFetchXmlAll](api-classes-dynamicswebapi#executefetchxmlall)
+* [executeUnboundAction](api-classes-dynamicswebapi#executeunboundaction)
+* [executeUnboundFunction](api-classes-dynamicswebapi#executeunboundfunction)
+* [fetch](api-classes-dynamicswebapi#fetch)
+* [fetchAll](api-classes-dynamicswebapi#fetchall)
+* [initializeInstance](api-classes-dynamicswebapi#initializeinstance)
+* [retrieve](api-classes-dynamicswebapi#retrieve)
+* [retrieveAll](api-classes-dynamicswebapi#retrieveall)
+* [retrieveAllRequest](api-classes-dynamicswebapi#retrieveallrequest)
+* [retrieveAttribute](api-classes-dynamicswebapi#retrieveattribute)
+* [retrieveAttributes](api-classes-dynamicswebapi#retrieveattributes)
+* [retrieveEntities](api-classes-dynamicswebapi#retrieveentities)
+* [retrieveEntity](api-classes-dynamicswebapi#retrieveentity)
+* [retrieveGlobalOptionSet](api-classes-dynamicswebapi#retrieveglobaloptionset)
+* [retrieveGlobalOptionSets](api-classes-dynamicswebapi#retrieveglobaloptionsets)
+* [retrieveMultiple](api-classes-dynamicswebapi#retrievemultiple)
+* [retrieveMultipleRequest](api-classes-dynamicswebapi#retrievemultiplerequest-1)
+* [retrieveRelationship](api-classes-dynamicswebapi#retrieverelationship)
+* [retrieveRelationships](api-classes-dynamicswebapi#retrieverelationships)
+* [retrieveRequest](api-classes-dynamicswebapi#retrieverequest-1)
+* [setConfig](api-classes-dynamicswebapi#setconfig)
+* [startBatch](api-classes-dynamicswebapi#startbatch)
+* [update](api-classes-dynamicswebapi#update)
+* [updateAttribute](api-classes-dynamicswebapi#updateattribute)
+* [updateEntity](api-classes-dynamicswebapi#updateentity)
+* [updateGlobalOptionSet](api-classes-dynamicswebapi#updateglobaloptionset)
+* [updateRelationship](api-classes-dynamicswebapi#updaterelationship)
+* [updateRequest](api-classes-dynamicswebapi#updaterequest-1)
+* [updateSingleProperty](api-classes-dynamicswebapi#updatesingleproperty)
+* [upsert](api-classes-dynamicswebapi#upsert)
+* [upsertRequest](api-classes-dynamicswebapi#upsertrequest-1)
 
 ---
 
@@ -99,7 +99,7 @@ sidebar_label: DynamicsWebApi
 
 ###  constructor
 
-⊕ **new DynamicsWebApi**(config?: *[Config](api-interfaces-dynamicswebapi.config.md)*): [DynamicsWebApi](api-classes-dynamicswebapi.md)
+⊕ **new DynamicsWebApi**(config?: *[Config](api-interfaces-dynamicswebapi.config)*): [DynamicsWebApi](api-classes-dynamicswebapi)
 
 DynamicsWebApi constructor
 
@@ -107,9 +107,9 @@ DynamicsWebApi constructor
 
 | Name | Type | Description |
 | ------ | ------ | ------ |
-| `Optional` config | [Config](api-interfaces-dynamicswebapi.config.md) |  DynamicsWebApi configuration |
+| `Optional` config | [Config](api-interfaces-dynamicswebapi.config) |  DynamicsWebApi configuration |
 
-**Returns:** [DynamicsWebApi](api-classes-dynamicswebapi.md)
+**Returns:** [DynamicsWebApi](api-classes-dynamicswebapi)
 
 ___
 
@@ -119,7 +119,7 @@ ___
 
 ###  utility
 
-**● utility**: *[Utility](api-interfaces-dynamicswebapi.utility.md)*
+**● utility**: *[Utility](api-interfaces-dynamicswebapi.utility)*
 
 ___
 
@@ -303,7 +303,7 @@ ___
 
 ###  createRequest
 
-▸ **createRequest**(request: *[CreateRequest](api-interfaces-dynamicswebapi.createrequest.md)*): `Promise`<`any`>
+▸ **createRequest**(request: *[CreateRequest](api-interfaces-dynamicswebapi.createrequest)*): `Promise`<`any`>
 
 Sends an asynchronous request to create a new record.
 
@@ -317,7 +317,7 @@ dynamicsWebApi.createRequest(request).then(function (response) { }.catch(functio
 
 | Name | Type | Description |
 | ------ | ------ | ------ |
-| request | [CreateRequest](api-interfaces-dynamicswebapi.createrequest.md) |  An object that represents all possible options for a current request. |
+| request | [CreateRequest](api-interfaces-dynamicswebapi.createrequest) |  An object that represents all possible options for a current request. |
 
 **Returns:** `Promise`<`any`>
 
@@ -379,7 +379,7 @@ ___
 
 ###  deleteRequest
 
-▸ **deleteRequest**(request: *[DeleteRequest](api-interfaces-dynamicswebapi.deleterequest.md)*): `Promise`<`any`>
+▸ **deleteRequest**(request: *[DeleteRequest](api-interfaces-dynamicswebapi.deleterequest)*): `Promise`<`any`>
 
 Sends an asynchronous request to delete a record.
 
@@ -387,7 +387,7 @@ Sends an asynchronous request to delete a record.
 
 | Name | Type | Description |
 | ------ | ------ | ------ |
-| request | [DeleteRequest](api-interfaces-dynamicswebapi.deleterequest.md) |  An object that represents all possible options for a current request. |
+| request | [DeleteRequest](api-interfaces-dynamicswebapi.deleterequest) |  An object that represents all possible options for a current request. |
 
 **Returns:** `Promise`<`any`>
 
@@ -612,7 +612,7 @@ ___
 
 ###  initializeInstance
 
-▸ **initializeInstance**(config?: *[Config](api-interfaces-dynamicswebapi.config.md)*): [DynamicsWebApi](api-classes-dynamicswebapi.md)
+▸ **initializeInstance**(config?: *[Config](api-interfaces-dynamicswebapi.config)*): [DynamicsWebApi](api-classes-dynamicswebapi)
 
 Creates a new instance of DynamicsWebApi
 
@@ -620,16 +620,16 @@ Creates a new instance of DynamicsWebApi
 
 | Name | Type | Description |
 | ------ | ------ | ------ |
-| `Optional` config | [Config](api-interfaces-dynamicswebapi.config.md) |  configuration object. |
+| `Optional` config | [Config](api-interfaces-dynamicswebapi.config) |  configuration object. |
 
-**Returns:** [DynamicsWebApi](api-classes-dynamicswebapi.md)
+**Returns:** [DynamicsWebApi](api-classes-dynamicswebapi)
 
 ___
 <a id="retrieve"></a>
 
 ###  retrieve
 
-▸ **retrieve**(key: *`string`*, collection: *`string`*, select?: *`string`[]*, expand?: *[Expand](api-interfaces-dynamicswebapi.expand.md)[]*): `Promise`<`any`>
+▸ **retrieve**(key: *`string`*, collection: *`string`*, select?: *`string`[]*, expand?: *[Expand](api-interfaces-dynamicswebapi.expand)[]*): `Promise`<`any`>
 
 Sends an asynchronous request to retrieve a record.
 
@@ -640,7 +640,7 @@ Sends an asynchronous request to retrieve a record.
 | key | `string` |  A String representing the GUID value or Alternate Key(s) for the record to retrieve. |
 | collection | `string` |  The name of the Entity Collection or Entity Logical name. |
 | `Optional` select | `string`[] |  An Array representing the $select Query Option to control which attributes will be returned. |
-| `Optional` expand | [Expand](api-interfaces-dynamicswebapi.expand.md)[] |  A String or Array of Expand Objects representing the $expand Query Option value to control which related records need to be returned. |
+| `Optional` expand | [Expand](api-interfaces-dynamicswebapi.expand)[] |  A String or Array of Expand Objects representing the $expand Query Option value to control which related records need to be returned. |
 
 **Returns:** `Promise`<`any`>
 
@@ -668,7 +668,7 @@ ___
 
 ###  retrieveAllRequest
 
-▸ **retrieveAllRequest**(request: *[RetrieveMultipleRequest](api-interfaces-dynamicswebapi.retrievemultiplerequest.md)*): `Promise`<`any`>
+▸ **retrieveAllRequest**(request: *[RetrieveMultipleRequest](api-interfaces-dynamicswebapi.retrievemultiplerequest)*): `Promise`<`any`>
 
 Sends an asynchronous request to retrieve all records.
 
@@ -676,7 +676,7 @@ Sends an asynchronous request to retrieve all records.
 
 | Name | Type | Description |
 | ------ | ------ | ------ |
-| request | [RetrieveMultipleRequest](api-interfaces-dynamicswebapi.retrievemultiplerequest.md) |  An object that represents all possible options for a current request. |
+| request | [RetrieveMultipleRequest](api-interfaces-dynamicswebapi.retrievemultiplerequest) |  An object that represents all possible options for a current request. |
 
 **Returns:** `Promise`<`any`>
 
@@ -685,7 +685,7 @@ ___
 
 ###  retrieveAttribute
 
-▸ **retrieveAttribute**(entityKey: *`string`*, attributeKey: *`string`*, attributeType?: *`string`*, select?: *`string`[]*, expand?: *[Expand](api-interfaces-dynamicswebapi.expand.md)[]*): `Promise`<`any`>
+▸ **retrieveAttribute**(entityKey: *`string`*, attributeKey: *`string`*, attributeType?: *`string`*, select?: *`string`[]*, expand?: *[Expand](api-interfaces-dynamicswebapi.expand)[]*): `Promise`<`any`>
 
 Sends an asynchronous request to retrieve a specific attribute metadata for a specified entity definition.
 
@@ -697,7 +697,7 @@ Sends an asynchronous request to retrieve a specific attribute metadata for a sp
 | attributeKey | `string` |  The Attribute Metadata id. |
 | `Optional` attributeType | `string` |  Use this parameter to cast the Attribute to a specific type. |
 | `Optional` select | `string`[] |  Use the $select system query option to limit the properties returned. |
-| `Optional` expand | [Expand](api-interfaces-dynamicswebapi.expand.md)[] |  A String or Array of Expand Objects representing the $expand Query Option value to control which related records need to be returned. |
+| `Optional` expand | [Expand](api-interfaces-dynamicswebapi.expand)[] |  A String or Array of Expand Objects representing the $expand Query Option value to control which related records need to be returned. |
 
 **Returns:** `Promise`<`any`>
 
@@ -706,7 +706,7 @@ ___
 
 ###  retrieveAttributes
 
-▸ **retrieveAttributes**(entityKey: *`string`*, attributeType?: *`string`*, select?: *`string`[]*, filter?: *`string`*, expand?: *[Expand](api-interfaces-dynamicswebapi.expand.md)[]*): `Promise`<`any`>
+▸ **retrieveAttributes**(entityKey: *`string`*, attributeType?: *`string`*, select?: *`string`[]*, filter?: *`string`*, expand?: *[Expand](api-interfaces-dynamicswebapi.expand)[]*): `Promise`<`any`>
 
 Sends an asynchronous request to retrieve attribute metadata for a specified entity definition.
 
@@ -718,7 +718,7 @@ Sends an asynchronous request to retrieve attribute metadata for a specified ent
 | `Optional` attributeType | `string` |  Use this parameter to cast the Attributes to a specific type. |
 | `Optional` select | `string`[] |  Use the $select system query option to limit the properties returned. |
 | `Optional` filter | `string` |  Use the $filter system query option to set criteria for which attribute definitions will be returned. |
-| `Optional` expand | [Expand](api-interfaces-dynamicswebapi.expand.md)[] |  A String or Array of Expand Objects representing the $expand Query Option value to control which related records need to be returned. |
+| `Optional` expand | [Expand](api-interfaces-dynamicswebapi.expand)[] |  A String or Array of Expand Objects representing the $expand Query Option value to control which related records need to be returned. |
 
 **Returns:** `Promise`<`any`>
 
@@ -745,7 +745,7 @@ ___
 
 ###  retrieveEntity
 
-▸ **retrieveEntity**(entityKey: *`string`*, select?: *`string`[]*, expand?: *[Expand](api-interfaces-dynamicswebapi.expand.md)[]*): `Promise`<`any`>
+▸ **retrieveEntity**(entityKey: *`string`*, select?: *`string`[]*, expand?: *[Expand](api-interfaces-dynamicswebapi.expand)[]*): `Promise`<`any`>
 
 Sends an asynchronous request to retrieve a specific entity definition.
 
@@ -755,7 +755,7 @@ Sends an asynchronous request to retrieve a specific entity definition.
 | ------ | ------ | ------ |
 | entityKey | `string` |  The Entity MetadataId or Alternate Key (such as LogicalName). |
 | `Optional` select | `string`[] |  Use the $select system query option to limit the properties returned. |
-| `Optional` expand | [Expand](api-interfaces-dynamicswebapi.expand.md)[] |  A String or Array of Expand Objects representing the $expand Query Option value to control which related records need to be returned. |
+| `Optional` expand | [Expand](api-interfaces-dynamicswebapi.expand)[] |  A String or Array of Expand Objects representing the $expand Query Option value to control which related records need to be returned. |
 
 **Returns:** `Promise`<`any`>
 
@@ -821,7 +821,7 @@ ___
 
 ###  retrieveMultipleRequest
 
-▸ **retrieveMultipleRequest**(request: *[RetrieveMultipleRequest](api-interfaces-dynamicswebapi.retrievemultiplerequest.md)*): `Promise`<`any`>
+▸ **retrieveMultipleRequest**(request: *[RetrieveMultipleRequest](api-interfaces-dynamicswebapi.retrievemultiplerequest)*): `Promise`<`any`>
 
 Sends an asynchronous request to retrieve records.
 
@@ -829,7 +829,7 @@ Sends an asynchronous request to retrieve records.
 
 | Name | Type | Description |
 | ------ | ------ | ------ |
-| request | [RetrieveMultipleRequest](api-interfaces-dynamicswebapi.retrievemultiplerequest.md) |  An object that represents all possible options for a current request. |
+| request | [RetrieveMultipleRequest](api-interfaces-dynamicswebapi.retrievemultiplerequest) |  An object that represents all possible options for a current request. |
 
 **Returns:** `Promise`<`any`>
 
@@ -876,7 +876,7 @@ ___
 
 ###  retrieveRequest
 
-▸ **retrieveRequest**(request: *[RetrieveRequest](api-interfaces-dynamicswebapi.retrieverequest.md)*): `Promise`<`any`>
+▸ **retrieveRequest**(request: *[RetrieveRequest](api-interfaces-dynamicswebapi.retrieverequest)*): `Promise`<`any`>
 
 Sends an asynchronous request to retrieve a record.
 
@@ -884,7 +884,7 @@ Sends an asynchronous request to retrieve a record.
 
 | Name | Type | Description |
 | ------ | ------ | ------ |
-| request | [RetrieveRequest](api-interfaces-dynamicswebapi.retrieverequest.md) |  An object that represents all possible options for a current request. |
+| request | [RetrieveRequest](api-interfaces-dynamicswebapi.retrieverequest) |  An object that represents all possible options for a current request. |
 
 **Returns:** `Promise`<`any`>
 
@@ -893,7 +893,7 @@ ___
 
 ###  setConfig
 
-▸ **setConfig**(config: *[Config](api-interfaces-dynamicswebapi.config.md)*): `void`
+▸ **setConfig**(config: *[Config](api-interfaces-dynamicswebapi.config)*): `void`
 
 Sets DynamicsWebApi configuration parameters.
 
@@ -903,7 +903,7 @@ Sets DynamicsWebApi configuration parameters.
 
 | Name | Type | Description |
 | ------ | ------ | ------ |
-| config | [Config](api-interfaces-dynamicswebapi.config.md) |  configuration object |
+| config | [Config](api-interfaces-dynamicswebapi.config) |  configuration object |
 
 **Returns:** `void`
 
@@ -1019,7 +1019,7 @@ ___
 
 ###  updateRequest
 
-▸ **updateRequest**(request: *[UpdateRequest](api-interfaces-dynamicswebapi.updaterequest.md)*): `Promise`<`any`>
+▸ **updateRequest**(request: *[UpdateRequest](api-interfaces-dynamicswebapi.updaterequest)*): `Promise`<`any`>
 
 Sends an asynchronous request to update a record.
 
@@ -1027,7 +1027,7 @@ Sends an asynchronous request to update a record.
 
 | Name | Type | Description |
 | ------ | ------ | ------ |
-| request | [UpdateRequest](api-interfaces-dynamicswebapi.updaterequest.md) |  An object that represents all possible options for a current request. |
+| request | [UpdateRequest](api-interfaces-dynamicswebapi.updaterequest) |  An object that represents all possible options for a current request. |
 
 **Returns:** `Promise`<`any`>
 
@@ -1078,7 +1078,7 @@ ___
 
 ###  upsertRequest
 
-▸ **upsertRequest**(request: *[UpsertRequest](api-interfaces-dynamicswebapi.upsertrequest.md)*): `Promise`<`any`>
+▸ **upsertRequest**(request: *[UpsertRequest](api-interfaces-dynamicswebapi.upsertrequest)*): `Promise`<`any`>
 
 Sends an asynchronous request to upsert a record.
 
@@ -1086,7 +1086,7 @@ Sends an asynchronous request to upsert a record.
 
 | Name | Type | Description |
 | ------ | ------ | ------ |
-| request | [UpsertRequest](api-interfaces-dynamicswebapi.upsertrequest.md) |  An object that represents all possible options for a current request. |
+| request | [UpsertRequest](api-interfaces-dynamicswebapi.upsertrequest) |  An object that represents all possible options for a current request. |
 
 **Returns:** `Promise`<`any`>
 

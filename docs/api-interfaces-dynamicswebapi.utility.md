@@ -4,7 +4,7 @@ title: Utility
 sidebar_label: Utility
 ---
 
-[dynamics-web-api](api-readme.md) > [DynamicsWebApi](api-classes-dynamicswebapi.md) > [Utility](api-interfaces-dynamicswebapi.utility.md)
+[dynamics-web-api](api-readme) > [DynamicsWebApi](api-classes-dynamicswebapi) > [Utility](api-interfaces-dynamicswebapi.utility)
 
 ## Interface
 
@@ -14,7 +14,7 @@ sidebar_label: Utility
 
 ### Methods
 
-* [getCollectionName](api-interfaces-dynamicswebapi.utility.md#getcollectionname)
+* [getCollectionName](api-interfaces-dynamicswebapi.utility#getcollectionname)
 
 ---
 

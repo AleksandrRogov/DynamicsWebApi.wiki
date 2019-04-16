@@ -13,11 +13,12 @@
     "typedoc-plugin-markdown": "^1.2.0"
   },
   "scripts": {
-    "typedoc": "npm run typedoc-promises && npm run typedoc-callbacks && npm run typedoc-callbacks-rename && npm run typedoc-callbacks-replace",
+    "typedoc": "npm run typedoc-promises && npm run typedoc-callbacks && npm run typedoc-callbacks-rename && npm run typedoc-promises-replace && npm run typedoc-callbacks-replace",
     "typedoc-promises": "typedoc --mode file --ignoreCompilerErrors --includeDeclarations --excludeExternals --exclude \"../DynamicsWebApi/types/dynamics-web-api-callbacks.d.ts\" --out docs \"../DynamicsWebApi/types/\" --theme markdown --mdHideSources --readme none --mdDocusaurus",
     "typedoc-callbacks": "typedoc --mode file --ignoreCompilerErrors --includeDeclarations --excludeExternals --exclude \"../DynamicsWebApi/types/dynamics-web-api.d.ts\" --out docs-callbacks \"../DynamicsWebApi/types/\" --theme markdown --mdHideSources --readme none --mdDocusaurus",
     "typedoc-callbacks-rename": "cd docs-callbacks && rname *.md callbacks-{{f}}",
-    "typedoc-callbacks-replace": "replace-in-file --configFile replace-in-files.js",
+    "typedoc-callbacks-replace": "replace-in-file --configFile replace-in-files-callbacks.js",
+    "typedoc-promises-replace": "replace-in-file --configFile replace-in-files.js",
     "doc": "npm run doc-promises && npm run doc-callbacks",
     "doc-promises": "jsdoc2md ../DynamicsWebApi/lib/dynamics-web-api.js > DynamicsWebApi-Promises-API.md",
     "doc-callbacks": "jsdoc2md ../DynamicsWebApi/lib/dynamics-web-api-callbacks.js > DynamicsWebApi-Callbacks-API.md",

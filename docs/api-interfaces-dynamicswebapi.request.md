@@ -4,7 +4,7 @@ title: Request
 sidebar_label: Request
 ---
 
-[dynamics-web-api](api-readme.md) > [DynamicsWebApi](api-classes-dynamicswebapi.md) > [Request](api-interfaces-dynamicswebapi.request.md)
+[dynamics-web-api](api-readme) > [DynamicsWebApi](api-classes-dynamicswebapi) > [Request](api-interfaces-dynamicswebapi.request)
 
 ## Interface
 
@@ -12,17 +12,17 @@ sidebar_label: Request
 
 **Request**
 
-↳  [CRUDRequest](api-interfaces-dynamicswebapi.crudrequest.md)
+↳  [CRUDRequest](api-interfaces-dynamicswebapi.crudrequest)
 
-↳  [RetrieveMultipleRequest](api-interfaces-dynamicswebapi.retrievemultiplerequest.md)
+↳  [RetrieveMultipleRequest](api-interfaces-dynamicswebapi.retrievemultiplerequest)
 
 ### Properties
 
-* [async](api-interfaces-dynamicswebapi.request.md#async)
-* [collection](api-interfaces-dynamicswebapi.request.md#collection)
-* [impersonate](api-interfaces-dynamicswebapi.request.md#impersonate)
-* [noCache](api-interfaces-dynamicswebapi.request.md#nocache)
-* [token](api-interfaces-dynamicswebapi.request.md#token)
+* [async](api-interfaces-dynamicswebapi.request#async)
+* [collection](api-interfaces-dynamicswebapi.request#collection)
+* [impersonate](api-interfaces-dynamicswebapi.request#impersonate)
+* [noCache](api-interfaces-dynamicswebapi.request#nocache)
+* [token](api-interfaces-dynamicswebapi.request#token)
 
 ---
 

@@ -4,32 +4,32 @@ title: CreateRequest
 sidebar_label: CreateRequest
 ---
 
-[dynamics-web-api](api-readme.md) > [DynamicsWebApi](api-classes-dynamicswebapi.md) > [CreateRequest](api-interfaces-dynamicswebapi.createrequest.md)
+[dynamics-web-api](api-readme) > [DynamicsWebApi](api-classes-dynamicswebapi) > [CreateRequest](api-interfaces-dynamicswebapi.createrequest)
 
 ## Interface
 
 ## Hierarchy
 
-↳  [CRUDRequest](api-interfaces-dynamicswebapi.crudrequest.md)
+↳  [CRUDRequest](api-interfaces-dynamicswebapi.crudrequest)
 
 **↳ CreateRequest**
 
 ### Properties
 
-* [async](api-interfaces-dynamicswebapi.createrequest.md#async)
-* [collection](api-interfaces-dynamicswebapi.createrequest.md#collection)
-* [duplicateDetection](api-interfaces-dynamicswebapi.createrequest.md#duplicatedetection)
-* [entity](api-interfaces-dynamicswebapi.createrequest.md#entity)
-* [expand](api-interfaces-dynamicswebapi.createrequest.md#expand)
-* [id](api-interfaces-dynamicswebapi.createrequest.md#id)
-* [impersonate](api-interfaces-dynamicswebapi.createrequest.md#impersonate)
-* [includeAnnotations](api-interfaces-dynamicswebapi.createrequest.md#includeannotations)
-* [key](api-interfaces-dynamicswebapi.createrequest.md#key)
-* [navigationProperty](api-interfaces-dynamicswebapi.createrequest.md#navigationproperty)
-* [navigationPropertyKey](api-interfaces-dynamicswebapi.createrequest.md#navigationpropertykey)
-* [noCache](api-interfaces-dynamicswebapi.createrequest.md#nocache)
-* [returnRepresentation](api-interfaces-dynamicswebapi.createrequest.md#returnrepresentation)
-* [token](api-interfaces-dynamicswebapi.createrequest.md#token)
+* [async](api-interfaces-dynamicswebapi.createrequest#async)
+* [collection](api-interfaces-dynamicswebapi.createrequest#collection)
+* [duplicateDetection](api-interfaces-dynamicswebapi.createrequest#duplicatedetection)
+* [entity](api-interfaces-dynamicswebapi.createrequest#entity)
+* [expand](api-interfaces-dynamicswebapi.createrequest#expand)
+* [id](api-interfaces-dynamicswebapi.createrequest#id)
+* [impersonate](api-interfaces-dynamicswebapi.createrequest#impersonate)
+* [includeAnnotations](api-interfaces-dynamicswebapi.createrequest#includeannotations)
+* [key](api-interfaces-dynamicswebapi.createrequest#key)
+* [navigationProperty](api-interfaces-dynamicswebapi.createrequest#navigationproperty)
+* [navigationPropertyKey](api-interfaces-dynamicswebapi.createrequest#navigationpropertykey)
+* [noCache](api-interfaces-dynamicswebapi.createrequest#nocache)
+* [returnRepresentation](api-interfaces-dynamicswebapi.createrequest#returnrepresentation)
+* [token](api-interfaces-dynamicswebapi.createrequest#token)
 
 ---
 
@@ -75,7 +75,7 @@ ___
 
 ### `<Optional>` expand
 
-**● expand**: *[Expand](api-interfaces-dynamicswebapi.expand.md)[]*
+**● expand**: *[Expand](api-interfaces-dynamicswebapi.expand)[]*
 
 An array of Expand Objects(described below the table) representing the $expand OData System Query Option value to control which related records are also returned.
 

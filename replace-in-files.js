@@ -1,5 +1,5 @@
 module.exports = {
-    files: "docs-callbacks/*",
+    files: "docs/*",
     from: /(api-[\w-.]+).md/g,
-    to: "callbacks-$1"
+    to: "$1"
 }

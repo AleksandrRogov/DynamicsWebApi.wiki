@@ -4,7 +4,7 @@ title: Config
 sidebar_label: Config
 ---
 
-[dynamics-web-api](api-readme.md) > [DynamicsWebApi](api-classes-dynamicswebapi.md) > [Config](api-interfaces-dynamicswebapi.config.md)
+[dynamics-web-api](api-readme) > [DynamicsWebApi](api-classes-dynamicswebapi) > [Config](api-interfaces-dynamicswebapi.config)
 
 ## Interface
 
@@ -14,15 +14,15 @@ sidebar_label: Config
 
 ### Properties
 
-* [impersonate](api-interfaces-dynamicswebapi.config.md#impersonate)
-* [includeAnnotations](api-interfaces-dynamicswebapi.config.md#includeannotations)
-* [maxPageSize](api-interfaces-dynamicswebapi.config.md#maxpagesize)
-* [onTokenRefresh](api-interfaces-dynamicswebapi.config.md#ontokenrefresh)
-* [returnRepresentation](api-interfaces-dynamicswebapi.config.md#returnrepresentation)
-* [timeout](api-interfaces-dynamicswebapi.config.md#timeout)
-* [useEntityNames](api-interfaces-dynamicswebapi.config.md#useentitynames)
-* [webApiUrl](api-interfaces-dynamicswebapi.config.md#webapiurl)
-* [webApiVersion](api-interfaces-dynamicswebapi.config.md#webapiversion)
+* [impersonate](api-interfaces-dynamicswebapi.config#impersonate)
+* [includeAnnotations](api-interfaces-dynamicswebapi.config#includeannotations)
+* [maxPageSize](api-interfaces-dynamicswebapi.config#maxpagesize)
+* [onTokenRefresh](api-interfaces-dynamicswebapi.config#ontokenrefresh)
+* [returnRepresentation](api-interfaces-dynamicswebapi.config#returnrepresentation)
+* [timeout](api-interfaces-dynamicswebapi.config#timeout)
+* [useEntityNames](api-interfaces-dynamicswebapi.config#useentitynames)
+* [webApiUrl](api-interfaces-dynamicswebapi.config#webapiurl)
+* [webApiVersion](api-interfaces-dynamicswebapi.config#webapiversion)
 
 ---
 
@@ -64,13 +64,13 @@ ___
 A function that is called when a security token needs to be refreshed.
 
 #### Type declaration
-▸(callback: *[OnTokenAcquiredCallback](api-interfaces-dynamicswebapi.ontokenacquiredcallback.md)*): `void`
+▸(callback: *[OnTokenAcquiredCallback](api-interfaces-dynamicswebapi.ontokenacquiredcallback)*): `void`
 
 **Parameters:**
 
 | Name | Type |
 | ------ | ------ |
-| callback | [OnTokenAcquiredCallback](api-interfaces-dynamicswebapi.ontokenacquiredcallback.md) |
+| callback | [OnTokenAcquiredCallback](api-interfaces-dynamicswebapi.ontokenacquiredcallback) |
 
 **Returns:** `void`
 
