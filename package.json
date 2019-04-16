@@ -6,8 +6,16 @@
   "dependencies": {
     "jsdoc-to-markdown": "^3.0.2"
   },
-  "devDependencies": {},
+  "devDependencies": {
+    "typedoc": "^0.14.2",
+    "typedoc-plugin-markdown": "^1.2.0"
+  },
   "scripts": {
+    "typedoc": "npm run typedoc-promises && npm run typedoc-callbacks",
+    "typedoc-promises": 
+    "typedoc --mode file --ignoreCompilerErrors --includeDeclarations --excludeExternals --exclude \"../DynamicsWebApi/types/dynamics-web-api-callbacks.d.ts\" --out docs \"../DynamicsWebApi/types/\" --theme markdown --mdHideSources --readme none",
+    "typedoc-callbacks": 
+    "typedoc --mode file --ignoreCompilerErrors --includeDeclarations --excludeExternals --exclude \"../DynamicsWebApi/types/dynamics-web-api.d.ts\" --out docs-callbacks \"../DynamicsWebApi/types/\" --theme markdown --mdHideSources --readme none",
     "doc": "npm run doc-promises && npm run doc-callbacks",
     "doc-promises": "jsdoc2md ../DynamicsWebApi/lib/dynamics-web-api.js > DynamicsWebApi-Promises-API.md",
     "doc-callbacks": "jsdoc2md ../DynamicsWebApi/lib/dynamics-web-api-callbacks.js > DynamicsWebApi-Callbacks-API.md",
@@ -15,12 +23,12 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/AleksandrRogov/DynamicsWebApi.wiki.git"
+    "url": "git+https://github.com/AleksandrRogov/DynamicsWebApi.git"
   },
   "author": "Aleksandr Rogov",
   "license": "ISC",
   "bugs": {
-    "url": "https://github.com/AleksandrRogov/DynamicsWebApi.wiki/issues"
+    "url": "https://github.com/AleksandrRogov/DynamicsWebApi/issues"
   },
-  "homepage": "https://github.com/AleksandrRogov/DynamicsWebApi.wiki#readme"
+  "homepage": "https://github.com/AleksandrRogov/DynamicsWebApi#readme"
 }
