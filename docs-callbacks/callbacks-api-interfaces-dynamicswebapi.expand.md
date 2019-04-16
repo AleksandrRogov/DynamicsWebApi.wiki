@@ -4,7 +4,7 @@ title: Expand
 sidebar_label: Expand
 ---
 
-[dynamics-web-api](callbacks-api-readme.md) > [DynamicsWebApi](callbacks-api-classes-dynamicswebapi.md) > [Expand](callbacks-api-interfaces-dynamicswebapi.expand.md)
+[dynamics-web-api](callbacks-api-readme) > [DynamicsWebApi](callbacks-api-classes-dynamicswebapi) > [Expand](callbacks-api-interfaces-dynamicswebapi.expand)
 
 ## Interface
 
@@ -14,11 +14,11 @@ sidebar_label: Expand
 
 ### Properties
 
-* [filter](callbacks-api-interfaces-dynamicswebapi.expand.md#filter)
-* [orderBy](callbacks-api-interfaces-dynamicswebapi.expand.md#orderby)
-* [property](callbacks-api-interfaces-dynamicswebapi.expand.md#property)
-* [select](callbacks-api-interfaces-dynamicswebapi.expand.md#select)
-* [top](callbacks-api-interfaces-dynamicswebapi.expand.md#top)
+* [filter](callbacks-api-interfaces-dynamicswebapi.expand#filter)
+* [orderBy](callbacks-api-interfaces-dynamicswebapi.expand#orderby)
+* [property](callbacks-api-interfaces-dynamicswebapi.expand#property)
+* [select](callbacks-api-interfaces-dynamicswebapi.expand#select)
+* [top](callbacks-api-interfaces-dynamicswebapi.expand#top)
 
 ---
 

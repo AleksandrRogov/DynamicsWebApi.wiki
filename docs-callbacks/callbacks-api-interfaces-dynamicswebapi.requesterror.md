@@ -4,7 +4,7 @@ title: RequestError
 sidebar_label: RequestError
 ---
 
-[dynamics-web-api](callbacks-api-readme.md) > [DynamicsWebApi](callbacks-api-classes-dynamicswebapi.md) > [RequestError](callbacks-api-interfaces-dynamicswebapi.requesterror.md)
+[dynamics-web-api](callbacks-api-readme) > [DynamicsWebApi](callbacks-api-classes-dynamicswebapi) > [RequestError](callbacks-api-interfaces-dynamicswebapi.requesterror)
 
 ## Interface
 
@@ -14,11 +14,11 @@ sidebar_label: RequestError
 
 ### Properties
 
-* [code](callbacks-api-interfaces-dynamicswebapi.requesterror.md#code)
-* [innererror](callbacks-api-interfaces-dynamicswebapi.requesterror.md#innererror)
-* [message](callbacks-api-interfaces-dynamicswebapi.requesterror.md#message-1)
-* [status](callbacks-api-interfaces-dynamicswebapi.requesterror.md#status)
-* [statusText](callbacks-api-interfaces-dynamicswebapi.requesterror.md#statustext)
+* [code](callbacks-api-interfaces-dynamicswebapi.requesterror#code)
+* [innererror](callbacks-api-interfaces-dynamicswebapi.requesterror#innererror)
+* [message](callbacks-api-interfaces-dynamicswebapi.requesterror#message-1)
+* [status](callbacks-api-interfaces-dynamicswebapi.requesterror#status)
+* [statusText](callbacks-api-interfaces-dynamicswebapi.requesterror#statustext)
 
 ---
 

@@ -4,7 +4,7 @@ title: DynamicsWebApi
 sidebar_label: DynamicsWebApi
 ---
 
-[dynamics-web-api](callbacks-api-readme.md) > [DynamicsWebApi](callbacks-api-classes-dynamicswebapi.md)
+[dynamics-web-api](callbacks-api-readme) > [DynamicsWebApi](callbacks-api-classes-dynamicswebapi)
 
 ## Class
 
@@ -14,82 +14,82 @@ sidebar_label: DynamicsWebApi
 
 ### Interfaces
 
-* [CRUDRequest](callbacks-api-interfaces-dynamicswebapi.crudrequest.md)
-* [Config](callbacks-api-interfaces-dynamicswebapi.config.md)
-* [CreateRequest](callbacks-api-interfaces-dynamicswebapi.createrequest.md)
-* [DeleteRequest](callbacks-api-interfaces-dynamicswebapi.deleterequest.md)
-* [Expand](callbacks-api-interfaces-dynamicswebapi.expand.md)
-* [OnTokenAcquiredCallback](callbacks-api-interfaces-dynamicswebapi.ontokenacquiredcallback.md)
-* [Request](callbacks-api-interfaces-dynamicswebapi.request.md)
-* [RequestError](callbacks-api-interfaces-dynamicswebapi.requesterror.md)
-* [RetrieveMultipleRequest](callbacks-api-interfaces-dynamicswebapi.retrievemultiplerequest.md)
-* [RetrieveRequest](callbacks-api-interfaces-dynamicswebapi.retrieverequest.md)
-* [UpdateRequest](callbacks-api-interfaces-dynamicswebapi.updaterequest.md)
-* [UpdateRequestBase](callbacks-api-interfaces-dynamicswebapi.updaterequestbase.md)
-* [UpsertRequest](callbacks-api-interfaces-dynamicswebapi.upsertrequest.md)
-* [Utility](callbacks-api-interfaces-dynamicswebapi.utility.md)
+* [CRUDRequest](callbacks-api-interfaces-dynamicswebapi.crudrequest)
+* [Config](callbacks-api-interfaces-dynamicswebapi.config)
+* [CreateRequest](callbacks-api-interfaces-dynamicswebapi.createrequest)
+* [DeleteRequest](callbacks-api-interfaces-dynamicswebapi.deleterequest)
+* [Expand](callbacks-api-interfaces-dynamicswebapi.expand)
+* [OnTokenAcquiredCallback](callbacks-api-interfaces-dynamicswebapi.ontokenacquiredcallback)
+* [Request](callbacks-api-interfaces-dynamicswebapi.request)
+* [RequestError](callbacks-api-interfaces-dynamicswebapi.requesterror)
+* [RetrieveMultipleRequest](callbacks-api-interfaces-dynamicswebapi.retrievemultiplerequest)
+* [RetrieveRequest](callbacks-api-interfaces-dynamicswebapi.retrieverequest)
+* [UpdateRequest](callbacks-api-interfaces-dynamicswebapi.updaterequest)
+* [UpdateRequestBase](callbacks-api-interfaces-dynamicswebapi.updaterequestbase)
+* [UpsertRequest](callbacks-api-interfaces-dynamicswebapi.upsertrequest)
+* [Utility](callbacks-api-interfaces-dynamicswebapi.utility)
 
 ### Constructors
 
-* [constructor](callbacks-api-classes-dynamicswebapi.md#constructor)
+* [constructor](callbacks-api-classes-dynamicswebapi#constructor)
 
 ### Properties
 
-* [utility](callbacks-api-classes-dynamicswebapi.md#utility-1)
+* [utility](callbacks-api-classes-dynamicswebapi#utility-1)
 
 ### Methods
 
-* [associate](callbacks-api-classes-dynamicswebapi.md#associate)
-* [associateSingleValued](callbacks-api-classes-dynamicswebapi.md#associatesinglevalued)
-* [count](callbacks-api-classes-dynamicswebapi.md#count)
-* [countAll](callbacks-api-classes-dynamicswebapi.md#countall)
-* [create](callbacks-api-classes-dynamicswebapi.md#create)
-* [createAttribute](callbacks-api-classes-dynamicswebapi.md#createattribute)
-* [createEntity](callbacks-api-classes-dynamicswebapi.md#createentity)
-* [createGlobalOptionSet](callbacks-api-classes-dynamicswebapi.md#createglobaloptionset)
-* [createRelationship](callbacks-api-classes-dynamicswebapi.md#createrelationship)
-* [createRequest](callbacks-api-classes-dynamicswebapi.md#createrequest-1)
-* [deleteGlobalOptionSet](callbacks-api-classes-dynamicswebapi.md#deleteglobaloptionset)
-* [deleteRecord](callbacks-api-classes-dynamicswebapi.md#deleterecord)
-* [deleteRelationship](callbacks-api-classes-dynamicswebapi.md#deleterelationship)
-* [deleteRequest](callbacks-api-classes-dynamicswebapi.md#deleterequest-1)
-* [disassociate](callbacks-api-classes-dynamicswebapi.md#disassociate)
-* [disassociateSingleValued](callbacks-api-classes-dynamicswebapi.md#disassociatesinglevalued)
-* [executeBatch](callbacks-api-classes-dynamicswebapi.md#executebatch)
-* [executeBoundAction](callbacks-api-classes-dynamicswebapi.md#executeboundaction)
-* [executeBoundFunction](callbacks-api-classes-dynamicswebapi.md#executeboundfunction)
-* [executeFetchXml](callbacks-api-classes-dynamicswebapi.md#executefetchxml)
-* [executeFetchXmlAll](callbacks-api-classes-dynamicswebapi.md#executefetchxmlall)
-* [executeUnboundAction](callbacks-api-classes-dynamicswebapi.md#executeunboundaction)
-* [executeUnboundFunction](callbacks-api-classes-dynamicswebapi.md#executeunboundfunction)
-* [fetch](callbacks-api-classes-dynamicswebapi.md#fetch)
-* [fetchAll](callbacks-api-classes-dynamicswebapi.md#fetchall)
-* [initializeInstance](callbacks-api-classes-dynamicswebapi.md#initializeinstance)
-* [retrieve](callbacks-api-classes-dynamicswebapi.md#retrieve)
-* [retrieveAll](callbacks-api-classes-dynamicswebapi.md#retrieveall)
-* [retrieveAllRequest](callbacks-api-classes-dynamicswebapi.md#retrieveallrequest)
-* [retrieveAttribute](callbacks-api-classes-dynamicswebapi.md#retrieveattribute)
-* [retrieveAttributes](callbacks-api-classes-dynamicswebapi.md#retrieveattributes)
-* [retrieveEntities](callbacks-api-classes-dynamicswebapi.md#retrieveentities)
-* [retrieveEntity](callbacks-api-classes-dynamicswebapi.md#retrieveentity)
-* [retrieveGlobalOptionSet](callbacks-api-classes-dynamicswebapi.md#retrieveglobaloptionset)
-* [retrieveGlobalOptionSets](callbacks-api-classes-dynamicswebapi.md#retrieveglobaloptionsets)
-* [retrieveMultiple](callbacks-api-classes-dynamicswebapi.md#retrievemultiple)
-* [retrieveMultipleRequest](callbacks-api-classes-dynamicswebapi.md#retrievemultiplerequest-1)
-* [retrieveRelationship](callbacks-api-classes-dynamicswebapi.md#retrieverelationship)
-* [retrieveRelationships](callbacks-api-classes-dynamicswebapi.md#retrieverelationships)
-* [retrieveRequest](callbacks-api-classes-dynamicswebapi.md#retrieverequest-1)
-* [setConfig](callbacks-api-classes-dynamicswebapi.md#setconfig)
-* [startBatch](callbacks-api-classes-dynamicswebapi.md#startbatch)
-* [update](callbacks-api-classes-dynamicswebapi.md#update)
-* [updateAttribute](callbacks-api-classes-dynamicswebapi.md#updateattribute)
-* [updateEntity](callbacks-api-classes-dynamicswebapi.md#updateentity)
-* [updateGlobalOptionSet](callbacks-api-classes-dynamicswebapi.md#updateglobaloptionset)
-* [updateRelationship](callbacks-api-classes-dynamicswebapi.md#updaterelationship)
-* [updateRequest](callbacks-api-classes-dynamicswebapi.md#updaterequest-1)
-* [updateSingleProperty](callbacks-api-classes-dynamicswebapi.md#updatesingleproperty)
-* [upsert](callbacks-api-classes-dynamicswebapi.md#upsert)
-* [upsertRequest](callbacks-api-classes-dynamicswebapi.md#upsertrequest-1)
+* [associate](callbacks-api-classes-dynamicswebapi#associate)
+* [associateSingleValued](callbacks-api-classes-dynamicswebapi#associatesinglevalued)
+* [count](callbacks-api-classes-dynamicswebapi#count)
+* [countAll](callbacks-api-classes-dynamicswebapi#countall)
+* [create](callbacks-api-classes-dynamicswebapi#create)
+* [createAttribute](callbacks-api-classes-dynamicswebapi#createattribute)
+* [createEntity](callbacks-api-classes-dynamicswebapi#createentity)
+* [createGlobalOptionSet](callbacks-api-classes-dynamicswebapi#createglobaloptionset)
+* [createRelationship](callbacks-api-classes-dynamicswebapi#createrelationship)
+* [createRequest](callbacks-api-classes-dynamicswebapi#createrequest-1)
+* [deleteGlobalOptionSet](callbacks-api-classes-dynamicswebapi#deleteglobaloptionset)
+* [deleteRecord](callbacks-api-classes-dynamicswebapi#deleterecord)
+* [deleteRelationship](callbacks-api-classes-dynamicswebapi#deleterelationship)
+* [deleteRequest](callbacks-api-classes-dynamicswebapi#deleterequest-1)
+* [disassociate](callbacks-api-classes-dynamicswebapi#disassociate)
+* [disassociateSingleValued](callbacks-api-classes-dynamicswebapi#disassociatesinglevalued)
+* [executeBatch](callbacks-api-classes-dynamicswebapi#executebatch)
+* [executeBoundAction](callbacks-api-classes-dynamicswebapi#executeboundaction)
+* [executeBoundFunction](callbacks-api-classes-dynamicswebapi#executeboundfunction)
+* [executeFetchXml](callbacks-api-classes-dynamicswebapi#executefetchxml)
+* [executeFetchXmlAll](callbacks-api-classes-dynamicswebapi#executefetchxmlall)
+* [executeUnboundAction](callbacks-api-classes-dynamicswebapi#executeunboundaction)
+* [executeUnboundFunction](callbacks-api-classes-dynamicswebapi#executeunboundfunction)
+* [fetch](callbacks-api-classes-dynamicswebapi#fetch)
+* [fetchAll](callbacks-api-classes-dynamicswebapi#fetchall)
+* [initializeInstance](callbacks-api-classes-dynamicswebapi#initializeinstance)
+* [retrieve](callbacks-api-classes-dynamicswebapi#retrieve)
+* [retrieveAll](callbacks-api-classes-dynamicswebapi#retrieveall)
+* [retrieveAllRequest](callbacks-api-classes-dynamicswebapi#retrieveallrequest)
+* [retrieveAttribute](callbacks-api-classes-dynamicswebapi#retrieveattribute)
+* [retrieveAttributes](callbacks-api-classes-dynamicswebapi#retrieveattributes)
+* [retrieveEntities](callbacks-api-classes-dynamicswebapi#retrieveentities)
+* [retrieveEntity](callbacks-api-classes-dynamicswebapi#retrieveentity)
+* [retrieveGlobalOptionSet](callbacks-api-classes-dynamicswebapi#retrieveglobaloptionset)
+* [retrieveGlobalOptionSets](callbacks-api-classes-dynamicswebapi#retrieveglobaloptionsets)
+* [retrieveMultiple](callbacks-api-classes-dynamicswebapi#retrievemultiple)
+* [retrieveMultipleRequest](callbacks-api-classes-dynamicswebapi#retrievemultiplerequest-1)
+* [retrieveRelationship](callbacks-api-classes-dynamicswebapi#retrieverelationship)
+* [retrieveRelationships](callbacks-api-classes-dynamicswebapi#retrieverelationships)
+* [retrieveRequest](callbacks-api-classes-dynamicswebapi#retrieverequest-1)
+* [setConfig](callbacks-api-classes-dynamicswebapi#setconfig)
+* [startBatch](callbacks-api-classes-dynamicswebapi#startbatch)
+* [update](callbacks-api-classes-dynamicswebapi#update)
+* [updateAttribute](callbacks-api-classes-dynamicswebapi#updateattribute)
+* [updateEntity](callbacks-api-classes-dynamicswebapi#updateentity)
+* [updateGlobalOptionSet](callbacks-api-classes-dynamicswebapi#updateglobaloptionset)
+* [updateRelationship](callbacks-api-classes-dynamicswebapi#updaterelationship)
+* [updateRequest](callbacks-api-classes-dynamicswebapi#updaterequest-1)
+* [updateSingleProperty](callbacks-api-classes-dynamicswebapi#updatesingleproperty)
+* [upsert](callbacks-api-classes-dynamicswebapi#upsert)
+* [upsertRequest](callbacks-api-classes-dynamicswebapi#upsertrequest-1)
 
 ---
 
@@ -99,7 +99,7 @@ sidebar_label: DynamicsWebApi
 
 ###  constructor
 
-⊕ **new DynamicsWebApi**(config?: *[Config](callbacks-api-interfaces-dynamicswebapi.config.md)*): [DynamicsWebApi](callbacks-api-classes-dynamicswebapi.md)
+⊕ **new DynamicsWebApi**(config?: *[Config](callbacks-api-interfaces-dynamicswebapi.config)*): [DynamicsWebApi](callbacks-api-classes-dynamicswebapi)
 
 DynamicsWebApi constructor
 
@@ -107,9 +107,9 @@ DynamicsWebApi constructor
 
 | Name | Type | Description |
 | ------ | ------ | ------ |
-| `Optional` config | [Config](callbacks-api-interfaces-dynamicswebapi.config.md) |  DynamicsWebApi configuration |
+| `Optional` config | [Config](callbacks-api-interfaces-dynamicswebapi.config) |  DynamicsWebApi configuration |
 
-**Returns:** [DynamicsWebApi](callbacks-api-classes-dynamicswebapi.md)
+**Returns:** [DynamicsWebApi](callbacks-api-classes-dynamicswebapi)
 
 ___
 
@@ -119,7 +119,7 @@ ___
 
 ###  utility
 
-**● utility**: *[Utility](callbacks-api-interfaces-dynamicswebapi.utility.md)*
+**● utility**: *[Utility](callbacks-api-interfaces-dynamicswebapi.utility)*
 
 ___
 
@@ -321,7 +321,7 @@ ___
 
 ###  createRequest
 
-▸ **createRequest**(request: *[CreateRequest](callbacks-api-interfaces-dynamicswebapi.createrequest.md)*, successCallback: *`Function`*, errorCallback: *`Function`*): `void`
+▸ **createRequest**(request: *[CreateRequest](callbacks-api-interfaces-dynamicswebapi.createrequest)*, successCallback: *`Function`*, errorCallback: *`Function`*): `void`
 
 Sends an asynchronous request to create a new record.
 
@@ -335,7 +335,7 @@ dynamicsWebApi.createRequest(request, function (response) { }, function (error) 
 
 | Name | Type | Description |
 | ------ | ------ | ------ |
-| request | [CreateRequest](callbacks-api-interfaces-dynamicswebapi.createrequest.md) |  An object that represents all possible options for a current request. |
+| request | [CreateRequest](callbacks-api-interfaces-dynamicswebapi.createrequest) |  An object that represents all possible options for a current request. |
 | successCallback | `Function` |  The function that will be passed through and be called by a successful response. |
 | errorCallback | `Function` |  The function that will be passed through and be called by a failed response. |
 
@@ -405,7 +405,7 @@ ___
 
 ###  deleteRequest
 
-▸ **deleteRequest**(request: *[DeleteRequest](callbacks-api-interfaces-dynamicswebapi.deleterequest.md)*, successCallback: *`Function`*, errorCallback: *`Function`*): `void`
+▸ **deleteRequest**(request: *[DeleteRequest](callbacks-api-interfaces-dynamicswebapi.deleterequest)*, successCallback: *`Function`*, errorCallback: *`Function`*): `void`
 
 Sends an asynchronous request to delete a record.
 
@@ -413,7 +413,7 @@ Sends an asynchronous request to delete a record.
 
 | Name | Type | Description |
 | ------ | ------ | ------ |
-| request | [DeleteRequest](callbacks-api-interfaces-dynamicswebapi.deleterequest.md) |  An object that represents all possible options for a current request. |
+| request | [DeleteRequest](callbacks-api-interfaces-dynamicswebapi.deleterequest) |  An object that represents all possible options for a current request. |
 | successCallback | `Function` |  The function that will be passed through and be called by a successful response. |
 | errorCallback | `Function` |  The function that will be passed through and be called by a failed response. |
 
@@ -667,7 +667,7 @@ ___
 
 ###  initializeInstance
 
-▸ **initializeInstance**(config?: *[Config](callbacks-api-interfaces-dynamicswebapi.config.md)*): [DynamicsWebApi](callbacks-api-classes-dynamicswebapi.md)
+▸ **initializeInstance**(config?: *[Config](callbacks-api-interfaces-dynamicswebapi.config)*): [DynamicsWebApi](callbacks-api-classes-dynamicswebapi)
 
 Creates a new instance of DynamicsWebApi
 
@@ -675,16 +675,16 @@ Creates a new instance of DynamicsWebApi
 
 | Name | Type | Description |
 | ------ | ------ | ------ |
-| `Optional` config | [Config](callbacks-api-interfaces-dynamicswebapi.config.md) |  configuration object. |
+| `Optional` config | [Config](callbacks-api-interfaces-dynamicswebapi.config) |  configuration object. |
 
-**Returns:** [DynamicsWebApi](callbacks-api-classes-dynamicswebapi.md)
+**Returns:** [DynamicsWebApi](callbacks-api-classes-dynamicswebapi)
 
 ___
 <a id="retrieve"></a>
 
 ###  retrieve
 
-▸ **retrieve**(key: *`string`*, collection: *`string`*, successCallback: *`Function`*, errorCallback: *`Function`*, select?: *`string`[]*, expand?: *[Expand](callbacks-api-interfaces-dynamicswebapi.expand.md)[]*): `void`
+▸ **retrieve**(key: *`string`*, collection: *`string`*, successCallback: *`Function`*, errorCallback: *`Function`*, select?: *`string`[]*, expand?: *[Expand](callbacks-api-interfaces-dynamicswebapi.expand)[]*): `void`
 
 Sends an asynchronous request to retrieve a record.
 
@@ -697,7 +697,7 @@ Sends an asynchronous request to retrieve a record.
 | successCallback | `Function` |  The function that will be passed through and be called by a successful response. |
 | errorCallback | `Function` |  The function that will be passed through and be called by a failed response. |
 | `Optional` select | `string`[] |  An Array representing the $select Query Option to control which attributes will be returned. |
-| `Optional` expand | [Expand](callbacks-api-interfaces-dynamicswebapi.expand.md)[] |  A String or Array of Expand Objects representing the $expand Query Option value to control which related records need to be returned. |
+| `Optional` expand | [Expand](callbacks-api-interfaces-dynamicswebapi.expand)[] |  A String or Array of Expand Objects representing the $expand Query Option value to control which related records need to be returned. |
 
 **Returns:** `void`
 
@@ -727,7 +727,7 @@ ___
 
 ###  retrieveAllRequest
 
-▸ **retrieveAllRequest**(request: *[RetrieveMultipleRequest](callbacks-api-interfaces-dynamicswebapi.retrievemultiplerequest.md)*, successCallback: *`Function`*, errorCallback: *`Function`*): `void`
+▸ **retrieveAllRequest**(request: *[RetrieveMultipleRequest](callbacks-api-interfaces-dynamicswebapi.retrievemultiplerequest)*, successCallback: *`Function`*, errorCallback: *`Function`*): `void`
 
 Sends an asynchronous request to retrieve all records.
 
@@ -735,7 +735,7 @@ Sends an asynchronous request to retrieve all records.
 
 | Name | Type | Description |
 | ------ | ------ | ------ |
-| request | [RetrieveMultipleRequest](callbacks-api-interfaces-dynamicswebapi.retrievemultiplerequest.md) |  An object that represents all possible options for a current request. |
+| request | [RetrieveMultipleRequest](callbacks-api-interfaces-dynamicswebapi.retrievemultiplerequest) |  An object that represents all possible options for a current request. |
 | successCallback | `Function` |  The function that will be passed through and be called by a successful response. |
 | errorCallback | `Function` |  The function that will be passed through and be called by a failed response. |
 
@@ -746,7 +746,7 @@ ___
 
 ###  retrieveAttribute
 
-▸ **retrieveAttribute**(entityKey: *`string`*, attributeKey: *`string`*, successCallback: *`Function`*, errorCallback: *`Function`*, attributeType?: *`string`*, select?: *`string`[]*, expand?: *[Expand](callbacks-api-interfaces-dynamicswebapi.expand.md)[]*): `void`
+▸ **retrieveAttribute**(entityKey: *`string`*, attributeKey: *`string`*, successCallback: *`Function`*, errorCallback: *`Function`*, attributeType?: *`string`*, select?: *`string`[]*, expand?: *[Expand](callbacks-api-interfaces-dynamicswebapi.expand)[]*): `void`
 
 Sends an asynchronous request to retrieve a specific attribute metadata for a specified entity definition.
 
@@ -760,7 +760,7 @@ Sends an asynchronous request to retrieve a specific attribute metadata for a sp
 | errorCallback | `Function` |  The function that will be passed through and be called by a failed response. |
 | `Optional` attributeType | `string` |  Use this parameter to cast the Attribute to a specific type. |
 | `Optional` select | `string`[] |  Use the $select system query option to limit the properties returned. |
-| `Optional` expand | [Expand](callbacks-api-interfaces-dynamicswebapi.expand.md)[] |  A String or Array of Expand Objects representing the $expand Query Option value to control which related records need to be returned. |
+| `Optional` expand | [Expand](callbacks-api-interfaces-dynamicswebapi.expand)[] |  A String or Array of Expand Objects representing the $expand Query Option value to control which related records need to be returned. |
 
 **Returns:** `void`
 
@@ -769,7 +769,7 @@ ___
 
 ###  retrieveAttributes
 
-▸ **retrieveAttributes**(entityKey: *`string`*, successCallback: *`Function`*, errorCallback: *`Function`*, attributeType?: *`string`*, select?: *`string`[]*, filter?: *`string`*, expand?: *[Expand](callbacks-api-interfaces-dynamicswebapi.expand.md)[]*): `void`
+▸ **retrieveAttributes**(entityKey: *`string`*, successCallback: *`Function`*, errorCallback: *`Function`*, attributeType?: *`string`*, select?: *`string`[]*, filter?: *`string`*, expand?: *[Expand](callbacks-api-interfaces-dynamicswebapi.expand)[]*): `void`
 
 Sends an asynchronous request to retrieve attribute metadata for a specified entity definition.
 
@@ -783,7 +783,7 @@ Sends an asynchronous request to retrieve attribute metadata for a specified ent
 | `Optional` attributeType | `string` |  Use this parameter to cast the Attributes to a specific type. |
 | `Optional` select | `string`[] |  Use the $select system query option to limit the properties returned. |
 | `Optional` filter | `string` |  Use the $filter system query option to set criteria for which attribute definitions will be returned. |
-| `Optional` expand | [Expand](callbacks-api-interfaces-dynamicswebapi.expand.md)[] |  A String or Array of Expand Objects representing the $expand Query Option value to control which related records need to be returned. |
+| `Optional` expand | [Expand](callbacks-api-interfaces-dynamicswebapi.expand)[] |  A String or Array of Expand Objects representing the $expand Query Option value to control which related records need to be returned. |
 
 **Returns:** `void`
 
@@ -812,7 +812,7 @@ ___
 
 ###  retrieveEntity
 
-▸ **retrieveEntity**(entityKey: *`string`*, successCallback: *`Function`*, errorCallback: *`Function`*, select?: *`string`[]*, expand?: *[Expand](callbacks-api-interfaces-dynamicswebapi.expand.md)[]*): `void`
+▸ **retrieveEntity**(entityKey: *`string`*, successCallback: *`Function`*, errorCallback: *`Function`*, select?: *`string`[]*, expand?: *[Expand](callbacks-api-interfaces-dynamicswebapi.expand)[]*): `void`
 
 Sends an asynchronous request to retrieve a specific entity definition.
 
@@ -824,7 +824,7 @@ Sends an asynchronous request to retrieve a specific entity definition.
 | successCallback | `Function` |  The function that will be passed through and be called by a successful response. |
 | errorCallback | `Function` |  The function that will be passed through and be called by a failed response. |
 | `Optional` select | `string`[] |  Use the $select system query option to limit the properties returned. |
-| `Optional` expand | [Expand](callbacks-api-interfaces-dynamicswebapi.expand.md)[] |  A String or Array of Expand Objects representing the $expand Query Option value to control which related records need to be returned. |
+| `Optional` expand | [Expand](callbacks-api-interfaces-dynamicswebapi.expand)[] |  A String or Array of Expand Objects representing the $expand Query Option value to control which related records need to be returned. |
 
 **Returns:** `void`
 
@@ -896,7 +896,7 @@ ___
 
 ###  retrieveMultipleRequest
 
-▸ **retrieveMultipleRequest**(request: *[RetrieveMultipleRequest](callbacks-api-interfaces-dynamicswebapi.retrievemultiplerequest.md)*, successCallback: *`Function`*, errorCallback: *`Function`*): `void`
+▸ **retrieveMultipleRequest**(request: *[RetrieveMultipleRequest](callbacks-api-interfaces-dynamicswebapi.retrievemultiplerequest)*, successCallback: *`Function`*, errorCallback: *`Function`*): `void`
 
 Sends an asynchronous request to retrieve records.
 
@@ -904,7 +904,7 @@ Sends an asynchronous request to retrieve records.
 
 | Name | Type | Description |
 | ------ | ------ | ------ |
-| request | [RetrieveMultipleRequest](callbacks-api-interfaces-dynamicswebapi.retrievemultiplerequest.md) |  An object that represents all possible options for a current request. |
+| request | [RetrieveMultipleRequest](callbacks-api-interfaces-dynamicswebapi.retrievemultiplerequest) |  An object that represents all possible options for a current request. |
 | successCallback | `Function` |  The function that will be passed through and be called by a successful response. |
 | errorCallback | `Function` |  The function that will be passed through and be called by a failed response. |
 
@@ -957,7 +957,7 @@ ___
 
 ###  retrieveRequest
 
-▸ **retrieveRequest**(request: *[RetrieveRequest](callbacks-api-interfaces-dynamicswebapi.retrieverequest.md)*, successCallback: *`Function`*, errorCallback: *`Function`*): `void`
+▸ **retrieveRequest**(request: *[RetrieveRequest](callbacks-api-interfaces-dynamicswebapi.retrieverequest)*, successCallback: *`Function`*, errorCallback: *`Function`*): `void`
 
 Sends an asynchronous request to retrieve a record.
 
@@ -965,7 +965,7 @@ Sends an asynchronous request to retrieve a record.
 
 | Name | Type | Description |
 | ------ | ------ | ------ |
-| request | [RetrieveRequest](callbacks-api-interfaces-dynamicswebapi.retrieverequest.md) |  An object that represents all possible options for a current request. |
+| request | [RetrieveRequest](callbacks-api-interfaces-dynamicswebapi.retrieverequest) |  An object that represents all possible options for a current request. |
 | successCallback | `Function` |  The function that will be passed through and be called by a successful response. |
 | errorCallback | `Function` |  The function that will be passed through and be called by a failed response. |
 
@@ -976,7 +976,7 @@ ___
 
 ###  setConfig
 
-▸ **setConfig**(config: *[Config](callbacks-api-interfaces-dynamicswebapi.config.md)*): `void`
+▸ **setConfig**(config: *[Config](callbacks-api-interfaces-dynamicswebapi.config)*): `void`
 
 Sets DynamicsWebApi configuration parameters.
 
@@ -986,7 +986,7 @@ Sets DynamicsWebApi configuration parameters.
 
 | Name | Type | Description |
 | ------ | ------ | ------ |
-| config | [Config](callbacks-api-interfaces-dynamicswebapi.config.md) |  configuration object |
+| config | [Config](callbacks-api-interfaces-dynamicswebapi.config) |  configuration object |
 
 **Returns:** `void`
 
@@ -1112,7 +1112,7 @@ ___
 
 ###  updateRequest
 
-▸ **updateRequest**(request: *[UpdateRequest](callbacks-api-interfaces-dynamicswebapi.updaterequest.md)*, successCallback: *`Function`*, errorCallback: *`Function`*): `void`
+▸ **updateRequest**(request: *[UpdateRequest](callbacks-api-interfaces-dynamicswebapi.updaterequest)*, successCallback: *`Function`*, errorCallback: *`Function`*): `void`
 
 Sends an asynchronous request to update a record.
 
@@ -1120,7 +1120,7 @@ Sends an asynchronous request to update a record.
 
 | Name | Type | Description |
 | ------ | ------ | ------ |
-| request | [UpdateRequest](callbacks-api-interfaces-dynamicswebapi.updaterequest.md) |  An object that represents all possible options for a current request. |
+| request | [UpdateRequest](callbacks-api-interfaces-dynamicswebapi.updaterequest) |  An object that represents all possible options for a current request. |
 | successCallback | `Function` |  The function that will be passed through and be called by a successful response. |
 | errorCallback | `Function` |  The function that will be passed through and be called by a failed response. |
 
@@ -1177,7 +1177,7 @@ ___
 
 ###  upsertRequest
 
-▸ **upsertRequest**(request: *[UpsertRequest](callbacks-api-interfaces-dynamicswebapi.upsertrequest.md)*, successCallback: *`Function`*, errorCallback: *`Function`*): `void`
+▸ **upsertRequest**(request: *[UpsertRequest](callbacks-api-interfaces-dynamicswebapi.upsertrequest)*, successCallback: *`Function`*, errorCallback: *`Function`*): `void`
 
 Sends an asynchronous request to upsert a record.
 
@@ -1185,7 +1185,7 @@ Sends an asynchronous request to upsert a record.
 
 | Name | Type | Description |
 | ------ | ------ | ------ |
-| request | [UpsertRequest](callbacks-api-interfaces-dynamicswebapi.upsertrequest.md) |  An object that represents all possible options for a current request. |
+| request | [UpsertRequest](callbacks-api-interfaces-dynamicswebapi.upsertrequest) |  An object that represents all possible options for a current request. |
 | successCallback | `Function` |  The function that will be passed through and be called by a successful response. |
 | errorCallback | `Function` |  The function that will be passed through and be called by a failed response. |
 

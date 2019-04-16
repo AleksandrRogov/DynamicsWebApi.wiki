@@ -4,7 +4,7 @@ title: Config
 sidebar_label: Config
 ---
 
-[dynamics-web-api](callbacks-api-readme.md) > [DynamicsWebApi](callbacks-api-classes-dynamicswebapi.md) > [Config](callbacks-api-interfaces-dynamicswebapi.config.md)
+[dynamics-web-api](callbacks-api-readme) > [DynamicsWebApi](callbacks-api-classes-dynamicswebapi) > [Config](callbacks-api-interfaces-dynamicswebapi.config)
 
 ## Interface
 
@@ -14,15 +14,15 @@ sidebar_label: Config
 
 ### Properties
 
-* [impersonate](callbacks-api-interfaces-dynamicswebapi.config.md#impersonate)
-* [includeAnnotations](callbacks-api-interfaces-dynamicswebapi.config.md#includeannotations)
-* [maxPageSize](callbacks-api-interfaces-dynamicswebapi.config.md#maxpagesize)
-* [onTokenRefresh](callbacks-api-interfaces-dynamicswebapi.config.md#ontokenrefresh)
-* [returnRepresentation](callbacks-api-interfaces-dynamicswebapi.config.md#returnrepresentation)
-* [timeout](callbacks-api-interfaces-dynamicswebapi.config.md#timeout)
-* [useEntityNames](callbacks-api-interfaces-dynamicswebapi.config.md#useentitynames)
-* [webApiUrl](callbacks-api-interfaces-dynamicswebapi.config.md#webapiurl)
-* [webApiVersion](callbacks-api-interfaces-dynamicswebapi.config.md#webapiversion)
+* [impersonate](callbacks-api-interfaces-dynamicswebapi.config#impersonate)
+* [includeAnnotations](callbacks-api-interfaces-dynamicswebapi.config#includeannotations)
+* [maxPageSize](callbacks-api-interfaces-dynamicswebapi.config#maxpagesize)
+* [onTokenRefresh](callbacks-api-interfaces-dynamicswebapi.config#ontokenrefresh)
+* [returnRepresentation](callbacks-api-interfaces-dynamicswebapi.config#returnrepresentation)
+* [timeout](callbacks-api-interfaces-dynamicswebapi.config#timeout)
+* [useEntityNames](callbacks-api-interfaces-dynamicswebapi.config#useentitynames)
+* [webApiUrl](callbacks-api-interfaces-dynamicswebapi.config#webapiurl)
+* [webApiVersion](callbacks-api-interfaces-dynamicswebapi.config#webapiversion)
 
 ---
 
@@ -64,13 +64,13 @@ ___
 A function that is called when a security token needs to be refreshed.
 
 #### Type declaration
-▸(callback: *[OnTokenAcquiredCallback](callbacks-api-interfaces-dynamicswebapi.ontokenacquiredcallback.md)*): `void`
+▸(callback: *[OnTokenAcquiredCallback](callbacks-api-interfaces-dynamicswebapi.ontokenacquiredcallback)*): `void`
 
 **Parameters:**
 
 | Name | Type |
 | ------ | ------ |
-| callback | [OnTokenAcquiredCallback](callbacks-api-interfaces-dynamicswebapi.ontokenacquiredcallback.md) |
+| callback | [OnTokenAcquiredCallback](callbacks-api-interfaces-dynamicswebapi.ontokenacquiredcallback) |
 
 **Returns:** `void`
 

@@ -4,26 +4,26 @@ title: DeleteRequest
 sidebar_label: DeleteRequest
 ---
 
-[dynamics-web-api](callbacks-api-readme.md) > [DynamicsWebApi](callbacks-api-classes-dynamicswebapi.md) > [DeleteRequest](callbacks-api-interfaces-dynamicswebapi.deleterequest.md)
+[dynamics-web-api](callbacks-api-readme) > [DynamicsWebApi](callbacks-api-classes-dynamicswebapi) > [DeleteRequest](callbacks-api-interfaces-dynamicswebapi.deleterequest)
 
 ## Interface
 
 ## Hierarchy
 
-↳  [CRUDRequest](callbacks-api-interfaces-dynamicswebapi.crudrequest.md)
+↳  [CRUDRequest](callbacks-api-interfaces-dynamicswebapi.crudrequest)
 
 **↳ DeleteRequest**
 
 ### Properties
 
-* [async](callbacks-api-interfaces-dynamicswebapi.deleterequest.md#async)
-* [collection](callbacks-api-interfaces-dynamicswebapi.deleterequest.md#collection)
-* [id](callbacks-api-interfaces-dynamicswebapi.deleterequest.md#id)
-* [ifmatch](callbacks-api-interfaces-dynamicswebapi.deleterequest.md#ifmatch)
-* [impersonate](callbacks-api-interfaces-dynamicswebapi.deleterequest.md#impersonate)
-* [key](callbacks-api-interfaces-dynamicswebapi.deleterequest.md#key)
-* [noCache](callbacks-api-interfaces-dynamicswebapi.deleterequest.md#nocache)
-* [token](callbacks-api-interfaces-dynamicswebapi.deleterequest.md#token)
+* [async](callbacks-api-interfaces-dynamicswebapi.deleterequest#async)
+* [collection](callbacks-api-interfaces-dynamicswebapi.deleterequest#collection)
+* [id](callbacks-api-interfaces-dynamicswebapi.deleterequest#id)
+* [ifmatch](callbacks-api-interfaces-dynamicswebapi.deleterequest#ifmatch)
+* [impersonate](callbacks-api-interfaces-dynamicswebapi.deleterequest#impersonate)
+* [key](callbacks-api-interfaces-dynamicswebapi.deleterequest#key)
+* [noCache](callbacks-api-interfaces-dynamicswebapi.deleterequest#nocache)
+* [token](callbacks-api-interfaces-dynamicswebapi.deleterequest#token)
 
 ---
 

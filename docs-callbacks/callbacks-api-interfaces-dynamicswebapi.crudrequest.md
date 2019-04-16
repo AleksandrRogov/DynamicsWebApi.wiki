@@ -4,33 +4,33 @@ title: CRUDRequest
 sidebar_label: CRUDRequest
 ---
 
-[dynamics-web-api](callbacks-api-readme.md) > [DynamicsWebApi](callbacks-api-classes-dynamicswebapi.md) > [CRUDRequest](callbacks-api-interfaces-dynamicswebapi.crudrequest.md)
+[dynamics-web-api](callbacks-api-readme) > [DynamicsWebApi](callbacks-api-classes-dynamicswebapi) > [CRUDRequest](callbacks-api-interfaces-dynamicswebapi.crudrequest)
 
 ## Interface
 
 ## Hierarchy
 
- [Request](callbacks-api-interfaces-dynamicswebapi.request.md)
+ [Request](callbacks-api-interfaces-dynamicswebapi.request)
 
 **↳ CRUDRequest**
 
-↳  [CreateRequest](callbacks-api-interfaces-dynamicswebapi.createrequest.md)
+↳  [CreateRequest](callbacks-api-interfaces-dynamicswebapi.createrequest)
 
-↳  [UpdateRequestBase](callbacks-api-interfaces-dynamicswebapi.updaterequestbase.md)
+↳  [UpdateRequestBase](callbacks-api-interfaces-dynamicswebapi.updaterequestbase)
 
-↳  [DeleteRequest](callbacks-api-interfaces-dynamicswebapi.deleterequest.md)
+↳  [DeleteRequest](callbacks-api-interfaces-dynamicswebapi.deleterequest)
 
-↳  [RetrieveRequest](callbacks-api-interfaces-dynamicswebapi.retrieverequest.md)
+↳  [RetrieveRequest](callbacks-api-interfaces-dynamicswebapi.retrieverequest)
 
 ### Properties
 
-* [async](callbacks-api-interfaces-dynamicswebapi.crudrequest.md#async)
-* [collection](callbacks-api-interfaces-dynamicswebapi.crudrequest.md#collection)
-* [id](callbacks-api-interfaces-dynamicswebapi.crudrequest.md#id)
-* [impersonate](callbacks-api-interfaces-dynamicswebapi.crudrequest.md#impersonate)
-* [key](callbacks-api-interfaces-dynamicswebapi.crudrequest.md#key)
-* [noCache](callbacks-api-interfaces-dynamicswebapi.crudrequest.md#nocache)
-* [token](callbacks-api-interfaces-dynamicswebapi.crudrequest.md#token)
+* [async](callbacks-api-interfaces-dynamicswebapi.crudrequest#async)
+* [collection](callbacks-api-interfaces-dynamicswebapi.crudrequest#collection)
+* [id](callbacks-api-interfaces-dynamicswebapi.crudrequest#id)
+* [impersonate](callbacks-api-interfaces-dynamicswebapi.crudrequest#impersonate)
+* [key](callbacks-api-interfaces-dynamicswebapi.crudrequest#key)
+* [noCache](callbacks-api-interfaces-dynamicswebapi.crudrequest#nocache)
+* [token](callbacks-api-interfaces-dynamicswebapi.crudrequest#token)
 
 ---
 

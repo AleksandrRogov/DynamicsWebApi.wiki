@@ -4,36 +4,36 @@ title: RetrieveRequest
 sidebar_label: RetrieveRequest
 ---
 
-[dynamics-web-api](callbacks-api-readme.md) > [DynamicsWebApi](callbacks-api-classes-dynamicswebapi.md) > [RetrieveRequest](callbacks-api-interfaces-dynamicswebapi.retrieverequest.md)
+[dynamics-web-api](callbacks-api-readme) > [DynamicsWebApi](callbacks-api-classes-dynamicswebapi) > [RetrieveRequest](callbacks-api-interfaces-dynamicswebapi.retrieverequest)
 
 ## Interface
 
 ## Hierarchy
 
-↳  [CRUDRequest](callbacks-api-interfaces-dynamicswebapi.crudrequest.md)
+↳  [CRUDRequest](callbacks-api-interfaces-dynamicswebapi.crudrequest)
 
 **↳ RetrieveRequest**
 
 ### Properties
 
-* [async](callbacks-api-interfaces-dynamicswebapi.retrieverequest.md#async)
-* [collection](callbacks-api-interfaces-dynamicswebapi.retrieverequest.md#collection)
-* [expand](callbacks-api-interfaces-dynamicswebapi.retrieverequest.md#expand)
-* [filter](callbacks-api-interfaces-dynamicswebapi.retrieverequest.md#filter)
-* [id](callbacks-api-interfaces-dynamicswebapi.retrieverequest.md#id)
-* [ifmatch](callbacks-api-interfaces-dynamicswebapi.retrieverequest.md#ifmatch)
-* [ifnonematch](callbacks-api-interfaces-dynamicswebapi.retrieverequest.md#ifnonematch)
-* [impersonate](callbacks-api-interfaces-dynamicswebapi.retrieverequest.md#impersonate)
-* [includeAnnotations](callbacks-api-interfaces-dynamicswebapi.retrieverequest.md#includeannotations)
-* [key](callbacks-api-interfaces-dynamicswebapi.retrieverequest.md#key)
-* [metadataAttributeType](callbacks-api-interfaces-dynamicswebapi.retrieverequest.md#metadataattributetype)
-* [navigationProperty](callbacks-api-interfaces-dynamicswebapi.retrieverequest.md#navigationproperty)
-* [navigationPropertyKey](callbacks-api-interfaces-dynamicswebapi.retrieverequest.md#navigationpropertykey)
-* [noCache](callbacks-api-interfaces-dynamicswebapi.retrieverequest.md#nocache)
-* [savedQuery](callbacks-api-interfaces-dynamicswebapi.retrieverequest.md#savedquery)
-* [select](callbacks-api-interfaces-dynamicswebapi.retrieverequest.md#select)
-* [token](callbacks-api-interfaces-dynamicswebapi.retrieverequest.md#token)
-* [userQuery](callbacks-api-interfaces-dynamicswebapi.retrieverequest.md#userquery)
+* [async](callbacks-api-interfaces-dynamicswebapi.retrieverequest#async)
+* [collection](callbacks-api-interfaces-dynamicswebapi.retrieverequest#collection)
+* [expand](callbacks-api-interfaces-dynamicswebapi.retrieverequest#expand)
+* [filter](callbacks-api-interfaces-dynamicswebapi.retrieverequest#filter)
+* [id](callbacks-api-interfaces-dynamicswebapi.retrieverequest#id)
+* [ifmatch](callbacks-api-interfaces-dynamicswebapi.retrieverequest#ifmatch)
+* [ifnonematch](callbacks-api-interfaces-dynamicswebapi.retrieverequest#ifnonematch)
+* [impersonate](callbacks-api-interfaces-dynamicswebapi.retrieverequest#impersonate)
+* [includeAnnotations](callbacks-api-interfaces-dynamicswebapi.retrieverequest#includeannotations)
+* [key](callbacks-api-interfaces-dynamicswebapi.retrieverequest#key)
+* [metadataAttributeType](callbacks-api-interfaces-dynamicswebapi.retrieverequest#metadataattributetype)
+* [navigationProperty](callbacks-api-interfaces-dynamicswebapi.retrieverequest#navigationproperty)
+* [navigationPropertyKey](callbacks-api-interfaces-dynamicswebapi.retrieverequest#navigationpropertykey)
+* [noCache](callbacks-api-interfaces-dynamicswebapi.retrieverequest#nocache)
+* [savedQuery](callbacks-api-interfaces-dynamicswebapi.retrieverequest#savedquery)
+* [select](callbacks-api-interfaces-dynamicswebapi.retrieverequest#select)
+* [token](callbacks-api-interfaces-dynamicswebapi.retrieverequest#token)
+* [userQuery](callbacks-api-interfaces-dynamicswebapi.retrieverequest#userquery)
 
 ---
 
@@ -61,7 +61,7 @@ ___
 
 ### `<Optional>` expand
 
-**● expand**: *[Expand](callbacks-api-interfaces-dynamicswebapi.expand.md)[]*
+**● expand**: *[Expand](callbacks-api-interfaces-dynamicswebapi.expand)[]*
 
 An array of Expand Objects(described below the table) representing the $expand OData System Query Option value to control which related records are also returned.
 

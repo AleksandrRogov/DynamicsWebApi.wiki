@@ -4,30 +4,30 @@ title: RetrieveMultipleRequest
 sidebar_label: RetrieveMultipleRequest
 ---
 
-[dynamics-web-api](callbacks-api-readme.md) > [DynamicsWebApi](callbacks-api-classes-dynamicswebapi.md) > [RetrieveMultipleRequest](callbacks-api-interfaces-dynamicswebapi.retrievemultiplerequest.md)
+[dynamics-web-api](callbacks-api-readme) > [DynamicsWebApi](callbacks-api-classes-dynamicswebapi) > [RetrieveMultipleRequest](callbacks-api-interfaces-dynamicswebapi.retrievemultiplerequest)
 
 ## Interface
 
 ## Hierarchy
 
- [Request](callbacks-api-interfaces-dynamicswebapi.request.md)
+ [Request](callbacks-api-interfaces-dynamicswebapi.request)
 
 **↳ RetrieveMultipleRequest**
 
 ### Properties
 
-* [async](callbacks-api-interfaces-dynamicswebapi.retrievemultiplerequest.md#async)
-* [collection](callbacks-api-interfaces-dynamicswebapi.retrievemultiplerequest.md#collection)
-* [count](callbacks-api-interfaces-dynamicswebapi.retrievemultiplerequest.md#count)
-* [filter](callbacks-api-interfaces-dynamicswebapi.retrievemultiplerequest.md#filter)
-* [impersonate](callbacks-api-interfaces-dynamicswebapi.retrievemultiplerequest.md#impersonate)
-* [includeAnnotations](callbacks-api-interfaces-dynamicswebapi.retrievemultiplerequest.md#includeannotations)
-* [maxPageSize](callbacks-api-interfaces-dynamicswebapi.retrievemultiplerequest.md#maxpagesize)
-* [noCache](callbacks-api-interfaces-dynamicswebapi.retrievemultiplerequest.md#nocache)
-* [orderBy](callbacks-api-interfaces-dynamicswebapi.retrievemultiplerequest.md#orderby)
-* [select](callbacks-api-interfaces-dynamicswebapi.retrievemultiplerequest.md#select)
-* [token](callbacks-api-interfaces-dynamicswebapi.retrievemultiplerequest.md#token)
-* [top](callbacks-api-interfaces-dynamicswebapi.retrievemultiplerequest.md#top)
+* [async](callbacks-api-interfaces-dynamicswebapi.retrievemultiplerequest#async)
+* [collection](callbacks-api-interfaces-dynamicswebapi.retrievemultiplerequest#collection)
+* [count](callbacks-api-interfaces-dynamicswebapi.retrievemultiplerequest#count)
+* [filter](callbacks-api-interfaces-dynamicswebapi.retrievemultiplerequest#filter)
+* [impersonate](callbacks-api-interfaces-dynamicswebapi.retrievemultiplerequest#impersonate)
+* [includeAnnotations](callbacks-api-interfaces-dynamicswebapi.retrievemultiplerequest#includeannotations)
+* [maxPageSize](callbacks-api-interfaces-dynamicswebapi.retrievemultiplerequest#maxpagesize)
+* [noCache](callbacks-api-interfaces-dynamicswebapi.retrievemultiplerequest#nocache)
+* [orderBy](callbacks-api-interfaces-dynamicswebapi.retrievemultiplerequest#orderby)
+* [select](callbacks-api-interfaces-dynamicswebapi.retrievemultiplerequest#select)
+* [token](callbacks-api-interfaces-dynamicswebapi.retrievemultiplerequest#token)
+* [top](callbacks-api-interfaces-dynamicswebapi.retrievemultiplerequest#top)
 
 ---
 

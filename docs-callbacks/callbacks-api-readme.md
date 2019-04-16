@@ -6,7 +6,7 @@ sidebar_label: dynamics-web-api
 
 ### Classes
 
-* [DynamicsWebApi](callbacks-api-classes-dynamicswebapi.md)
+* [DynamicsWebApi](callbacks-api-classes-dynamicswebapi)
 
 ---
 

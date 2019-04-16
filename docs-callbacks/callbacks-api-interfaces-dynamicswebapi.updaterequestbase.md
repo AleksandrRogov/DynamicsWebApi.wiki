@@ -4,36 +4,36 @@ title: UpdateRequestBase
 sidebar_label: UpdateRequestBase
 ---
 
-[dynamics-web-api](callbacks-api-readme.md) > [DynamicsWebApi](callbacks-api-classes-dynamicswebapi.md) > [UpdateRequestBase](callbacks-api-interfaces-dynamicswebapi.updaterequestbase.md)
+[dynamics-web-api](callbacks-api-readme) > [DynamicsWebApi](callbacks-api-classes-dynamicswebapi) > [UpdateRequestBase](callbacks-api-interfaces-dynamicswebapi.updaterequestbase)
 
 ## Interface
 
 ## Hierarchy
 
-↳  [CRUDRequest](callbacks-api-interfaces-dynamicswebapi.crudrequest.md)
+↳  [CRUDRequest](callbacks-api-interfaces-dynamicswebapi.crudrequest)
 
 **↳ UpdateRequestBase**
 
-↳  [UpdateRequest](callbacks-api-interfaces-dynamicswebapi.updaterequest.md)
+↳  [UpdateRequest](callbacks-api-interfaces-dynamicswebapi.updaterequest)
 
-↳  [UpsertRequest](callbacks-api-interfaces-dynamicswebapi.upsertrequest.md)
+↳  [UpsertRequest](callbacks-api-interfaces-dynamicswebapi.upsertrequest)
 
 ### Properties
 
-* [async](callbacks-api-interfaces-dynamicswebapi.updaterequestbase.md#async)
-* [collection](callbacks-api-interfaces-dynamicswebapi.updaterequestbase.md#collection)
-* [duplicateDetection](callbacks-api-interfaces-dynamicswebapi.updaterequestbase.md#duplicatedetection)
-* [entity](callbacks-api-interfaces-dynamicswebapi.updaterequestbase.md#entity)
-* [expand](callbacks-api-interfaces-dynamicswebapi.updaterequestbase.md#expand)
-* [id](callbacks-api-interfaces-dynamicswebapi.updaterequestbase.md#id)
-* [ifmatch](callbacks-api-interfaces-dynamicswebapi.updaterequestbase.md#ifmatch)
-* [impersonate](callbacks-api-interfaces-dynamicswebapi.updaterequestbase.md#impersonate)
-* [includeAnnotations](callbacks-api-interfaces-dynamicswebapi.updaterequestbase.md#includeannotations)
-* [key](callbacks-api-interfaces-dynamicswebapi.updaterequestbase.md#key)
-* [noCache](callbacks-api-interfaces-dynamicswebapi.updaterequestbase.md#nocache)
-* [returnRepresentation](callbacks-api-interfaces-dynamicswebapi.updaterequestbase.md#returnrepresentation)
-* [select](callbacks-api-interfaces-dynamicswebapi.updaterequestbase.md#select)
-* [token](callbacks-api-interfaces-dynamicswebapi.updaterequestbase.md#token)
+* [async](callbacks-api-interfaces-dynamicswebapi.updaterequestbase#async)
+* [collection](callbacks-api-interfaces-dynamicswebapi.updaterequestbase#collection)
+* [duplicateDetection](callbacks-api-interfaces-dynamicswebapi.updaterequestbase#duplicatedetection)
+* [entity](callbacks-api-interfaces-dynamicswebapi.updaterequestbase#entity)
+* [expand](callbacks-api-interfaces-dynamicswebapi.updaterequestbase#expand)
+* [id](callbacks-api-interfaces-dynamicswebapi.updaterequestbase#id)
+* [ifmatch](callbacks-api-interfaces-dynamicswebapi.updaterequestbase#ifmatch)
+* [impersonate](callbacks-api-interfaces-dynamicswebapi.updaterequestbase#impersonate)
+* [includeAnnotations](callbacks-api-interfaces-dynamicswebapi.updaterequestbase#includeannotations)
+* [key](callbacks-api-interfaces-dynamicswebapi.updaterequestbase#key)
+* [noCache](callbacks-api-interfaces-dynamicswebapi.updaterequestbase#nocache)
+* [returnRepresentation](callbacks-api-interfaces-dynamicswebapi.updaterequestbase#returnrepresentation)
+* [select](callbacks-api-interfaces-dynamicswebapi.updaterequestbase#select)
+* [token](callbacks-api-interfaces-dynamicswebapi.updaterequestbase#token)
 
 ---
 
@@ -79,7 +79,7 @@ ___
 
 ### `<Optional>` expand
 
-**● expand**: *[Expand](callbacks-api-interfaces-dynamicswebapi.expand.md)[]*
+**● expand**: *[Expand](callbacks-api-interfaces-dynamicswebapi.expand)[]*
 
 An array of Expand Objects(described below the table) representing the $expand OData System Query Option value to control which related records are also returned.
 

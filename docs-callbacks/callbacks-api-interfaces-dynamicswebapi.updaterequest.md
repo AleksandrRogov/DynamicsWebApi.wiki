@@ -4,33 +4,33 @@ title: UpdateRequest
 sidebar_label: UpdateRequest
 ---
 
-[dynamics-web-api](callbacks-api-readme.md) > [DynamicsWebApi](callbacks-api-classes-dynamicswebapi.md) > [UpdateRequest](callbacks-api-interfaces-dynamicswebapi.updaterequest.md)
+[dynamics-web-api](callbacks-api-readme) > [DynamicsWebApi](callbacks-api-classes-dynamicswebapi) > [UpdateRequest](callbacks-api-interfaces-dynamicswebapi.updaterequest)
 
 ## Interface
 
 ## Hierarchy
 
-↳  [UpdateRequestBase](callbacks-api-interfaces-dynamicswebapi.updaterequestbase.md)
+↳  [UpdateRequestBase](callbacks-api-interfaces-dynamicswebapi.updaterequestbase)
 
 **↳ UpdateRequest**
 
 ### Properties
 
-* [async](callbacks-api-interfaces-dynamicswebapi.updaterequest.md#async)
-* [collection](callbacks-api-interfaces-dynamicswebapi.updaterequest.md#collection)
-* [duplicateDetection](callbacks-api-interfaces-dynamicswebapi.updaterequest.md#duplicatedetection)
-* [entity](callbacks-api-interfaces-dynamicswebapi.updaterequest.md#entity)
-* [expand](callbacks-api-interfaces-dynamicswebapi.updaterequest.md#expand)
-* [id](callbacks-api-interfaces-dynamicswebapi.updaterequest.md#id)
-* [ifmatch](callbacks-api-interfaces-dynamicswebapi.updaterequest.md#ifmatch)
-* [impersonate](callbacks-api-interfaces-dynamicswebapi.updaterequest.md#impersonate)
-* [includeAnnotations](callbacks-api-interfaces-dynamicswebapi.updaterequest.md#includeannotations)
-* [key](callbacks-api-interfaces-dynamicswebapi.updaterequest.md#key)
-* [mergeLabels](callbacks-api-interfaces-dynamicswebapi.updaterequest.md#mergelabels)
-* [noCache](callbacks-api-interfaces-dynamicswebapi.updaterequest.md#nocache)
-* [returnRepresentation](callbacks-api-interfaces-dynamicswebapi.updaterequest.md#returnrepresentation)
-* [select](callbacks-api-interfaces-dynamicswebapi.updaterequest.md#select)
-* [token](callbacks-api-interfaces-dynamicswebapi.updaterequest.md#token)
+* [async](callbacks-api-interfaces-dynamicswebapi.updaterequest#async)
+* [collection](callbacks-api-interfaces-dynamicswebapi.updaterequest#collection)
+* [duplicateDetection](callbacks-api-interfaces-dynamicswebapi.updaterequest#duplicatedetection)
+* [entity](callbacks-api-interfaces-dynamicswebapi.updaterequest#entity)
+* [expand](callbacks-api-interfaces-dynamicswebapi.updaterequest#expand)
+* [id](callbacks-api-interfaces-dynamicswebapi.updaterequest#id)
+* [ifmatch](callbacks-api-interfaces-dynamicswebapi.updaterequest#ifmatch)
+* [impersonate](callbacks-api-interfaces-dynamicswebapi.updaterequest#impersonate)
+* [includeAnnotations](callbacks-api-interfaces-dynamicswebapi.updaterequest#includeannotations)
+* [key](callbacks-api-interfaces-dynamicswebapi.updaterequest#key)
+* [mergeLabels](callbacks-api-interfaces-dynamicswebapi.updaterequest#mergelabels)
+* [noCache](callbacks-api-interfaces-dynamicswebapi.updaterequest#nocache)
+* [returnRepresentation](callbacks-api-interfaces-dynamicswebapi.updaterequest#returnrepresentation)
+* [select](callbacks-api-interfaces-dynamicswebapi.updaterequest#select)
+* [token](callbacks-api-interfaces-dynamicswebapi.updaterequest#token)
 
 ---
 
@@ -76,7 +76,7 @@ ___
 
 ### `<Optional>` expand
 
-**● expand**: *[Expand](callbacks-api-interfaces-dynamicswebapi.expand.md)[]*
+**● expand**: *[Expand](callbacks-api-interfaces-dynamicswebapi.expand)[]*
 
 An array of Expand Objects(described below the table) representing the $expand OData System Query Option value to control which related records are also returned.
 

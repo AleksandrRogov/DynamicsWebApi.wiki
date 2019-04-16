@@ -4,36 +4,36 @@ title: UpsertRequest
 sidebar_label: UpsertRequest
 ---
 
-[dynamics-web-api](callbacks-api-readme.md) > [DynamicsWebApi](callbacks-api-classes-dynamicswebapi.md) > [UpsertRequest](callbacks-api-interfaces-dynamicswebapi.upsertrequest.md)
+[dynamics-web-api](callbacks-api-readme) > [DynamicsWebApi](callbacks-api-classes-dynamicswebapi) > [UpsertRequest](callbacks-api-interfaces-dynamicswebapi.upsertrequest)
 
 ## Interface
 
 ## Hierarchy
 
-↳  [UpdateRequestBase](callbacks-api-interfaces-dynamicswebapi.updaterequestbase.md)
+↳  [UpdateRequestBase](callbacks-api-interfaces-dynamicswebapi.updaterequestbase)
 
 **↳ UpsertRequest**
 
 ### Properties
 
-* [async](callbacks-api-interfaces-dynamicswebapi.upsertrequest.md#async)
-* [collection](callbacks-api-interfaces-dynamicswebapi.upsertrequest.md#collection)
-* [duplicateDetection](callbacks-api-interfaces-dynamicswebapi.upsertrequest.md#duplicatedetection)
-* [entity](callbacks-api-interfaces-dynamicswebapi.upsertrequest.md#entity)
-* [expand](callbacks-api-interfaces-dynamicswebapi.upsertrequest.md#expand)
-* [id](callbacks-api-interfaces-dynamicswebapi.upsertrequest.md#id)
-* [ifmatch](callbacks-api-interfaces-dynamicswebapi.upsertrequest.md#ifmatch)
-* [ifnonematch](callbacks-api-interfaces-dynamicswebapi.upsertrequest.md#ifnonematch)
-* [impersonate](callbacks-api-interfaces-dynamicswebapi.upsertrequest.md#impersonate)
-* [includeAnnotations](callbacks-api-interfaces-dynamicswebapi.upsertrequest.md#includeannotations)
-* [key](callbacks-api-interfaces-dynamicswebapi.upsertrequest.md#key)
-* [metadataAttributeType](callbacks-api-interfaces-dynamicswebapi.upsertrequest.md#metadataattributetype)
-* [navigationProperty](callbacks-api-interfaces-dynamicswebapi.upsertrequest.md#navigationproperty)
-* [navigationPropertyKey](callbacks-api-interfaces-dynamicswebapi.upsertrequest.md#navigationpropertykey)
-* [noCache](callbacks-api-interfaces-dynamicswebapi.upsertrequest.md#nocache)
-* [returnRepresentation](callbacks-api-interfaces-dynamicswebapi.upsertrequest.md#returnrepresentation)
-* [select](callbacks-api-interfaces-dynamicswebapi.upsertrequest.md#select)
-* [token](callbacks-api-interfaces-dynamicswebapi.upsertrequest.md#token)
+* [async](callbacks-api-interfaces-dynamicswebapi.upsertrequest#async)
+* [collection](callbacks-api-interfaces-dynamicswebapi.upsertrequest#collection)
+* [duplicateDetection](callbacks-api-interfaces-dynamicswebapi.upsertrequest#duplicatedetection)
+* [entity](callbacks-api-interfaces-dynamicswebapi.upsertrequest#entity)
+* [expand](callbacks-api-interfaces-dynamicswebapi.upsertrequest#expand)
+* [id](callbacks-api-interfaces-dynamicswebapi.upsertrequest#id)
+* [ifmatch](callbacks-api-interfaces-dynamicswebapi.upsertrequest#ifmatch)
+* [ifnonematch](callbacks-api-interfaces-dynamicswebapi.upsertrequest#ifnonematch)
+* [impersonate](callbacks-api-interfaces-dynamicswebapi.upsertrequest#impersonate)
+* [includeAnnotations](callbacks-api-interfaces-dynamicswebapi.upsertrequest#includeannotations)
+* [key](callbacks-api-interfaces-dynamicswebapi.upsertrequest#key)
+* [metadataAttributeType](callbacks-api-interfaces-dynamicswebapi.upsertrequest#metadataattributetype)
+* [navigationProperty](callbacks-api-interfaces-dynamicswebapi.upsertrequest#navigationproperty)
+* [navigationPropertyKey](callbacks-api-interfaces-dynamicswebapi.upsertrequest#navigationpropertykey)
+* [noCache](callbacks-api-interfaces-dynamicswebapi.upsertrequest#nocache)
+* [returnRepresentation](callbacks-api-interfaces-dynamicswebapi.upsertrequest#returnrepresentation)
+* [select](callbacks-api-interfaces-dynamicswebapi.upsertrequest#select)
+* [token](callbacks-api-interfaces-dynamicswebapi.upsertrequest#token)
 
 ---
 
@@ -79,7 +79,7 @@ ___
 
 ### `<Optional>` expand
 
-**● expand**: *[Expand](callbacks-api-interfaces-dynamicswebapi.expand.md)[]*
+**● expand**: *[Expand](callbacks-api-interfaces-dynamicswebapi.expand)[]*
 
 An array of Expand Objects(described below the table) representing the $expand OData System Query Option value to control which related records are also returned.
 
