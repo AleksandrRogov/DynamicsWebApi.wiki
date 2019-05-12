@@ -18,6 +18,7 @@ sidebar_label: CreateRequest
 
 * [async](callbacks-api-interfaces-dynamicswebapi.createrequest#async)
 * [collection](callbacks-api-interfaces-dynamicswebapi.createrequest#collection)
+* [contentId](callbacks-api-interfaces-dynamicswebapi.createrequest#contentid)
 * [duplicateDetection](callbacks-api-interfaces-dynamicswebapi.createrequest#duplicatedetection)
 * [entity](callbacks-api-interfaces-dynamicswebapi.createrequest#entity)
 * [expand](callbacks-api-interfaces-dynamicswebapi.createrequest#expand)
@@ -51,6 +52,15 @@ ___
 **● collection**: *`string`*
 
 The name of the Entity Collection or Entity Logical name.
+
+___
+<a id="contentid"></a>
+
+### `<Optional>` contentId
+
+**● contentId**: *`string`*
+
+BATCH REQUESTS ONLY! Sets Content-ID header or references request in a Change Set.
 
 ___
 <a id="duplicatedetection"></a>

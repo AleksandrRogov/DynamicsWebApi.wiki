@@ -10,13 +10,18 @@ sidebar_label: RequestError
 
 ## Hierarchy
 
-**RequestError**
+ `Error`
+
+**↳ RequestError**
 
 ### Properties
 
+* [Error](api-interfaces-dynamicswebapi.requesterror#error)
 * [code](api-interfaces-dynamicswebapi.requesterror#code)
 * [innererror](api-interfaces-dynamicswebapi.requesterror#innererror)
 * [message](api-interfaces-dynamicswebapi.requesterror#message-1)
+* [name](api-interfaces-dynamicswebapi.requesterror#name)
+* [stack](api-interfaces-dynamicswebapi.requesterror#stack)
 * [status](api-interfaces-dynamicswebapi.requesterror#status)
 * [statusText](api-interfaces-dynamicswebapi.requesterror#statustext)
 
@@ -24,6 +29,13 @@ sidebar_label: RequestError
 
 ## Properties
 
+<a id="error"></a>
+
+###  Error
+
+**● Error**: *`ErrorConstructor`*
+
+___
 <a id="code"></a>
 
 ### `<Optional>` code
@@ -63,6 +75,20 @@ ___
 **● message**: *`string`*
 
 A message describing the error
+
+___
+<a id="name"></a>
+
+###  name
+
+**● name**: *`string`*
+
+___
+<a id="stack"></a>
+
+### `<Optional>` stack
+
+**● stack**: *`string`*
 
 ___
 <a id="status"></a>

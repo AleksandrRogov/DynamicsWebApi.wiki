@@ -18,6 +18,7 @@ sidebar_label: UpdateRequest
 
 * [async](api-interfaces-dynamicswebapi.updaterequest#async)
 * [collection](api-interfaces-dynamicswebapi.updaterequest#collection)
+* [contentId](api-interfaces-dynamicswebapi.updaterequest#contentid)
 * [duplicateDetection](api-interfaces-dynamicswebapi.updaterequest#duplicatedetection)
 * [entity](api-interfaces-dynamicswebapi.updaterequest#entity)
 * [expand](api-interfaces-dynamicswebapi.updaterequest#expand)
@@ -52,6 +53,15 @@ ___
 **● collection**: *`string`*
 
 The name of the Entity Collection or Entity Logical name.
+
+___
+<a id="contentid"></a>
+
+### `<Optional>` contentId
+
+**● contentId**: *`string`*
+
+BATCH REQUESTS ONLY! Sets Content-ID header or references request in a Change Set.
 
 ___
 <a id="duplicatedetection"></a>

@@ -18,6 +18,7 @@ sidebar_label: DeleteRequest
 
 * [async](callbacks-api-interfaces-dynamicswebapi.deleterequest#async)
 * [collection](callbacks-api-interfaces-dynamicswebapi.deleterequest#collection)
+* [contentId](callbacks-api-interfaces-dynamicswebapi.deleterequest#contentid)
 * [id](callbacks-api-interfaces-dynamicswebapi.deleterequest#id)
 * [ifmatch](callbacks-api-interfaces-dynamicswebapi.deleterequest#ifmatch)
 * [impersonate](callbacks-api-interfaces-dynamicswebapi.deleterequest#impersonate)
@@ -45,6 +46,15 @@ ___
 **● collection**: *`string`*
 
 The name of the Entity Collection or Entity Logical name.
+
+___
+<a id="contentid"></a>
+
+### `<Optional>` contentId
+
+**● contentId**: *`string`*
+
+BATCH REQUESTS ONLY! Sets Content-ID header or references request in a Change Set.
 
 ___
 <a id="id"></a>

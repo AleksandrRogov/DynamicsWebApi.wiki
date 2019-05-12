@@ -18,6 +18,7 @@ sidebar_label: UpsertRequest
 
 * [async](callbacks-api-interfaces-dynamicswebapi.upsertrequest#async)
 * [collection](callbacks-api-interfaces-dynamicswebapi.upsertrequest#collection)
+* [contentId](callbacks-api-interfaces-dynamicswebapi.upsertrequest#contentid)
 * [duplicateDetection](callbacks-api-interfaces-dynamicswebapi.upsertrequest#duplicatedetection)
 * [entity](callbacks-api-interfaces-dynamicswebapi.upsertrequest#entity)
 * [expand](callbacks-api-interfaces-dynamicswebapi.upsertrequest#expand)
@@ -55,6 +56,15 @@ ___
 **● collection**: *`string`*
 
 The name of the Entity Collection or Entity Logical name.
+
+___
+<a id="contentid"></a>
+
+### `<Optional>` contentId
+
+**● contentId**: *`string`*
+
+BATCH REQUESTS ONLY! Sets Content-ID header or references request in a Change Set.
 
 ___
 <a id="duplicatedetection"></a>
