@@ -82,7 +82,7 @@ ___
 
 **● entity**: *`any`*
 
-A JavaScript object with properties corresponding to the logical name of entity attributes(exceptions are lookups and single - valued navigation properties).
+A JavaScript object with properties corresponding to the logical name of entity attributes(exceptions are lookups and single-valued navigation properties).
 
 ___
 <a id="expand"></a>

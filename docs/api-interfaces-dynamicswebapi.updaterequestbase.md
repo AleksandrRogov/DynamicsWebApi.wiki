@@ -31,6 +31,9 @@ sidebar_label: UpdateRequestBase
 * [impersonate](api-interfaces-dynamicswebapi.updaterequestbase#impersonate)
 * [includeAnnotations](api-interfaces-dynamicswebapi.updaterequestbase#includeannotations)
 * [key](api-interfaces-dynamicswebapi.updaterequestbase#key)
+* [metadataAttributeType](api-interfaces-dynamicswebapi.updaterequestbase#metadataattributetype)
+* [navigationProperty](api-interfaces-dynamicswebapi.updaterequestbase#navigationproperty)
+* [navigationPropertyKey](api-interfaces-dynamicswebapi.updaterequestbase#navigationpropertykey)
 * [noCache](api-interfaces-dynamicswebapi.updaterequestbase#nocache)
 * [returnRepresentation](api-interfaces-dynamicswebapi.updaterequestbase#returnrepresentation)
 * [select](api-interfaces-dynamicswebapi.updaterequestbase#select)
@@ -82,7 +85,7 @@ ___
 
 **● entity**: *`any`*
 
-A JavaScript object with properties corresponding to the logical name of entity attributes(exceptions are lookups and single - valued navigation properties).
+A JavaScript object with properties corresponding to the logical name of entity attributes(exceptions are lookups and single-valued navigation properties).
 
 ___
 <a id="expand"></a>
@@ -137,6 +140,33 @@ ___
 **● key**: *`string`*
 
 A String representing collection record's Primary Key (GUID) or Alternate Key(s).
+
+___
+<a id="metadataattributetype"></a>
+
+### `<Optional>` metadataAttributeType
+
+**● metadataAttributeType**: *`string`*
+
+v.1.4.3 + Casts the AttributeMetadata to a specific type. (Used in requests to Attribute Metadata).
+
+___
+<a id="navigationproperty"></a>
+
+### `<Optional>` navigationProperty
+
+**● navigationProperty**: *`string`*
+
+A String representing the name of a single - valued navigation property.Useful when needed to retrieve information about a related record in a single request.
+
+___
+<a id="navigationpropertykey"></a>
+
+### `<Optional>` navigationPropertyKey
+
+**● navigationPropertyKey**: *`string`*
+
+v.1.4.3 + A String representing navigation property's Primary Key (GUID) or Alternate Key(s). (For example, to retrieve Attribute Metadata).
 
 ___
 <a id="nocache"></a>

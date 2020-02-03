@@ -495,7 +495,7 @@ Executes a bound Web API action (bound to a particular entity record)
 
 | Name | Type | Description |
 | ------ | ------ | ------ |
-| id | `string` |  A String representing the GUID value for the record. |
+| id | `string` |  A String representing the GUID value for the record (pass "null" for an optional parameter) |
 | collection | `string` |  The name of the Entity Collection or Entity Logical name. |
 | actionName | `string` |  The name of the Web API action. |
 | requestObject | `Object` |  Action request body object. |
@@ -874,7 +874,7 @@ ___
 
 ###  retrieveMultiple
 
-▸ **retrieveMultiple**(collection: *`string`*, successCallback: *`Function`*, errorCallback: *`Function`*, select?: *`string`[]*, filter?: *`string`*, nextPageLink?: *`string`*): `void`
+▸ **retrieveMultiple**(collection: *`string`*, successCallback: *`Function`*, errorCallback: *`Function`*, select?: *`string`[]*, filter?: *`string`*, oDataLink?: *`string`*): `void`
 
 Sends an asynchronous request to retrieve records.
 
@@ -885,9 +885,9 @@ Sends an asynchronous request to retrieve records.
 | collection | `string` |  The name of the Entity Collection or Entity Logical name. |
 | successCallback | `Function` |  The function that will be passed through and be called by a successful response. |
 | errorCallback | `Function` |  The function that will be passed through and be called by a failed response. |
-| `Optional` select | `string`[] |
+| `Optional` select | `string`[] |  Use the $select system query option to limit the properties returned. |
 | `Optional` filter | `string` |  Use the $filter system query option to set criteria for which entities will be returned. |
-| `Optional` nextPageLink | `string` |  Use the value of the @odata.nextLink property with a new GET request to return the next page of data. Pass null to retrieveMultipleOptions. |
+| `Optional` oDataLink | `string` |  Use this parameter to pass @odata.nextLink or @odata.deltaLink to return a necessary response. Pass null to retrieveMultipleOptions. |
 
 **Returns:** `void`
 
@@ -896,7 +896,7 @@ ___
 
 ###  retrieveMultipleRequest
 
-▸ **retrieveMultipleRequest**(request: *[RetrieveMultipleRequest](callbacks-api-interfaces-dynamicswebapi.retrievemultiplerequest)*, successCallback: *`Function`*, errorCallback: *`Function`*): `void`
+▸ **retrieveMultipleRequest**(request: *[RetrieveMultipleRequest](callbacks-api-interfaces-dynamicswebapi.retrievemultiplerequest)*, successCallback: *`Function`*, errorCallback: *`Function`*, oDataLink?: *`string`*): `void`
 
 Sends an asynchronous request to retrieve records.
 
@@ -907,6 +907,7 @@ Sends an asynchronous request to retrieve records.
 | request | [RetrieveMultipleRequest](callbacks-api-interfaces-dynamicswebapi.retrievemultiplerequest) |  An object that represents all possible options for a current request. |
 | successCallback | `Function` |  The function that will be passed through and be called by a successful response. |
 | errorCallback | `Function` |  The function that will be passed through and be called by a failed response. |
+| `Optional` oDataLink | `string` |  Use this parameter to pass @odata.nextLink or @odata.deltaLink to return a necessary response. Pass null to retrieveMultipleOptions. |
 
 **Returns:** `void`
 

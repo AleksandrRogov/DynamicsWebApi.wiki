@@ -19,6 +19,7 @@ sidebar_label: RetrieveMultipleRequest
 * [async](api-interfaces-dynamicswebapi.retrievemultiplerequest#async)
 * [collection](api-interfaces-dynamicswebapi.retrievemultiplerequest#collection)
 * [count](api-interfaces-dynamicswebapi.retrievemultiplerequest#count)
+* [expand](api-interfaces-dynamicswebapi.retrievemultiplerequest#expand)
 * [filter](api-interfaces-dynamicswebapi.retrievemultiplerequest#filter)
 * [impersonate](api-interfaces-dynamicswebapi.retrievemultiplerequest#impersonate)
 * [includeAnnotations](api-interfaces-dynamicswebapi.retrievemultiplerequest#includeannotations)
@@ -28,6 +29,7 @@ sidebar_label: RetrieveMultipleRequest
 * [select](api-interfaces-dynamicswebapi.retrievemultiplerequest#select)
 * [token](api-interfaces-dynamicswebapi.retrievemultiplerequest#token)
 * [top](api-interfaces-dynamicswebapi.retrievemultiplerequest#top)
+* [trackChanges](api-interfaces-dynamicswebapi.retrievemultiplerequest#trackchanges)
 
 ---
 
@@ -58,6 +60,15 @@ ___
 **● count**: *`boolean`*
 
 Boolean that sets the $count system query option with a value of true to include a count of entities that match the filter criteria up to 5000(per page).Do not use $top with $count!
+
+___
+<a id="expand"></a>
+
+### `<Optional>` expand
+
+**● expand**: *[Expand](api-interfaces-dynamicswebapi.expand)[]*
+
+An array of Expand Objects(described below the table) representing the $expand OData System Query Option value to control which related records are also returned.
 
 ___
 <a id="filter"></a>
@@ -139,6 +150,15 @@ ___
 **● top**: *`number`*
 
 Limit the number of results returned by using the $top system query option.Do not use $top with $count!
+
+___
+<a id="trackchanges"></a>
+
+### `<Optional>` trackChanges
+
+**● trackChanges**: *`boolean`*
+
+Sets Prefer header with value 'odata.track-changes' to request that a delta link be returned which can subsequently be used to retrieve entity changes.
 
 ___
 

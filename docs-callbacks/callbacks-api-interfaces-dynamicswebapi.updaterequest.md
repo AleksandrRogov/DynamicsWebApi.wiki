@@ -28,6 +28,9 @@ sidebar_label: UpdateRequest
 * [includeAnnotations](callbacks-api-interfaces-dynamicswebapi.updaterequest#includeannotations)
 * [key](callbacks-api-interfaces-dynamicswebapi.updaterequest#key)
 * [mergeLabels](callbacks-api-interfaces-dynamicswebapi.updaterequest#mergelabels)
+* [metadataAttributeType](callbacks-api-interfaces-dynamicswebapi.updaterequest#metadataattributetype)
+* [navigationProperty](callbacks-api-interfaces-dynamicswebapi.updaterequest#navigationproperty)
+* [navigationPropertyKey](callbacks-api-interfaces-dynamicswebapi.updaterequest#navigationpropertykey)
 * [noCache](callbacks-api-interfaces-dynamicswebapi.updaterequest#nocache)
 * [returnRepresentation](callbacks-api-interfaces-dynamicswebapi.updaterequest#returnrepresentation)
 * [select](callbacks-api-interfaces-dynamicswebapi.updaterequest#select)
@@ -143,6 +146,33 @@ ___
 **● mergeLabels**: *`boolean`*
 
 If set to 'true', DynamicsWebApi adds a request header 'MSCRM.MergeLabels: true'. Default value is 'false'
+
+___
+<a id="metadataattributetype"></a>
+
+### `<Optional>` metadataAttributeType
+
+**● metadataAttributeType**: *`string`*
+
+v.1.4.3 + Casts the AttributeMetadata to a specific type. (Used in requests to Attribute Metadata).
+
+___
+<a id="navigationproperty"></a>
+
+### `<Optional>` navigationProperty
+
+**● navigationProperty**: *`string`*
+
+A String representing the name of a single - valued navigation property.Useful when needed to retrieve information about a related record in a single request.
+
+___
+<a id="navigationpropertykey"></a>
+
+### `<Optional>` navigationPropertyKey
+
+**● navigationPropertyKey**: *`string`*
+
+v.1.4.3 + A String representing navigation property's Primary Key (GUID) or Alternate Key(s). (For example, to retrieve Attribute Metadata).
 
 ___
 <a id="nocache"></a>

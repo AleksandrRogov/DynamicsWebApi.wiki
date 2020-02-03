@@ -456,7 +456,7 @@ Executes a bound Web API action (bound to a particular entity record)
 
 | Name | Type | Description |
 | ------ | ------ | ------ |
-| id | `string` |  A String representing the GUID value for the record. |
+| id | `string` |  A String representing the GUID value for the record (pass "null" for an optional parameter) |
 | collection | `string` |  The name of the Entity Collection or Entity Logical name. |
 | actionName | `string` |  The name of the Web API action. |
 | `Optional` requestObject | `Object` |  Action request body object. |
@@ -801,7 +801,7 @@ ___
 
 ###  retrieveMultiple
 
-▸ **retrieveMultiple**(collection: *`string`*, select?: *`string`[]*, filter?: *`string`*, nextPageLink?: *`string`*): `Promise`<`any`>
+▸ **retrieveMultiple**(collection: *`string`*, select?: *`string`[]*, filter?: *`string`*, oDataLink?: *`string`*): `Promise`<`any`>
 
 Sends an asynchronous request to retrieve records.
 
@@ -810,9 +810,9 @@ Sends an asynchronous request to retrieve records.
 | Name | Type | Description |
 | ------ | ------ | ------ |
 | collection | `string` |  The name of the Entity Collection or Entity Logical name. |
-| `Optional` select | `string`[] |
+| `Optional` select | `string`[] |  Use the $select system query option to limit the properties returned. |
 | `Optional` filter | `string` |  Use the $filter system query option to set criteria for which entities will be returned. |
-| `Optional` nextPageLink | `string` |  Use the value of the @odata.nextLink property with a new GET request to return the next page of data. Pass null to retrieveMultipleOptions. |
+| `Optional` oDataLink | `string` |  Use this parameter to pass @odata.nextLink or @odata.deltaLink to return a necessary response. Pass null to retrieveMultipleOptions. |
 
 **Returns:** `Promise`<`any`>
 
@@ -821,7 +821,7 @@ ___
 
 ###  retrieveMultipleRequest
 
-▸ **retrieveMultipleRequest**(request: *[RetrieveMultipleRequest](api-interfaces-dynamicswebapi.retrievemultiplerequest)*): `Promise`<`any`>
+▸ **retrieveMultipleRequest**(request: *[RetrieveMultipleRequest](api-interfaces-dynamicswebapi.retrievemultiplerequest)*, oDataLink?: *`string`*): `Promise`<`any`>
 
 Sends an asynchronous request to retrieve records.
 
@@ -830,6 +830,7 @@ Sends an asynchronous request to retrieve records.
 | Name | Type | Description |
 | ------ | ------ | ------ |
 | request | [RetrieveMultipleRequest](api-interfaces-dynamicswebapi.retrievemultiplerequest) |  An object that represents all possible options for a current request. |
+| `Optional` oDataLink | `string` |  Use this parameter to pass @odata.nextLink or @odata.deltaLink to return a necessary response. Pass null to retrieveMultipleOptions |
 
 **Returns:** `Promise`<`any`>
 
