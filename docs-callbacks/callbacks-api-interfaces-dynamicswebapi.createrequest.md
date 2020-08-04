@@ -30,6 +30,7 @@ sidebar_label: CreateRequest
 * [navigationPropertyKey](callbacks-api-interfaces-dynamicswebapi.createrequest#navigationpropertykey)
 * [noCache](callbacks-api-interfaces-dynamicswebapi.createrequest#nocache)
 * [returnRepresentation](callbacks-api-interfaces-dynamicswebapi.createrequest#returnrepresentation)
+* [timeout](callbacks-api-interfaces-dynamicswebapi.createrequest#timeout)
 * [token](callbacks-api-interfaces-dynamicswebapi.createrequest#token)
 
 ---
@@ -160,6 +161,15 @@ ___
 **● returnRepresentation**: *`boolean`*
 
 Sets Prefer header request with value "return=representation".Use this property to return just created or updated entity in a single request.
+
+___
+<a id="timeout"></a>
+
+### `<Optional>` timeout
+
+**● timeout**: *`number`*
+
+Sets a number of milliseconds before a request times out
 
 ___
 <a id="token"></a>

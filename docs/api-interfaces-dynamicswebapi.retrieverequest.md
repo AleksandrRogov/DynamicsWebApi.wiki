@@ -32,6 +32,7 @@ sidebar_label: RetrieveRequest
 * [noCache](api-interfaces-dynamicswebapi.retrieverequest#nocache)
 * [savedQuery](api-interfaces-dynamicswebapi.retrieverequest#savedquery)
 * [select](api-interfaces-dynamicswebapi.retrieverequest#select)
+* [timeout](api-interfaces-dynamicswebapi.retrieverequest#timeout)
 * [token](api-interfaces-dynamicswebapi.retrieverequest#token)
 * [userQuery](api-interfaces-dynamicswebapi.retrieverequest#userquery)
 
@@ -181,6 +182,15 @@ ___
 **● select**: *`string`[]*
 
 An Array(of Strings) representing the $select OData System Query Option to control which attributes will be returned.
+
+___
+<a id="timeout"></a>
+
+### `<Optional>` timeout
+
+**● timeout**: *`number`*
+
+Sets a number of milliseconds before a request times out.
 
 ___
 <a id="token"></a>

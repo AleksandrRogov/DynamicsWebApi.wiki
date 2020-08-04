@@ -24,6 +24,7 @@ sidebar_label: DeleteRequest
 * [impersonate](api-interfaces-dynamicswebapi.deleterequest#impersonate)
 * [key](api-interfaces-dynamicswebapi.deleterequest#key)
 * [noCache](api-interfaces-dynamicswebapi.deleterequest#nocache)
+* [timeout](api-interfaces-dynamicswebapi.deleterequest#timeout)
 * [token](api-interfaces-dynamicswebapi.deleterequest#token)
 
 ---
@@ -100,6 +101,15 @@ ___
 **● noCache**: *`boolean`*
 
 If set to 'true', DynamicsWebApi adds a request header 'Cache-Control: no-cache'.Default value is 'false'.
+
+___
+<a id="timeout"></a>
+
+### `<Optional>` timeout
+
+**● timeout**: *`number`*
+
+Sets a number of milliseconds before a request times out.
 
 ___
 <a id="token"></a>

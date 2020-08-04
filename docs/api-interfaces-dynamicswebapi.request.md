@@ -22,6 +22,7 @@ sidebar_label: Request
 * [collection](api-interfaces-dynamicswebapi.request#collection)
 * [impersonate](api-interfaces-dynamicswebapi.request#impersonate)
 * [noCache](api-interfaces-dynamicswebapi.request#nocache)
+* [timeout](api-interfaces-dynamicswebapi.request#timeout)
 * [token](api-interfaces-dynamicswebapi.request#token)
 
 ---
@@ -62,6 +63,15 @@ ___
 **● noCache**: *`boolean`*
 
 If set to 'true', DynamicsWebApi adds a request header 'Cache-Control: no-cache'.Default value is 'false'.
+
+___
+<a id="timeout"></a>
+
+### `<Optional>` timeout
+
+**● timeout**: *`number`*
+
+Sets a number of milliseconds before a request times out.
 
 ___
 <a id="token"></a>

@@ -16,6 +16,7 @@ sidebar_label: RetrieveMultipleRequest
 
 ### Properties
 
+* [apply](callbacks-api-interfaces-dynamicswebapi.retrievemultiplerequest#apply)
 * [async](callbacks-api-interfaces-dynamicswebapi.retrievemultiplerequest#async)
 * [collection](callbacks-api-interfaces-dynamicswebapi.retrievemultiplerequest#collection)
 * [count](callbacks-api-interfaces-dynamicswebapi.retrievemultiplerequest#count)
@@ -27,6 +28,7 @@ sidebar_label: RetrieveMultipleRequest
 * [noCache](callbacks-api-interfaces-dynamicswebapi.retrievemultiplerequest#nocache)
 * [orderBy](callbacks-api-interfaces-dynamicswebapi.retrievemultiplerequest#orderby)
 * [select](callbacks-api-interfaces-dynamicswebapi.retrievemultiplerequest#select)
+* [timeout](callbacks-api-interfaces-dynamicswebapi.retrievemultiplerequest#timeout)
 * [token](callbacks-api-interfaces-dynamicswebapi.retrievemultiplerequest#token)
 * [top](callbacks-api-interfaces-dynamicswebapi.retrievemultiplerequest#top)
 
@@ -34,6 +36,15 @@ sidebar_label: RetrieveMultipleRequest
 
 ## Properties
 
+<a id="apply"></a>
+
+### `<Optional>` apply
+
+**● apply**: *`string`*
+
+Use the $apply to aggregate and group your data dynamically
+
+___
 <a id="async"></a>
 
 ### `<Optional>` async
@@ -131,6 +142,15 @@ ___
 **● select**: *`string`[]*
 
 An Array(of Strings) representing the $select OData System Query Option to control which attributes will be returned.
+
+___
+<a id="timeout"></a>
+
+### `<Optional>` timeout
+
+**● timeout**: *`number`*
+
+Sets a number of milliseconds before a request times out
 
 ___
 <a id="token"></a>

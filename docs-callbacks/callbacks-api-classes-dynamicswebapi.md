@@ -14,15 +14,19 @@ sidebar_label: DynamicsWebApi
 
 ### Interfaces
 
+* [AllResponse](callbacks-api-interfaces-dynamicswebapi.allresponse)
 * [CRUDRequest](callbacks-api-interfaces-dynamicswebapi.crudrequest)
 * [Config](callbacks-api-interfaces-dynamicswebapi.config)
 * [CreateRequest](callbacks-api-interfaces-dynamicswebapi.createrequest)
 * [DeleteRequest](callbacks-api-interfaces-dynamicswebapi.deleterequest)
 * [Expand](callbacks-api-interfaces-dynamicswebapi.expand)
+* [FetchXmlResponse](callbacks-api-interfaces-dynamicswebapi.fetchxmlresponse)
+* [MultipleResponse](callbacks-api-interfaces-dynamicswebapi.multipleresponse)
 * [OnTokenAcquiredCallback](callbacks-api-interfaces-dynamicswebapi.ontokenacquiredcallback)
 * [Request](callbacks-api-interfaces-dynamicswebapi.request)
 * [RequestError](callbacks-api-interfaces-dynamicswebapi.requesterror)
 * [RetrieveMultipleRequest](callbacks-api-interfaces-dynamicswebapi.retrievemultiplerequest)
+* [RetrieveMultipleResponse](callbacks-api-interfaces-dynamicswebapi.retrievemultipleresponse)
 * [RetrieveRequest](callbacks-api-interfaces-dynamicswebapi.retrieverequest)
 * [UpdateRequest](callbacks-api-interfaces-dynamicswebapi.updaterequest)
 * [UpdateRequestBase](callbacks-api-interfaces-dynamicswebapi.updaterequestbase)
@@ -129,7 +133,7 @@ ___
 
 ###  associate
 
-▸ **associate**(collection: *`string`*, primaryKey: *`string`*, relationshipName: *`string`*, relatedCollection: *`string`*, relatedKey: *`string`*, successCallback: *`Function`*, errorCallback: *`Function`*, impersonateUserId?: *`string`*): `void`
+▸ **associate**(collection: *`string`*, primaryKey: *`string`*, relationshipName: *`string`*, relatedCollection: *`string`*, relatedKey: *`string`*, successCallback?: *`Function`*, errorCallback?: *`function`*, impersonateUserId?: *`string`*): `void`
 
 Associate for a collection-valued navigation property. (1:N or N:N)
 
@@ -142,8 +146,8 @@ Associate for a collection-valued navigation property. (1:N or N:N)
 | relationshipName | `string` |  Relationship name. |
 | relatedCollection | `string` |  Related Entity Collection name or Entity Name. |
 | relatedKey | `string` |  Related entity record id. |
-| successCallback | `Function` |  The function that will be passed through and be called by a successful response. |
-| errorCallback | `Function` |  The function that will be passed through and be called by a failed response. |
+| `Optional` successCallback | `Function` |  The function that will be passed through and be called by a successful response. |
+| `Optional` errorCallback | `function` |  The function that will be passed through and be called by a failed response. |
 | `Optional` impersonateUserId | `string` |  A String representing the GUID value for the Dynamics 365 system user id. Impersonates the user. |
 
 **Returns:** `void`
@@ -153,7 +157,7 @@ ___
 
 ###  associateSingleValued
 
-▸ **associateSingleValued**(collection: *`string`*, key: *`string`*, singleValuedNavigationPropertyName: *`string`*, relatedCollection: *`string`*, relatedKey: *`string`*, successCallback: *`Function`*, errorCallback: *`Function`*, impersonateUserId?: *`string`*): `void`
+▸ **associateSingleValued**(collection: *`string`*, key: *`string`*, singleValuedNavigationPropertyName: *`string`*, relatedCollection: *`string`*, relatedKey: *`string`*, successCallback?: *`Function`*, errorCallback?: *`function`*, impersonateUserId?: *`string`*): `void`
 
 Associate for a single-valued navigation property. (1:N)
 
@@ -166,8 +170,8 @@ Associate for a single-valued navigation property. (1:N)
 | singleValuedNavigationPropertyName | `string` |  Single-valued navigation property name (usually it's a Schema Name of the lookup attribute). |
 | relatedCollection | `string` |  Related collection name that the lookup (attribute) points to. |
 | relatedKey | `string` |  Related entity record id that needs to be associated. |
-| successCallback | `Function` |  The function that will be passed through and be called by a successful response. |
-| errorCallback | `Function` |  The function that will be passed through and be called by a failed response. |
+| `Optional` successCallback | `Function` |  The function that will be passed through and be called by a successful response. |
+| `Optional` errorCallback | `function` |  The function that will be passed through and be called by a failed response. |
 | `Optional` impersonateUserId | `string` |  A String representing the GUID value for the Dynamics 365 system user id. Impersonates the user. |
 
 **Returns:** `void`
@@ -177,7 +181,7 @@ ___
 
 ###  count
 
-▸ **count**(collection: *`string`*, successCallback: *`Function`*, errorCallback: *`Function`*, filter?: *`string`*): `void`
+▸ **count**(collection: *`string`*, successCallback?: *`function`*, errorCallback?: *`function`*, filter?: *`string`*): `void`
 
 Sends an asynchronous request to count records. IMPORTANT! The count value does not represent the total number of entities in the system. It is limited by the maximum number of entities that can be returned. Returns: Number
 
@@ -186,8 +190,8 @@ Sends an asynchronous request to count records. IMPORTANT! The count value does 
 | Name | Type | Description |
 | ------ | ------ | ------ |
 | collection | `string` |  The name of the Entity Collection or Entity Logical name. |
-| successCallback | `Function` |  The function that will be passed through and be called by a successful response. |
-| errorCallback | `Function` |  The function that will be passed through and be called by a failed response. |
+| `Optional` successCallback | `function` |  The function that will be passed through and be called by a successful response. |
+| `Optional` errorCallback | `function` |  The function that will be passed through and be called by a failed response. |
 | `Optional` filter | `string` |  Use the $filter system query option to set criteria for which entities will be returned. |
 
 **Returns:** `void`
@@ -197,7 +201,7 @@ ___
 
 ###  countAll
 
-▸ **countAll**(collection: *`string`*, successCallback: *`Function`*, errorCallback: *`Function`*, filter?: *`string`*, select?: *`string`[]*): `void`
+▸ **countAll**(collection: *`string`*, successCallback: *`function`*, errorCallback?: *`function`*, filter?: *`string`*, select?: *`string`[]*): `void`
 
 Sends an asynchronous request to count records. Returns: Number
 
@@ -206,8 +210,8 @@ Sends an asynchronous request to count records. Returns: Number
 | Name | Type | Description |
 | ------ | ------ | ------ |
 | collection | `string` |  The name of the Entity Collection or Entity Logical name. |
-| successCallback | `Function` |  The function that will be passed through and be called by a successful response. |
-| errorCallback | `Function` |  The function that will be passed through and be called by a failed response. |
+| successCallback | `function` |  The function that will be passed through and be called by a successful response. |
+| `Optional` errorCallback | `function` |  The function that will be passed through and be called by a failed response. |
 | `Optional` filter | `string` |  Use the $filter system query option to set criteria for which entities will be returned. |
 | `Optional` select | `string`[] |  An Array representing the $select Query Option to control which attributes will be returned. |
 
@@ -218,7 +222,7 @@ ___
 
 ###  create
 
-▸ **create**(object: *`Object`*, collection: *`string`*, successCallback: *`Function`*, errorCallback: *`Function`*, prefer?: *`string` \| `string`[]*, select?: *`string`[]*): `void`
+▸ **create**<`T`>(object: *`Object`*, collection: *`string`*, successCallback?: *`function`*, errorCallback?: *`function`*, prefer?: *`string` \| `string`[]*, select?: *`string`[]*): `void`
 
 Sends an asynchronous request to create a new record.
 
@@ -226,14 +230,17 @@ Sends an asynchronous request to create a new record.
 
 dynamicsWebApi.create(lead, "leads", function (id) { }, function (error) { });
 
+**Type parameters:**
+
+#### T 
 **Parameters:**
 
 | Name | Type | Description |
 | ------ | ------ | ------ |
 | object | `Object` |  A JavaScript object valid for create operations. |
 | collection | `string` |  The name of the Entity Collection or Entity Logical name. |
-| successCallback | `Function` |  The function that will be passed through and be called by a successful response. |
-| errorCallback | `Function` |  The function that will be passed through and be called by a failed response. |
+| `Optional` successCallback | `function` |  The function that will be passed through and be called by a successful response. |
+| `Optional` errorCallback | `function` |  The function that will be passed through and be called by a failed response. |
 | `Optional` prefer | `string` \| `string`[] |  Sets a Prefer header value. For example: \['retrun=representation', 'odata.include-annotations="\*"'\]. |
 | `Optional` select | `string`[] |  An Array representing the $select Query Option to control which attributes will be returned. |
 
@@ -244,18 +251,21 @@ ___
 
 ###  createAttribute
 
-▸ **createAttribute**(entityKey: *`string`*, attributeDefinition: *`Object`*, successCallback: *`Function`*, errorCallback: *`Function`*): `void`
+▸ **createAttribute**<`T`>(entityKey: *`string`*, attributeDefinition: *`Object`*, successCallback?: *`function`*, errorCallback?: *`function`*): `void`
 
 Sends an asynchronous request to create an attribute.
 
+**Type parameters:**
+
+#### T 
 **Parameters:**
 
 | Name | Type | Description |
 | ------ | ------ | ------ |
 | entityKey | `string` |  The Entity MetadataId or Alternate Key (such as LogicalName). |
 | attributeDefinition | `Object` |  Object that describes the attribute. |
-| successCallback | `Function` |  The function that will be passed through and be called by a successful response. |
-| errorCallback | `Function` |  The function that will be passed through and be called by a failed response. |
+| `Optional` successCallback | `function` |  The function that will be passed through and be called by a successful response. |
+| `Optional` errorCallback | `function` |  The function that will be passed through and be called by a failed response. |
 
 **Returns:** `void`
 
@@ -264,17 +274,20 @@ ___
 
 ###  createEntity
 
-▸ **createEntity**(entityDefinition: *`Object`*, successCallback: *`Function`*, errorCallback: *`Function`*): `void`
+▸ **createEntity**<`T`>(entityDefinition: *`Object`*, successCallback?: *`function`*, errorCallback?: *`function`*): `void`
 
 Sends an asynchronous request to create an entity definition.
 
+**Type parameters:**
+
+#### T 
 **Parameters:**
 
 | Name | Type | Description |
 | ------ | ------ | ------ |
 | entityDefinition | `Object` |  Entity Definition. |
-| successCallback | `Function` |  The function that will be passed through and be called by a successful response. |
-| errorCallback | `Function` |  The function that will be passed through and be called by a failed response. |
+| `Optional` successCallback | `function` |  The function that will be passed through and be called by a successful response. |
+| `Optional` errorCallback | `function` |  The function that will be passed through and be called by a failed response. |
 
 **Returns:** `void`
 
@@ -283,17 +296,20 @@ ___
 
 ###  createGlobalOptionSet
 
-▸ **createGlobalOptionSet**(globalOptionSetDefinition: *`Object`*, successCallback: *`Function`*, errorCallback: *`Function`*): `void`
+▸ **createGlobalOptionSet**<`T`>(globalOptionSetDefinition: *`Object`*, successCallback?: *`function`*, errorCallback?: *`function`*): `void`
 
 Sends an asynchronous request to create a Global Option Set definition
 
+**Type parameters:**
+
+#### T 
 **Parameters:**
 
 | Name | Type | Description |
 | ------ | ------ | ------ |
 | globalOptionSetDefinition | `Object` |  Global Option Set Definition. |
-| successCallback | `Function` |  The function that will be passed through and be called by a successful response. |
-| errorCallback | `Function` |  The function that will be passed through and be called by a failed response. |
+| `Optional` successCallback | `function` |  The function that will be passed through and be called by a successful response. |
+| `Optional` errorCallback | `function` |  The function that will be passed through and be called by a failed response. |
 
 **Returns:** `void`
 
@@ -302,17 +318,20 @@ ___
 
 ###  createRelationship
 
-▸ **createRelationship**(relationshipDefinition: *`Object`*, successCallback: *`Function`*, errorCallback: *`Function`*): `void`
+▸ **createRelationship**<`T`>(relationshipDefinition: *`Object`*, successCallback?: *`function`*, errorCallback?: *`function`*): `void`
 
 Sends an asynchronous request to create a relationship definition.
 
+**Type parameters:**
+
+#### T 
 **Parameters:**
 
 | Name | Type | Description |
 | ------ | ------ | ------ |
 | relationshipDefinition | `Object` |  Relationship Definition. |
-| successCallback | `Function` |  The function that will be passed through and be called by a successful response. |
-| errorCallback | `Function` |  The function that will be passed through and be called by a failed response. |
+| `Optional` successCallback | `function` |  The function that will be passed through and be called by a successful response. |
+| `Optional` errorCallback | `function` |  The function that will be passed through and be called by a failed response. |
 
 **Returns:** `void`
 
@@ -321,7 +340,7 @@ ___
 
 ###  createRequest
 
-▸ **createRequest**(request: *[CreateRequest](callbacks-api-interfaces-dynamicswebapi.createrequest)*, successCallback: *`Function`*, errorCallback: *`Function`*): `void`
+▸ **createRequest**<`T`>(request: *[CreateRequest](callbacks-api-interfaces-dynamicswebapi.createrequest)*, successCallback?: *`function`*, errorCallback?: *`function`*): `void`
 
 Sends an asynchronous request to create a new record.
 
@@ -331,13 +350,16 @@ var request = { entity: lead, collection: "leads", returnRepresentation: true }
 
 dynamicsWebApi.createRequest(request, function (response) { }, function (error) { });
 
+**Type parameters:**
+
+#### T 
 **Parameters:**
 
 | Name | Type | Description |
 | ------ | ------ | ------ |
 | request | [CreateRequest](callbacks-api-interfaces-dynamicswebapi.createrequest) |  An object that represents all possible options for a current request. |
-| successCallback | `Function` |  The function that will be passed through and be called by a successful response. |
-| errorCallback | `Function` |  The function that will be passed through and be called by a failed response. |
+| `Optional` successCallback | `function` |  The function that will be passed through and be called by a successful response. |
+| `Optional` errorCallback | `function` |  The function that will be passed through and be called by a failed response. |
 
 **Returns:** `void`
 
@@ -346,7 +368,7 @@ ___
 
 ###  deleteGlobalOptionSet
 
-▸ **deleteGlobalOptionSet**(globalOptionSetKey: *`string`*, successCallback: *`Function`*, errorCallback: *`Function`*): `void`
+▸ **deleteGlobalOptionSet**(globalOptionSetKey: *`string`*, successCallback?: *`Function`*, errorCallback?: *`function`*): `void`
 
 Sends an asynchronous request to delete a Global Option Set.
 
@@ -355,8 +377,8 @@ Sends an asynchronous request to delete a Global Option Set.
 | Name | Type | Description |
 | ------ | ------ | ------ |
 | globalOptionSetKey | `string` |  A String representing the GUID value or Alternate Key (such as Name). |
-| successCallback | `Function` |  The function that will be passed through and be called by a successful response. |
-| errorCallback | `Function` |  The function that will be passed through and be called by a failed response. |
+| `Optional` successCallback | `Function` |  The function that will be passed through and be called by a successful response. |
+| `Optional` errorCallback | `function` |  The function that will be passed through and be called by a failed response. |
 
 **Returns:** `void`
 
@@ -365,7 +387,7 @@ ___
 
 ###  deleteRecord
 
-▸ **deleteRecord**(key: *`string`*, collection: *`string`*, successCallback: *`Function`*, errorCallback: *`Function`*, propertyName?: *`string`*): `void`
+▸ **deleteRecord**(key: *`string`*, collection: *`string`*, successCallback?: *`Function`*, errorCallback?: *`function`*, propertyName?: *`string`*): `void`
 
 Sends an asynchronous request to delete a record.
 
@@ -375,8 +397,8 @@ Sends an asynchronous request to delete a record.
 | ------ | ------ | ------ |
 | key | `string` |  A String representing the GUID value or Alternate Key(s) for the record to delete. |
 | collection | `string` |  The name of the Entity Collection or Entity Logical name. |
-| successCallback | `Function` |  The function that will be passed through and be called by a successful response. |
-| errorCallback | `Function` |  The function that will be passed through and be called by a failed response. |
+| `Optional` successCallback | `Function` |  The function that will be passed through and be called by a successful response. |
+| `Optional` errorCallback | `function` |  The function that will be passed through and be called by a failed response. |
 | `Optional` propertyName | `string` |  The name of the property which needs to be emptied. Instead of removing a whole record only the specified property will be cleared. |
 
 **Returns:** `void`
@@ -386,7 +408,7 @@ ___
 
 ###  deleteRelationship
 
-▸ **deleteRelationship**(metadataId: *`string`*, successCallback: *`Function`*, errorCallback: *`Function`*): `void`
+▸ **deleteRelationship**(metadataId: *`string`*, successCallback?: *`Function`*, errorCallback?: *`function`*): `void`
 
 Sends an asynchronous request to delete a relationship definition.
 
@@ -395,8 +417,8 @@ Sends an asynchronous request to delete a relationship definition.
 | Name | Type | Description |
 | ------ | ------ | ------ |
 | metadataId | `string` |  A String representing the GUID value. |
-| successCallback | `Function` |  The function that will be passed through and be called by a successful response. |
-| errorCallback | `Function` |  The function that will be passed through and be called by a failed response. |
+| `Optional` successCallback | `Function` |  The function that will be passed through and be called by a successful response. |
+| `Optional` errorCallback | `function` |  The function that will be passed through and be called by a failed response. |
 
 **Returns:** `void`
 
@@ -405,7 +427,7 @@ ___
 
 ###  deleteRequest
 
-▸ **deleteRequest**(request: *[DeleteRequest](callbacks-api-interfaces-dynamicswebapi.deleterequest)*, successCallback: *`Function`*, errorCallback: *`Function`*): `void`
+▸ **deleteRequest**(request: *[DeleteRequest](callbacks-api-interfaces-dynamicswebapi.deleterequest)*, successCallback?: *`Function`*, errorCallback?: *`function`*): `void`
 
 Sends an asynchronous request to delete a record.
 
@@ -414,8 +436,8 @@ Sends an asynchronous request to delete a record.
 | Name | Type | Description |
 | ------ | ------ | ------ |
 | request | [DeleteRequest](callbacks-api-interfaces-dynamicswebapi.deleterequest) |  An object that represents all possible options for a current request. |
-| successCallback | `Function` |  The function that will be passed through and be called by a successful response. |
-| errorCallback | `Function` |  The function that will be passed through and be called by a failed response. |
+| `Optional` successCallback | `Function` |  The function that will be passed through and be called by a successful response. |
+| `Optional` errorCallback | `function` |  The function that will be passed through and be called by a failed response. |
 
 **Returns:** `void`
 
@@ -424,7 +446,7 @@ ___
 
 ###  disassociate
 
-▸ **disassociate**(collection: *`string`*, primaryKey: *`string`*, relationshipName: *`string`*, relatedKey: *`string`*, successCallback: *`Function`*, errorCallback: *`Function`*, impersonateUserId?: *`string`*): `void`
+▸ **disassociate**(collection: *`string`*, primaryKey: *`string`*, relationshipName: *`string`*, relatedKey: *`string`*, successCallback?: *`Function`*, errorCallback?: *`function`*, impersonateUserId?: *`string`*): `void`
 
 Disassociate for a collection-valued navigation property.
 
@@ -436,8 +458,8 @@ Disassociate for a collection-valued navigation property.
 | primaryKey | `string` |  Primary entity record id. |
 | relationshipName | `string` |  Relationship name. |
 | relatedKey | `string` |  Related entity record id. |
-| successCallback | `Function` |  The function that will be passed through and be called by a successful response. |
-| errorCallback | `Function` |  The function that will be passed through and be called by a failed response. |
+| `Optional` successCallback | `Function` |  The function that will be passed through and be called by a successful response. |
+| `Optional` errorCallback | `function` |  The function that will be passed through and be called by a failed response. |
 | `Optional` impersonateUserId | `string` |  A String representing the GUID value for the Dynamics 365 system user id. Impersonates the user. |
 
 **Returns:** `void`
@@ -447,7 +469,7 @@ ___
 
 ###  disassociateSingleValued
 
-▸ **disassociateSingleValued**(collection: *`string`*, key: *`string`*, singleValuedNavigationPropertyName: *`string`*, successCallback: *`Function`*, errorCallback: *`Function`*, impersonateUserId?: *`string`*): `void`
+▸ **disassociateSingleValued**(collection: *`string`*, key: *`string`*, singleValuedNavigationPropertyName: *`string`*, successCallback?: *`Function`*, errorCallback?: *`function`*, impersonateUserId?: *`string`*): `void`
 
 Removes a reference to an entity for a single-valued navigation property. (1:N)
 
@@ -458,8 +480,8 @@ Removes a reference to an entity for a single-valued navigation property. (1:N)
 | collection | `string` |  The name of the Entity Collection or Entity Logical name. |
 | key | `string` |  Entity record Id that contains an attribute. |
 | singleValuedNavigationPropertyName | `string` |  Single-valued navigation property name (usually it's a Schema Name of the lookup attribute). |
-| successCallback | `Function` |  The function that will be passed through and be called by a successful response. |
-| errorCallback | `Function` |  The function that will be passed through and be called by a failed response. |
+| `Optional` successCallback | `Function` |  The function that will be passed through and be called by a successful response. |
+| `Optional` errorCallback | `function` |  The function that will be passed through and be called by a failed response. |
 | `Optional` impersonateUserId | `string` |  A String representing the GUID value for the Dynamics 365 system user id. Impersonates the user. |
 
 **Returns:** `void`
@@ -487,10 +509,13 @@ ___
 
 ###  executeBoundAction
 
-▸ **executeBoundAction**(id: *`string`*, collection: *`string`*, actionName: *`string`*, requestObject: *`Object`*, successCallback: *`Function`*, errorCallback: *`Function`*, impersonateUserId?: *`string`*): `void`
+▸ **executeBoundAction**<`T`>(id: *`string`*, collection: *`string`*, actionName: *`string`*, requestObject: *`Object`*, successCallback?: *`function`*, errorCallback?: *`function`*, impersonateUserId?: *`string`*): `void`
 
 Executes a bound Web API action (bound to a particular entity record)
 
+**Type parameters:**
+
+#### T 
 **Parameters:**
 
 | Name | Type | Description |
@@ -499,8 +524,8 @@ Executes a bound Web API action (bound to a particular entity record)
 | collection | `string` |  The name of the Entity Collection or Entity Logical name. |
 | actionName | `string` |  The name of the Web API action. |
 | requestObject | `Object` |  Action request body object. |
-| successCallback | `Function` |  The function that will be passed through and be called by a successful response. |
-| errorCallback | `Function` |  The function that will be passed through and be called by a failed response. |
+| `Optional` successCallback | `function` |  The function that will be passed through and be called by a successful response. |
+| `Optional` errorCallback | `function` |  The function that will be passed through and be called by a failed response. |
 | `Optional` impersonateUserId | `string` |  A String representing the GUID value for the Dynamics 365 system user id. Impersonates the user. |
 
 **Returns:** `void`
@@ -510,10 +535,13 @@ ___
 
 ###  executeBoundFunction
 
-▸ **executeBoundFunction**(id: *`string`*, collection: *`string`*, functionName: *`string`*, successCallback: *`Function`*, errorCallback: *`Function`*, parameters?: *`Object`*, impersonateUserId?: *`string`*): `void`
+▸ **executeBoundFunction**<`T`>(id: *`string`*, collection: *`string`*, functionName: *`string`*, successCallback?: *`function`*, errorCallback?: *`function`*, parameters?: *`Object`*, impersonateUserId?: *`string`*): `void`
 
 Executes a bound function
 
+**Type parameters:**
+
+#### T 
 **Parameters:**
 
 | Name | Type | Description |
@@ -521,8 +549,8 @@ Executes a bound function
 | id | `string` |  A String representing the GUID value for the record. |
 | collection | `string` |  The name of the Entity Collection or Entity Logical name. |
 | functionName | `string` |  The name of the function. |
-| successCallback | `Function` |  The function that will be passed through and be called by a successful response. |
-| errorCallback | `Function` |  The function that will be passed through and be called by a failed response. |
+| `Optional` successCallback | `function` |  The function that will be passed through and be called by a successful response. |
+| `Optional` errorCallback | `function` |  The function that will be passed through and be called by a failed response. |
 | `Optional` parameters | `Object` |  Function's input parameters. Example: { param1: "test", param2: 3 }. |
 | `Optional` impersonateUserId | `string` |  A String representing the GUID value for the Dynamics 365 system user id. Impersonates the user. |
 
@@ -533,18 +561,21 @@ ___
 
 ###  executeFetchXml
 
-▸ **executeFetchXml**(collection: *`string`*, fetchXml: *`string`*, successCallback: *`Function`*, errorCallback: *`Function`*, includeAnnotations?: *`string`*, pageNumber?: *`number`*, pagingCookie?: *`string`*, impersonateUserId?: *`string`*): `void`
+▸ **executeFetchXml**<`T`>(collection: *`string`*, fetchXml: *`string`*, successCallback?: *`function`*, errorCallback?: *`function`*, includeAnnotations?: *`string`*, pageNumber?: *`number`*, pagingCookie?: *`string`*, impersonateUserId?: *`string`*): `void`
 
 Sends an asynchronous request to count records. Returns: DWA.Types.FetchXmlResponse
 
+**Type parameters:**
+
+#### T 
 **Parameters:**
 
 | Name | Type | Description |
 | ------ | ------ | ------ |
 | collection | `string` |  The name of the Entity Collection or Entity Logical name. |
 | fetchXml | `string` |  FetchXML is a proprietary query language that provides capabilities to perform aggregation. |
-| successCallback | `Function` |  The function that will be passed through and be called by a successful response. |
-| errorCallback | `Function` |  The function that will be passed through and be called by a failed response. |
+| `Optional` successCallback | `function` |  The function that will be passed through and be called by a successful response. |
+| `Optional` errorCallback | `function` |  The function that will be passed through and be called by a failed response. |
 | `Optional` includeAnnotations | `string` |  Use this parameter to include annotations to a result. For example: \* or Microsoft.Dynamics.CRM.fetchxmlpagingcookie |
 | `Optional` pageNumber | `number` |  Page number. |
 | `Optional` pagingCookie | `string` |  Paging cookie. For retrieving the first page, pagingCookie should be null. |
@@ -557,18 +588,21 @@ ___
 
 ###  executeFetchXmlAll
 
-▸ **executeFetchXmlAll**(collection: *`string`*, fetchXml: *`string`*, successCallback: *`Function`*, errorCallback: *`Function`*, includeAnnotations?: *`string`*, impersonateUserId?: *`string`*): `void`
+▸ **executeFetchXmlAll**<`T`>(collection: *`string`*, fetchXml: *`string`*, successCallback: *`function`*, errorCallback: *`function`*, includeAnnotations?: *`string`*, impersonateUserId?: *`string`*): `void`
 
 Sends an asynchronous request to execute FetchXml to retrieve all records.
 
+**Type parameters:**
+
+#### T 
 **Parameters:**
 
 | Name | Type | Description |
 | ------ | ------ | ------ |
 | collection | `string` |  The name of the Entity Collection or Entity Logical name. |
 | fetchXml | `string` |  FetchXML is a proprietary query language that provides capabilities to perform aggregation. |
-| successCallback | `Function` |  The function that will be passed through and be called by a successful response. |
-| errorCallback | `Function` |  The function that will be passed through and be called by a failed response. |
+| successCallback | `function` |  The function that will be passed through and be called by a successful response. |
+| errorCallback | `function` |  The function that will be passed through and be called by a failed response. |
 | `Optional` includeAnnotations | `string` |  Use this parameter to include annotations to a result. For example: \* or Microsoft.Dynamics.CRM.fetchxmlpagingcookie |
 | `Optional` impersonateUserId | `string` |  A String representing the GUID value for the Dynamics 365 system user id. Impersonates the user. |
 
@@ -579,18 +613,21 @@ ___
 
 ###  executeUnboundAction
 
-▸ **executeUnboundAction**(actionName: *`string`*, requestObject: *`Object`*, successCallback: *`Function`*, errorCallback: *`Function`*, impersonateUserId?: *`string`*): `void`
+▸ **executeUnboundAction**<`T`>(actionName: *`string`*, requestObject: *`Object`*, successCallback?: *`function`*, errorCallback?: *`function`*, impersonateUserId?: *`string`*): `void`
 
 Executes an unbound Web API action (not bound to a particular entity record)
 
+**Type parameters:**
+
+#### T 
 **Parameters:**
 
 | Name | Type | Description |
 | ------ | ------ | ------ |
 | actionName | `string` |  The name of the Web API action. |
 | requestObject | `Object` |  Action request body object. |
-| successCallback | `Function` |  The function that will be passed through and be called by a successful response. |
-| errorCallback | `Function` |  The function that will be passed through and be called by a failed response. |
+| `Optional` successCallback | `function` |  The function that will be passed through and be called by a successful response. |
+| `Optional` errorCallback | `function` |  The function that will be passed through and be called by a failed response. |
 | `Optional` impersonateUserId | `string` |  A String representing the GUID value for the Dynamics 365 system user id. Impersonates the user. |
 
 **Returns:** `void`
@@ -600,17 +637,20 @@ ___
 
 ###  executeUnboundFunction
 
-▸ **executeUnboundFunction**(functionName: *`string`*, successCallback: *`Function`*, errorCallback: *`Function`*, parameters?: *`Object`*, impersonateUserId?: *`string`*): `void`
+▸ **executeUnboundFunction**<`T`>(functionName: *`string`*, successCallback?: *`function`*, errorCallback?: *`function`*, parameters?: *`Object`*, impersonateUserId?: *`string`*): `void`
 
 Executes an unbound function (not bound to a particular entity record)
 
+**Type parameters:**
+
+#### T 
 **Parameters:**
 
 | Name | Type | Description |
 | ------ | ------ | ------ |
 | functionName | `string` |  The name of the function. |
-| successCallback | `Function` |  The function that will be passed through and be called by a successful response. |
-| errorCallback | `Function` |  The function that will be passed through and be called by a failed response. |
+| `Optional` successCallback | `function` |  The function that will be passed through and be called by a successful response. |
+| `Optional` errorCallback | `function` |  The function that will be passed through and be called by a failed response. |
 | `Optional` parameters | `Object` |  Function's input parameters. Example: { param1: "test", param2: 3 }. |
 | `Optional` impersonateUserId | `string` |  A String representing the GUID value for the Dynamics 365 system user id. Impersonates the user. |
 
@@ -621,18 +661,21 @@ ___
 
 ###  fetch
 
-▸ **fetch**(collection: *`string`*, fetchXml: *`string`*, successCallback: *`Function`*, errorCallback: *`Function`*, includeAnnotations?: *`string`*, pageNumber?: *`number`*, pagingCookie?: *`string`*, impersonateUserId?: *`string`*): `void`
+▸ **fetch**<`T`>(collection: *`string`*, fetchXml: *`string`*, successCallback?: *`function`*, errorCallback?: *`function`*, includeAnnotations?: *`string`*, pageNumber?: *`number`*, pagingCookie?: *`string`*, impersonateUserId?: *`string`*): `void`
 
 Sends an asynchronous request to count records. Returns: DWA.Types.FetchXmlResponse
 
+**Type parameters:**
+
+#### T 
 **Parameters:**
 
 | Name | Type | Description |
 | ------ | ------ | ------ |
 | collection | `string` |  The name of the Entity Collection or Entity Logical name. |
 | fetchXml | `string` |  FetchXML is a proprietary query language that provides capabilities to perform aggregation. |
-| successCallback | `Function` |  The function that will be passed through and be called by a successful response. |
-| errorCallback | `Function` |  The function that will be passed through and be called by a failed response. |
+| `Optional` successCallback | `function` |  The function that will be passed through and be called by a successful response. |
+| `Optional` errorCallback | `function` |  The function that will be passed through and be called by a failed response. |
 | `Optional` includeAnnotations | `string` |  Use this parameter to include annotations to a result. For example: \* or Microsoft.Dynamics.CRM.fetchxmlpagingcookie |
 | `Optional` pageNumber | `number` |  Page number. |
 | `Optional` pagingCookie | `string` |  Paging cookie. For retrieving the first page, pagingCookie should be null. |
@@ -645,18 +688,21 @@ ___
 
 ###  fetchAll
 
-▸ **fetchAll**(collection: *`string`*, fetchXml: *`string`*, successCallback: *`Function`*, errorCallback: *`Function`*, includeAnnotations?: *`string`*, impersonateUserId?: *`string`*): `void`
+▸ **fetchAll**<`T`>(collection: *`string`*, fetchXml: *`string`*, successCallback: *`function`*, errorCallback: *`function`*, includeAnnotations?: *`string`*, impersonateUserId?: *`string`*): `void`
 
 Sends an asynchronous request to execute FetchXml to retrieve all records.
 
+**Type parameters:**
+
+#### T 
 **Parameters:**
 
 | Name | Type | Description |
 | ------ | ------ | ------ |
 | collection | `string` |  The name of the Entity Collection or Entity Logical name. |
 | fetchXml | `string` |  FetchXML is a proprietary query language that provides capabilities to perform aggregation. |
-| successCallback | `Function` |  The function that will be passed through and be called by a successful response. |
-| errorCallback | `Function` |  The function that will be passed through and be called by a failed response. |
+| successCallback | `function` |  The function that will be passed through and be called by a successful response. |
+| errorCallback | `function` |  The function that will be passed through and be called by a failed response. |
 | `Optional` includeAnnotations | `string` |  Use this parameter to include annotations to a result. For example: \* or Microsoft.Dynamics.CRM.fetchxmlpagingcookie |
 | `Optional` impersonateUserId | `string` |  A String representing the GUID value for the Dynamics 365 system user id. Impersonates the user. |
 
@@ -684,18 +730,21 @@ ___
 
 ###  retrieve
 
-▸ **retrieve**(key: *`string`*, collection: *`string`*, successCallback: *`Function`*, errorCallback: *`Function`*, select?: *`string`[]*, expand?: *[Expand](callbacks-api-interfaces-dynamicswebapi.expand)[]*): `void`
+▸ **retrieve**<`T`>(key: *`string`*, collection: *`string`*, successCallback?: *`function`*, errorCallback?: *`function`*, select?: *`string`[]*, expand?: *[Expand](callbacks-api-interfaces-dynamicswebapi.expand)[]*): `void`
 
 Sends an asynchronous request to retrieve a record.
 
+**Type parameters:**
+
+#### T 
 **Parameters:**
 
 | Name | Type | Description |
 | ------ | ------ | ------ |
 | key | `string` |  A String representing the GUID value or Alternate Key(s) for the record to retrieve. |
 | collection | `string` |  The name of the Entity Collection or Entity Logical name. |
-| successCallback | `Function` |  The function that will be passed through and be called by a successful response. |
-| errorCallback | `Function` |  The function that will be passed through and be called by a failed response. |
+| `Optional` successCallback | `function` |  The function that will be passed through and be called by a successful response. |
+| `Optional` errorCallback | `function` |  The function that will be passed through and be called by a failed response. |
 | `Optional` select | `string`[] |  An Array representing the $select Query Option to control which attributes will be returned. |
 | `Optional` expand | [Expand](callbacks-api-interfaces-dynamicswebapi.expand)[] |  A String or Array of Expand Objects representing the $expand Query Option value to control which related records need to be returned. |
 
@@ -706,17 +755,20 @@ ___
 
 ###  retrieveAll
 
-▸ **retrieveAll**(collection: *`string`*, successCallback: *`Function`*, errorCallback: *`Function`*, select?: *`string`[]*, filter?: *`string`*): `void`
+▸ **retrieveAll**<`T`>(collection: *`string`*, successCallback: *`function`*, errorCallback: *`function`*, select?: *`string`[]*, filter?: *`string`*): `void`
 
 Sends an asynchronous request to retrieve all records.
 
+**Type parameters:**
+
+#### T 
 **Parameters:**
 
 | Name | Type | Description |
 | ------ | ------ | ------ |
 | collection | `string` |  The name of the Entity Collection or Entity Logical name. |
-| successCallback | `Function` |  The function that will be passed through and be called by a successful response. |
-| errorCallback | `Function` |  The function that will be passed through and be called by a failed response. |
+| successCallback | `function` |  The function that will be passed through and be called by a successful response. |
+| errorCallback | `function` |  The function that will be passed through and be called by a failed response. |
 | `Optional` select | `string`[] |  Use the $select system query option to limit the properties returned. |
 | `Optional` filter | `string` |  Use the $filter system query option to set criteria for which entities will be returned. |
 
@@ -727,17 +779,20 @@ ___
 
 ###  retrieveAllRequest
 
-▸ **retrieveAllRequest**(request: *[RetrieveMultipleRequest](callbacks-api-interfaces-dynamicswebapi.retrievemultiplerequest)*, successCallback: *`Function`*, errorCallback: *`Function`*): `void`
+▸ **retrieveAllRequest**<`T`>(request: *[RetrieveMultipleRequest](callbacks-api-interfaces-dynamicswebapi.retrievemultiplerequest)*, successCallback: *`function`*, errorCallback: *`function`*): `void`
 
 Sends an asynchronous request to retrieve all records.
 
+**Type parameters:**
+
+#### T 
 **Parameters:**
 
 | Name | Type | Description |
 | ------ | ------ | ------ |
 | request | [RetrieveMultipleRequest](callbacks-api-interfaces-dynamicswebapi.retrievemultiplerequest) |  An object that represents all possible options for a current request. |
-| successCallback | `Function` |  The function that will be passed through and be called by a successful response. |
-| errorCallback | `Function` |  The function that will be passed through and be called by a failed response. |
+| successCallback | `function` |  The function that will be passed through and be called by a successful response. |
+| errorCallback | `function` |  The function that will be passed through and be called by a failed response. |
 
 **Returns:** `void`
 
@@ -746,18 +801,21 @@ ___
 
 ###  retrieveAttribute
 
-▸ **retrieveAttribute**(entityKey: *`string`*, attributeKey: *`string`*, successCallback: *`Function`*, errorCallback: *`Function`*, attributeType?: *`string`*, select?: *`string`[]*, expand?: *[Expand](callbacks-api-interfaces-dynamicswebapi.expand)[]*): `void`
+▸ **retrieveAttribute**<`T`>(entityKey: *`string`*, attributeKey: *`string`*, successCallback?: *`function`*, errorCallback?: *`function`*, attributeType?: *`string`*, select?: *`string`[]*, expand?: *[Expand](callbacks-api-interfaces-dynamicswebapi.expand)[]*): `void`
 
 Sends an asynchronous request to retrieve a specific attribute metadata for a specified entity definition.
 
+**Type parameters:**
+
+#### T 
 **Parameters:**
 
 | Name | Type | Description |
 | ------ | ------ | ------ |
 | entityKey | `string` |  The Entity MetadataId or Alternate Key (such as LogicalName). |
 | attributeKey | `string` |  The Attribute Metadata id. |
-| successCallback | `Function` |  The function that will be passed through and be called by a successful response. |
-| errorCallback | `Function` |  The function that will be passed through and be called by a failed response. |
+| `Optional` successCallback | `function` |  The function that will be passed through and be called by a successful response. |
+| `Optional` errorCallback | `function` |  The function that will be passed through and be called by a failed response. |
 | `Optional` attributeType | `string` |  Use this parameter to cast the Attribute to a specific type. |
 | `Optional` select | `string`[] |  Use the $select system query option to limit the properties returned. |
 | `Optional` expand | [Expand](callbacks-api-interfaces-dynamicswebapi.expand)[] |  A String or Array of Expand Objects representing the $expand Query Option value to control which related records need to be returned. |
@@ -769,17 +827,20 @@ ___
 
 ###  retrieveAttributes
 
-▸ **retrieveAttributes**(entityKey: *`string`*, successCallback: *`Function`*, errorCallback: *`Function`*, attributeType?: *`string`*, select?: *`string`[]*, filter?: *`string`*, expand?: *[Expand](callbacks-api-interfaces-dynamicswebapi.expand)[]*): `void`
+▸ **retrieveAttributes**<`T`>(entityKey: *`string`*, successCallback?: *`function`*, errorCallback?: *`function`*, attributeType?: *`string`*, select?: *`string`[]*, filter?: *`string`*, expand?: *[Expand](callbacks-api-interfaces-dynamicswebapi.expand)[]*): `void`
 
 Sends an asynchronous request to retrieve attribute metadata for a specified entity definition.
 
+**Type parameters:**
+
+#### T 
 **Parameters:**
 
 | Name | Type | Description |
 | ------ | ------ | ------ |
 | entityKey | `string` |  The Entity MetadataId or Alternate Key (such as LogicalName). |
-| successCallback | `Function` |  The function that will be passed through and be called by a successful response. |
-| errorCallback | `Function` |  The function that will be passed through and be called by a failed response. |
+| `Optional` successCallback | `function` |  The function that will be passed through and be called by a successful response. |
+| `Optional` errorCallback | `function` |  The function that will be passed through and be called by a failed response. |
 | `Optional` attributeType | `string` |  Use this parameter to cast the Attributes to a specific type. |
 | `Optional` select | `string`[] |  Use the $select system query option to limit the properties returned. |
 | `Optional` filter | `string` |  Use the $filter system query option to set criteria for which attribute definitions will be returned. |
@@ -792,16 +853,19 @@ ___
 
 ###  retrieveEntities
 
-▸ **retrieveEntities**(successCallback: *`Function`*, errorCallback: *`Function`*, select?: *`string`[]*, filter?: *`string`*): `void`
+▸ **retrieveEntities**<`T`>(successCallback?: *`function`*, errorCallback?: *`function`*, select?: *`string`[]*, filter?: *`string`*): `void`
 
 Sends an asynchronous request to retrieve entity definitions.
 
+**Type parameters:**
+
+#### T 
 **Parameters:**
 
 | Name | Type | Description |
 | ------ | ------ | ------ |
-| successCallback | `Function` |  The function that will be passed through and be called by a successful response. |
-| errorCallback | `Function` |  The function that will be passed through and be called by a failed response. |
+| `Optional` successCallback | `function` |  The function that will be passed through and be called by a successful response. |
+| `Optional` errorCallback | `function` |  The function that will be passed through and be called by a failed response. |
 | `Optional` select | `string`[] |  Use the $select system query option to limit the properties returned. |
 | `Optional` filter | `string` |  Use the $filter system query option to set criteria for which entity definitions will be returned. |
 
@@ -812,17 +876,20 @@ ___
 
 ###  retrieveEntity
 
-▸ **retrieveEntity**(entityKey: *`string`*, successCallback: *`Function`*, errorCallback: *`Function`*, select?: *`string`[]*, expand?: *[Expand](callbacks-api-interfaces-dynamicswebapi.expand)[]*): `void`
+▸ **retrieveEntity**<`T`>(entityKey: *`string`*, successCallback?: *`function`*, errorCallback?: *`function`*, select?: *`string`[]*, expand?: *[Expand](callbacks-api-interfaces-dynamicswebapi.expand)[]*): `void`
 
 Sends an asynchronous request to retrieve a specific entity definition.
 
+**Type parameters:**
+
+#### T 
 **Parameters:**
 
 | Name | Type | Description |
 | ------ | ------ | ------ |
 | entityKey | `string` |  The Entity MetadataId or Alternate Key (such as LogicalName). |
-| successCallback | `Function` |  The function that will be passed through and be called by a successful response. |
-| errorCallback | `Function` |  The function that will be passed through and be called by a failed response. |
+| `Optional` successCallback | `function` |  The function that will be passed through and be called by a successful response. |
+| `Optional` errorCallback | `function` |  The function that will be passed through and be called by a failed response. |
 | `Optional` select | `string`[] |  Use the $select system query option to limit the properties returned. |
 | `Optional` expand | [Expand](callbacks-api-interfaces-dynamicswebapi.expand)[] |  A String or Array of Expand Objects representing the $expand Query Option value to control which related records need to be returned. |
 
@@ -833,17 +900,20 @@ ___
 
 ###  retrieveGlobalOptionSet
 
-▸ **retrieveGlobalOptionSet**(globalOptionSetKey: *`string`*, successCallback: *`Function`*, errorCallback: *`Function`*, castType?: *`string`*, select?: *`string`[]*): `void`
+▸ **retrieveGlobalOptionSet**<`T`>(globalOptionSetKey: *`string`*, successCallback?: *`function`*, errorCallback?: *`function`*, castType?: *`string`*, select?: *`string`[]*): `void`
 
 Sends an asynchronous request to retrieve Global Option Set definitions.
 
+**Type parameters:**
+
+#### T 
 **Parameters:**
 
 | Name | Type | Description |
 | ------ | ------ | ------ |
 | globalOptionSetKey | `string` |  The Global Option Set MetadataID or Alternate Key (such as Name). |
-| successCallback | `Function` |  The function that will be passed through and be called by a successful response. |
-| errorCallback | `Function` |  The function that will be passed through and be called by a failed response. |
+| `Optional` successCallback | `function` |  The function that will be passed through and be called by a successful response. |
+| `Optional` errorCallback | `function` |  The function that will be passed through and be called by a failed response. |
 | `Optional` castType | `string` |  Use this parameter to cast a Global Option Set to a specific type. |
 | `Optional` select | `string`[] |  Use the $select system query option to limit the properties returned |
 
@@ -854,16 +924,19 @@ ___
 
 ###  retrieveGlobalOptionSets
 
-▸ **retrieveGlobalOptionSets**(successCallback: *`Function`*, errorCallback: *`Function`*, castType?: *`string`*, select?: *`string`[]*): `void`
+▸ **retrieveGlobalOptionSets**<`T`>(successCallback?: *`function`*, errorCallback?: *`function`*, castType?: *`string`*, select?: *`string`[]*): `void`
 
 Sends an asynchronous request to retrieve Global Option Set definitions.
 
+**Type parameters:**
+
+#### T 
 **Parameters:**
 
 | Name | Type | Description |
 | ------ | ------ | ------ |
-| successCallback | `Function` |  The function that will be passed through and be called by a successful response. |
-| errorCallback | `Function` |  The function that will be passed through and be called by a failed response. |
+| `Optional` successCallback | `function` |  The function that will be passed through and be called by a successful response. |
+| `Optional` errorCallback | `function` |  The function that will be passed through and be called by a failed response. |
 | `Optional` castType | `string` |  Use this parameter to cast a Global Option Set to a specific type. |
 | `Optional` select | `string`[] |  Use the $select system query option to limit the properties returned |
 
@@ -874,17 +947,20 @@ ___
 
 ###  retrieveMultiple
 
-▸ **retrieveMultiple**(collection: *`string`*, successCallback: *`Function`*, errorCallback: *`Function`*, select?: *`string`[]*, filter?: *`string`*, oDataLink?: *`string`*): `void`
+▸ **retrieveMultiple**<`T`>(collection: *`string`*, successCallback?: *`function`*, errorCallback?: *`function`*, select?: *`string`[]*, filter?: *`string`*, oDataLink?: *`string`*): `void`
 
 Sends an asynchronous request to retrieve records.
 
+**Type parameters:**
+
+#### T 
 **Parameters:**
 
 | Name | Type | Description |
 | ------ | ------ | ------ |
 | collection | `string` |  The name of the Entity Collection or Entity Logical name. |
-| successCallback | `Function` |  The function that will be passed through and be called by a successful response. |
-| errorCallback | `Function` |  The function that will be passed through and be called by a failed response. |
+| `Optional` successCallback | `function` |  The function that will be passed through and be called by a successful response. |
+| `Optional` errorCallback | `function` |  The function that will be passed through and be called by a failed response. |
 | `Optional` select | `string`[] |  Use the $select system query option to limit the properties returned. |
 | `Optional` filter | `string` |  Use the $filter system query option to set criteria for which entities will be returned. |
 | `Optional` oDataLink | `string` |  Use this parameter to pass @odata.nextLink or @odata.deltaLink to return a necessary response. Pass null to retrieveMultipleOptions. |
@@ -896,17 +972,20 @@ ___
 
 ###  retrieveMultipleRequest
 
-▸ **retrieveMultipleRequest**(request: *[RetrieveMultipleRequest](callbacks-api-interfaces-dynamicswebapi.retrievemultiplerequest)*, successCallback: *`Function`*, errorCallback: *`Function`*, oDataLink?: *`string`*): `void`
+▸ **retrieveMultipleRequest**<`T`>(request: *[RetrieveMultipleRequest](callbacks-api-interfaces-dynamicswebapi.retrievemultiplerequest)*, successCallback?: *`function`*, errorCallback?: *`function`*, oDataLink?: *`string`*): `void`
 
 Sends an asynchronous request to retrieve records.
 
+**Type parameters:**
+
+#### T 
 **Parameters:**
 
 | Name | Type | Description |
 | ------ | ------ | ------ |
 | request | [RetrieveMultipleRequest](callbacks-api-interfaces-dynamicswebapi.retrievemultiplerequest) |  An object that represents all possible options for a current request. |
-| successCallback | `Function` |  The function that will be passed through and be called by a successful response. |
-| errorCallback | `Function` |  The function that will be passed through and be called by a failed response. |
+| `Optional` successCallback | `function` |  The function that will be passed through and be called by a successful response. |
+| `Optional` errorCallback | `function` |  The function that will be passed through and be called by a failed response. |
 | `Optional` oDataLink | `string` |  Use this parameter to pass @odata.nextLink or @odata.deltaLink to return a necessary response. Pass null to retrieveMultipleOptions. |
 
 **Returns:** `void`
@@ -916,17 +995,20 @@ ___
 
 ###  retrieveRelationship
 
-▸ **retrieveRelationship**(metadataId: *`string`*, successCallback: *`Function`*, errorCallback: *`Function`*, relationshipType?: *`string`*, select?: *`string`[]*): `void`
+▸ **retrieveRelationship**<`T`>(metadataId: *`string`*, successCallback?: *`function`*, errorCallback?: *`function`*, relationshipType?: *`string`*, select?: *`string`[]*): `void`
 
 Sends an asynchronous request to retrieve a specific relationship definition.
 
+**Type parameters:**
+
+#### T 
 **Parameters:**
 
 | Name | Type | Description |
 | ------ | ------ | ------ |
 | metadataId | `string` |  String representing the Metadata Id GUID. |
-| successCallback | `Function` |  The function that will be passed through and be called by a successful response. |
-| errorCallback | `Function` |  The function that will be passed through and be called by a failed response. |
+| `Optional` successCallback | `function` |  The function that will be passed through and be called by a successful response. |
+| `Optional` errorCallback | `function` |  The function that will be passed through and be called by a failed response. |
 | `Optional` relationshipType | `string` |  Use this parameter to cast a Relationship to a specific type: 1:M or M:M. |
 | `Optional` select | `string`[] |  Use the $select system query option to limit the properties returned. |
 
@@ -937,16 +1019,19 @@ ___
 
 ###  retrieveRelationships
 
-▸ **retrieveRelationships**(successCallback: *`Function`*, errorCallback: *`Function`*, relationshipType?: *`string`*, select?: *`string`[]*, filter?: *`string`*): `void`
+▸ **retrieveRelationships**<`T`>(successCallback?: *`function`*, errorCallback?: *`function`*, relationshipType?: *`string`*, select?: *`string`[]*, filter?: *`string`*): `void`
 
 Sends an asynchronous request to retrieve relationship definitions.
 
+**Type parameters:**
+
+#### T 
 **Parameters:**
 
 | Name | Type | Description |
 | ------ | ------ | ------ |
-| successCallback | `Function` |  The function that will be passed through and be called by a successful response. |
-| errorCallback | `Function` |  The function that will be passed through and be called by a failed response. |
+| `Optional` successCallback | `function` |  The function that will be passed through and be called by a successful response. |
+| `Optional` errorCallback | `function` |  The function that will be passed through and be called by a failed response. |
 | `Optional` relationshipType | `string` |  Use this parameter to cast a Relationship to a specific type: 1:M or M:M. |
 | `Optional` select | `string`[] |  Use the $select system query option to limit the properties returned. |
 | `Optional` filter | `string` |  Use the $filter system query option to set criteria for which relationships will be returned. |
@@ -958,17 +1043,20 @@ ___
 
 ###  retrieveRequest
 
-▸ **retrieveRequest**(request: *[RetrieveRequest](callbacks-api-interfaces-dynamicswebapi.retrieverequest)*, successCallback: *`Function`*, errorCallback: *`Function`*): `void`
+▸ **retrieveRequest**<`T`>(request: *[RetrieveRequest](callbacks-api-interfaces-dynamicswebapi.retrieverequest)*, successCallback?: *`function`*, errorCallback?: *`function`*): `void`
 
 Sends an asynchronous request to retrieve a record.
 
+**Type parameters:**
+
+#### T 
 **Parameters:**
 
 | Name | Type | Description |
 | ------ | ------ | ------ |
 | request | [RetrieveRequest](callbacks-api-interfaces-dynamicswebapi.retrieverequest) |  An object that represents all possible options for a current request. |
-| successCallback | `Function` |  The function that will be passed through and be called by a successful response. |
-| errorCallback | `Function` |  The function that will be passed through and be called by a failed response. |
+| `Optional` successCallback | `function` |  The function that will be passed through and be called by a successful response. |
+| `Optional` errorCallback | `function` |  The function that will be passed through and be called by a failed response. |
 
 **Returns:** `void`
 
@@ -1007,10 +1095,13 @@ ___
 
 ###  update
 
-▸ **update**(key: *`string`*, collection: *`string`*, object: *`Object`*, successCallback: *`Function`*, errorCallback: *`Function`*, prefer?: *`string` \| `string`[]*, select?: *`string`[]*): `void`
+▸ **update**<`T`>(key: *`string`*, collection: *`string`*, object: *`Object`*, successCallback?: *`function`*, errorCallback?: *`function`*, prefer?: *`string` \| `string`[]*, select?: *`string`[]*): `void`
 
 Sends an asynchronous request to update a record.
 
+**Type parameters:**
+
+#### T 
 **Parameters:**
 
 | Name | Type | Description |
@@ -1018,8 +1109,8 @@ Sends an asynchronous request to update a record.
 | key | `string` |  A String representing the GUID value or Alternate Key(s) for the record to update. |
 | collection | `string` |  The name of the Entity Collection or Entity Logical name. |
 | object | `Object` |  A JavaScript object valid for update operations. |
-| successCallback | `Function` |  The function that will be passed through and be called by a successful response. |
-| errorCallback | `Function` |  The function that will be passed through and be called by a failed response. |
+| `Optional` successCallback | `function` |  The function that will be passed through and be called by a successful response. |
+| `Optional` errorCallback | `function` |  The function that will be passed through and be called by a failed response. |
 | `Optional` prefer | `string` \| `string`[] |  If set to "return=representation" the function will return an updated object |
 | `Optional` select | `string`[] |  An Array representing the $select Query Option to control which attributes will be returned. |
 
@@ -1030,18 +1121,21 @@ ___
 
 ###  updateAttribute
 
-▸ **updateAttribute**(entityKey: *`string`*, attributeDefinition: *`Object`*, successCallback: *`Function`*, errorCallback: *`Function`*, attributeType?: *`string`*, mergeLabels?: *`boolean`*): `void`
+▸ **updateAttribute**<`T`>(entityKey: *`string`*, attributeDefinition: *`Object`*, successCallback?: *`function`*, errorCallback?: *`function`*, attributeType?: *`string`*, mergeLabels?: *`boolean`*): `void`
 
 Sends an asynchronous request to update an attribute.
 
+**Type parameters:**
+
+#### T 
 **Parameters:**
 
 | Name | Type | Description |
 | ------ | ------ | ------ |
 | entityKey | `string` |  The Entity MetadataId or Alternate Key (such as LogicalName). |
 | attributeDefinition | `Object` |  Object that describes the attribute. |
-| successCallback | `Function` |  The function that will be passed through and be called by a successful response. |
-| errorCallback | `Function` |  The function that will be passed through and be called by a failed response. |
+| `Optional` successCallback | `function` |  The function that will be passed through and be called by a successful response. |
+| `Optional` errorCallback | `function` |  The function that will be passed through and be called by a failed response. |
 | `Optional` attributeType | `string` |  Use this parameter to cast the Attribute to a specific type. |
 | `Optional` mergeLabels | `boolean` |  Sets MSCRM.MergeLabels header that controls whether to overwrite the existing labels or merge your new label with any existing language labels. Default value is false. |
 
@@ -1052,17 +1146,20 @@ ___
 
 ###  updateEntity
 
-▸ **updateEntity**(entityDefinition: *`Object`*, successCallback: *`Function`*, errorCallback: *`Function`*, mergeLabels?: *`boolean`*): `void`
+▸ **updateEntity**<`T`>(entityDefinition: *`Object`*, successCallback?: *`function`*, errorCallback?: *`function`*, mergeLabels?: *`boolean`*): `void`
 
 Sends an asynchronous request to update an entity definition.
 
+**Type parameters:**
+
+#### T 
 **Parameters:**
 
 | Name | Type | Description |
 | ------ | ------ | ------ |
 | entityDefinition | `Object` |  Entity Definition. |
-| successCallback | `Function` |  The function that will be passed through and be called by a successful response. |
-| errorCallback | `Function` |  The function that will be passed through and be called by a failed response. |
+| `Optional` successCallback | `function` |  The function that will be passed through and be called by a successful response. |
+| `Optional` errorCallback | `function` |  The function that will be passed through and be called by a failed response. |
 | `Optional` mergeLabels | `boolean` |  Sets MSCRM.MergeLabels header that controls whether to overwrite the existing labels or merge your new label with any existing language labels. Default value is false. |
 
 **Returns:** `void`
@@ -1072,17 +1169,20 @@ ___
 
 ###  updateGlobalOptionSet
 
-▸ **updateGlobalOptionSet**(globalOptionSetDefinition: *`Object`*, successCallback: *`Function`*, errorCallback: *`Function`*, mergeLabels?: *`boolean`*): `void`
+▸ **updateGlobalOptionSet**<`T`>(globalOptionSetDefinition: *`Object`*, successCallback?: *`function`*, errorCallback?: *`function`*, mergeLabels?: *`boolean`*): `void`
 
 Sends an asynchronous request to update a Global Option Set.
 
+**Type parameters:**
+
+#### T 
 **Parameters:**
 
 | Name | Type | Description |
 | ------ | ------ | ------ |
 | globalOptionSetDefinition | `Object` |  Global Option Set Definition. |
-| successCallback | `Function` |  The function that will be passed through and be called by a successful response. |
-| errorCallback | `Function` |  The function that will be passed through and be called by a failed response. |
+| `Optional` successCallback | `function` |  The function that will be passed through and be called by a successful response. |
+| `Optional` errorCallback | `function` |  The function that will be passed through and be called by a failed response. |
 | `Optional` mergeLabels | `boolean` |  Sets MSCRM.MergeLabels header that controls whether to overwrite the existing labels or merge your new label with any existing language labels. Default value is false. |
 
 **Returns:** `void`
@@ -1092,17 +1192,20 @@ ___
 
 ###  updateRelationship
 
-▸ **updateRelationship**(relationshipDefinition: *`Object`*, successCallback: *`Function`*, errorCallback: *`Function`*, relationshipType?: *`string`*, mergeLabels?: *`boolean`*): `void`
+▸ **updateRelationship**<`T`>(relationshipDefinition: *`Object`*, successCallback?: *`function`*, errorCallback?: *`function`*, relationshipType?: *`string`*, mergeLabels?: *`boolean`*): `void`
 
 Sends an asynchronous request to update a relationship definition.
 
+**Type parameters:**
+
+#### T 
 **Parameters:**
 
 | Name | Type | Description |
 | ------ | ------ | ------ |
 | relationshipDefinition | `Object` |  Relationship Definition. |
-| successCallback | `Function` |  The function that will be passed through and be called by a successful response. |
-| errorCallback | `Function` |  The function that will be passed through and be called by a failed response. |
+| `Optional` successCallback | `function` |  The function that will be passed through and be called by a successful response. |
+| `Optional` errorCallback | `function` |  The function that will be passed through and be called by a failed response. |
 | `Optional` relationshipType | `string` |  Use this parameter to cast the Relationship to a specific type. |
 | `Optional` mergeLabels | `boolean` |  Sets MSCRM.MergeLabels header that controls whether to overwrite the existing labels or merge your new label with any existing language labels. Default value is false. |
 
@@ -1113,17 +1216,20 @@ ___
 
 ###  updateRequest
 
-▸ **updateRequest**(request: *[UpdateRequest](callbacks-api-interfaces-dynamicswebapi.updaterequest)*, successCallback: *`Function`*, errorCallback: *`Function`*): `void`
+▸ **updateRequest**<`T`>(request: *[UpdateRequest](callbacks-api-interfaces-dynamicswebapi.updaterequest)*, successCallback?: *`function`*, errorCallback?: *`function`*): `void`
 
 Sends an asynchronous request to update a record.
 
+**Type parameters:**
+
+#### T 
 **Parameters:**
 
 | Name | Type | Description |
 | ------ | ------ | ------ |
 | request | [UpdateRequest](callbacks-api-interfaces-dynamicswebapi.updaterequest) |  An object that represents all possible options for a current request. |
-| successCallback | `Function` |  The function that will be passed through and be called by a successful response. |
-| errorCallback | `Function` |  The function that will be passed through and be called by a failed response. |
+| `Optional` successCallback | `function` |  The function that will be passed through and be called by a successful response. |
+| `Optional` errorCallback | `function` |  The function that will be passed through and be called by a failed response. |
 
 **Returns:** `void`
 
@@ -1132,7 +1238,7 @@ ___
 
 ###  updateSingleProperty
 
-▸ **updateSingleProperty**(key: *`string`*, collection: *`string`*, keyValuePair: *`Object`*, successCallback: *`Function`*, errorCallback: *`Function`*, prefer?: *`string` \| `string`[]*, select?: *`string`[]*): `void`
+▸ **updateSingleProperty**(key: *`string`*, collection: *`string`*, keyValuePair: *`Object`*, successCallback?: *`Function`*, errorCallback?: *`function`*, prefer?: *`string` \| `string`[]*, select?: *`string`[]*): `void`
 
 Sends an asynchronous request to update a single value in the record.
 
@@ -1143,8 +1249,8 @@ Sends an asynchronous request to update a single value in the record.
 | key | `string` |  A String representing the GUID value or Alternate Key(s) for the record to update. |
 | collection | `string` |  The name of the Entity Collection or Entity Logical name. |
 | keyValuePair | `Object` |  keyValuePair object with a logical name of the field as a key and a value to update with. Example: {subject: "Update Record"} |
-| successCallback | `Function` |  The function that will be passed through and be called by a successful response. |
-| errorCallback | `Function` |  The function that will be passed through and be called by a failed response. |
+| `Optional` successCallback | `Function` |  The function that will be passed through and be called by a successful response. |
+| `Optional` errorCallback | `function` |  The function that will be passed through and be called by a failed response. |
 | `Optional` prefer | `string` \| `string`[] |  If set to "return=representation" the function will return an updated object |
 | `Optional` select | `string`[] |  An Array representing the $select Query Option to control which attributes will be returned. |
 
@@ -1155,10 +1261,13 @@ ___
 
 ###  upsert
 
-▸ **upsert**(key: *`string`*, collection: *`string`*, object: *`Object`*, successCallback: *`Function`*, errorCallback: *`Function`*, prefer?: *`string` \| `string`[]*, select?: *`string`[]*): `void`
+▸ **upsert**<`T`>(key: *`string`*, collection: *`string`*, object: *`Object`*, successCallback?: *`function`*, errorCallback?: *`function`*, prefer?: *`string` \| `string`[]*, select?: *`string`[]*): `void`
 
 Sends an asynchronous request to upsert a record.
 
+**Type parameters:**
+
+#### T 
 **Parameters:**
 
 | Name | Type | Description |
@@ -1166,8 +1275,8 @@ Sends an asynchronous request to upsert a record.
 | key | `string` |  A String representing the GUID value or Alternate Key(s) for the record to upsert. |
 | collection | `string` |  The name of the Entity Collection or Entity Logical name. |
 | object | `Object` |  A JavaScript object valid for update operations. |
-| successCallback | `Function` |  The function that will be passed through and be called by a successful response. |
-| errorCallback | `Function` |  The function that will be passed through and be called by a failed response. |
+| `Optional` successCallback | `function` |  The function that will be passed through and be called by a successful response. |
+| `Optional` errorCallback | `function` |  The function that will be passed through and be called by a failed response. |
 | `Optional` prefer | `string` \| `string`[] |  If set to "return=representation" the function will return an updated object |
 | `Optional` select | `string`[] |  An Array representing the $select Query Option to control which attributes will be returned. |
 
@@ -1178,17 +1287,20 @@ ___
 
 ###  upsertRequest
 
-▸ **upsertRequest**(request: *[UpsertRequest](callbacks-api-interfaces-dynamicswebapi.upsertrequest)*, successCallback: *`Function`*, errorCallback: *`Function`*): `void`
+▸ **upsertRequest**<`T`>(request: *[UpsertRequest](callbacks-api-interfaces-dynamicswebapi.upsertrequest)*, successCallback?: *`function`*, errorCallback?: *`function`*): `void`
 
 Sends an asynchronous request to upsert a record.
 
+**Type parameters:**
+
+#### T 
 **Parameters:**
 
 | Name | Type | Description |
 | ------ | ------ | ------ |
 | request | [UpsertRequest](callbacks-api-interfaces-dynamicswebapi.upsertrequest) |  An object that represents all possible options for a current request. |
-| successCallback | `Function` |  The function that will be passed through and be called by a successful response. |
-| errorCallback | `Function` |  The function that will be passed through and be called by a failed response. |
+| `Optional` successCallback | `function` |  The function that will be passed through and be called by a successful response. |
+| `Optional` errorCallback | `function` |  The function that will be passed through and be called by a failed response. |
 
 **Returns:** `void`
 

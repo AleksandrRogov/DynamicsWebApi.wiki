@@ -30,6 +30,7 @@ sidebar_label: CRUDRequest
 * [impersonate](callbacks-api-interfaces-dynamicswebapi.crudrequest#impersonate)
 * [key](callbacks-api-interfaces-dynamicswebapi.crudrequest#key)
 * [noCache](callbacks-api-interfaces-dynamicswebapi.crudrequest#nocache)
+* [timeout](callbacks-api-interfaces-dynamicswebapi.crudrequest#timeout)
 * [token](callbacks-api-interfaces-dynamicswebapi.crudrequest#token)
 
 ---
@@ -88,6 +89,15 @@ ___
 **● noCache**: *`boolean`*
 
 If set to 'true', DynamicsWebApi adds a request header 'Cache-Control: no-cache'.Default value is 'false'.
+
+___
+<a id="timeout"></a>
+
+### `<Optional>` timeout
+
+**● timeout**: *`number`*
+
+Sets a number of milliseconds before a request times out
 
 ___
 <a id="token"></a>

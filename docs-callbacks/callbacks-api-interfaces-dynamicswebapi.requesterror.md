@@ -15,6 +15,7 @@ sidebar_label: RequestError
 ### Properties
 
 * [code](callbacks-api-interfaces-dynamicswebapi.requesterror#code)
+* [headers](callbacks-api-interfaces-dynamicswebapi.requesterror#headers)
 * [innererror](callbacks-api-interfaces-dynamicswebapi.requesterror#innererror)
 * [message](callbacks-api-interfaces-dynamicswebapi.requesterror#message-1)
 * [status](callbacks-api-interfaces-dynamicswebapi.requesterror#status)
@@ -31,6 +32,15 @@ sidebar_label: RequestError
 **● code**: *`string`*
 
 This code is not related to the http status code and is frequently empty
+
+___
+<a id="headers"></a>
+
+### `<Optional>` headers
+
+**● headers**: *`any`*
+
+HTTP Response headers
 
 ___
 <a id="innererror"></a>

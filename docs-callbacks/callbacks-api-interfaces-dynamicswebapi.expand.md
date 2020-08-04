@@ -14,6 +14,7 @@ sidebar_label: Expand
 
 ### Properties
 
+* [expand](callbacks-api-interfaces-dynamicswebapi.expand#expand)
 * [filter](callbacks-api-interfaces-dynamicswebapi.expand#filter)
 * [orderBy](callbacks-api-interfaces-dynamicswebapi.expand#orderby)
 * [property](callbacks-api-interfaces-dynamicswebapi.expand#property)
@@ -24,6 +25,15 @@ sidebar_label: Expand
 
 ## Properties
 
+<a id="expand"></a>
+
+### `<Optional>` expand
+
+**● expand**: *[Expand](callbacks-api-interfaces-dynamicswebapi.expand)[]*
+
+An Array of Expand Objects representing the $expand Query Option value to control which related records need to be returned.
+
+___
 <a id="filter"></a>
 
 ### `<Optional>` filter

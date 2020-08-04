@@ -34,6 +34,7 @@ sidebar_label: UpsertRequest
 * [noCache](callbacks-api-interfaces-dynamicswebapi.upsertrequest#nocache)
 * [returnRepresentation](callbacks-api-interfaces-dynamicswebapi.upsertrequest#returnrepresentation)
 * [select](callbacks-api-interfaces-dynamicswebapi.upsertrequest#select)
+* [timeout](callbacks-api-interfaces-dynamicswebapi.upsertrequest#timeout)
 * [token](callbacks-api-interfaces-dynamicswebapi.upsertrequest#token)
 
 ---
@@ -200,6 +201,15 @@ ___
 **● select**: *`string`[]*
 
 An Array(of Strings) representing the $select OData System Query Option to control which attributes will be returned.
+
+___
+<a id="timeout"></a>
+
+### `<Optional>` timeout
+
+**● timeout**: *`number`*
+
+Sets a number of milliseconds before a request times out
 
 ___
 <a id="token"></a>
