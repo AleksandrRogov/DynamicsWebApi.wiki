@@ -19,17 +19,21 @@ sidebar_label: DynamicsWebApi
 * [Config](api-interfaces-dynamicswebapi.config)
 * [CreateRequest](api-interfaces-dynamicswebapi.createrequest)
 * [DeleteRequest](api-interfaces-dynamicswebapi.deleterequest)
+* [DownloadRequest](api-interfaces-dynamicswebapi.downloadrequest)
+* [DownloadResponse](api-interfaces-dynamicswebapi.downloadresponse)
 * [Expand](api-interfaces-dynamicswebapi.expand)
 * [FetchXmlResponse](api-interfaces-dynamicswebapi.fetchxmlresponse)
 * [MultipleResponse](api-interfaces-dynamicswebapi.multipleresponse)
 * [OnTokenAcquiredCallback](api-interfaces-dynamicswebapi.ontokenacquiredcallback)
 * [Request](api-interfaces-dynamicswebapi.request)
+* [RequestBase](api-interfaces-dynamicswebapi.requestbase)
 * [RequestError](api-interfaces-dynamicswebapi.requesterror)
 * [RetrieveMultipleRequest](api-interfaces-dynamicswebapi.retrievemultiplerequest)
 * [RetrieveMultipleResponse](api-interfaces-dynamicswebapi.retrievemultipleresponse)
 * [RetrieveRequest](api-interfaces-dynamicswebapi.retrieverequest)
 * [UpdateRequest](api-interfaces-dynamicswebapi.updaterequest)
 * [UpdateRequestBase](api-interfaces-dynamicswebapi.updaterequestbase)
+* [UploadRequest](api-interfaces-dynamicswebapi.uploadrequest)
 * [UpsertRequest](api-interfaces-dynamicswebapi.upsertrequest)
 * [Utility](api-interfaces-dynamicswebapi.utility)
 
@@ -59,6 +63,7 @@ sidebar_label: DynamicsWebApi
 * [deleteRequest](api-classes-dynamicswebapi#deleterequest-1)
 * [disassociate](api-classes-dynamicswebapi#disassociate)
 * [disassociateSingleValued](api-classes-dynamicswebapi#disassociatesinglevalued)
+* [downloadFile](api-classes-dynamicswebapi#downloadfile)
 * [executeBatch](api-classes-dynamicswebapi#executebatch)
 * [executeBoundAction](api-classes-dynamicswebapi#executeboundaction)
 * [executeBoundFunction](api-classes-dynamicswebapi#executeboundfunction)
@@ -92,6 +97,7 @@ sidebar_label: DynamicsWebApi
 * [updateRelationship](api-classes-dynamicswebapi#updaterelationship)
 * [updateRequest](api-classes-dynamicswebapi#updaterequest-1)
 * [updateSingleProperty](api-classes-dynamicswebapi#updatesingleproperty)
+* [uploadFile](api-classes-dynamicswebapi#uploadfile)
 * [upsert](api-classes-dynamicswebapi#upsert)
 * [upsertRequest](api-classes-dynamicswebapi#upsertrequest-1)
 
@@ -455,13 +461,36 @@ Removes a reference to an entity for a single-valued navigation property. (1:N)
 **Returns:** `Promise`<`any`>
 
 ___
+<a id="downloadfile"></a>
+
+###  downloadFile
+
+▸ **downloadFile**(request: *[DownloadRequest](api-interfaces-dynamicswebapi.downloadrequest)*): `Promise`<[DownloadResponse](api-interfaces-dynamicswebapi.downloadresponse)>
+
+Downloads a file from a file attribute
+
+**Parameters:**
+
+| Name | Type | Description |
+| ------ | ------ | ------ |
+| request | [DownloadRequest](api-interfaces-dynamicswebapi.downloadrequest) |  An object that represents all possible options for a current request. |
+
+**Returns:** `Promise`<[DownloadResponse](api-interfaces-dynamicswebapi.downloadresponse)>
+
+___
 <a id="executebatch"></a>
 
 ###  executeBatch
 
-▸ **executeBatch**(): `Promise`<`any`[]>
+▸ **executeBatch**(request?: *[RequestBase](api-interfaces-dynamicswebapi.requestbase)*): `Promise`<`any`[]>
 
 Executes a batch request. Please call DynamicsWebApi.startBatch() first to start a batch request.
+
+**Parameters:**
+
+| Name | Type |
+| ------ | ------ |
+| `Optional` request | [RequestBase](api-interfaces-dynamicswebapi.requestbase) |
 
 **Returns:** `Promise`<`any`[]>
 
@@ -986,7 +1015,7 @@ ___
 
 Sets DynamicsWebApi configuration parameters.
 
-*__example__*: dynamicsWebApi.setConfig({ webApiVersion: '9.0' });
+*__example__*: dynamicsWebApi.setConfig({ webApiVersion: '9.1' });
 
 **Parameters:**
 
@@ -1161,6 +1190,23 @@ Sends an asynchronous request to update a single value in the record.
 | `Optional` select | `string`[] |  An Array representing the $select Query Option to control which attributes will be returned. |
 
 **Returns:** `Promise`<`T`>
+
+___
+<a id="uploadfile"></a>
+
+###  uploadFile
+
+▸ **uploadFile**(request: *[UploadRequest](api-interfaces-dynamicswebapi.uploadrequest)*): `Promise`<`void`>
+
+Uploads a file to a file attribute
+
+**Parameters:**
+
+| Name | Type | Description |
+| ------ | ------ | ------ |
+| request | [UploadRequest](api-interfaces-dynamicswebapi.uploadrequest) |  An object that represents all possible options for a current request. |
+
+**Returns:** `Promise`<`void`>
 
 ___
 <a id="upsert"></a>

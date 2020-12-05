@@ -29,6 +29,7 @@ sidebar_label: UpdateRequestBase
 * [id](api-interfaces-dynamicswebapi.updaterequestbase#id)
 * [ifmatch](api-interfaces-dynamicswebapi.updaterequestbase#ifmatch)
 * [impersonate](api-interfaces-dynamicswebapi.updaterequestbase#impersonate)
+* [impersonateAAD](api-interfaces-dynamicswebapi.updaterequestbase#impersonateaad)
 * [includeAnnotations](api-interfaces-dynamicswebapi.updaterequestbase#includeannotations)
 * [key](api-interfaces-dynamicswebapi.updaterequestbase#key)
 * [metadataAttributeType](api-interfaces-dynamicswebapi.updaterequestbase#metadataattributetype)
@@ -123,6 +124,15 @@ ___
 **● impersonate**: *`string`*
 
 Impersonates the user.A String representing the GUID value for the Dynamics 365 system user id.
+
+___
+<a id="impersonateaad"></a>
+
+### `<Optional>` impersonateAAD
+
+**● impersonateAAD**: *`string`*
+
+Impersonates the user.A String representing the GUID value for the Azure active directory object id.
 
 ___
 <a id="includeannotations"></a>

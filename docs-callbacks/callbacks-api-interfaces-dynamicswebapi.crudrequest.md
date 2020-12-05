@@ -10,7 +10,7 @@ sidebar_label: CRUDRequest
 
 ## Hierarchy
 
- [Request](callbacks-api-interfaces-dynamicswebapi.request)
+↳  [Request](callbacks-api-interfaces-dynamicswebapi.request)
 
 **↳ CRUDRequest**
 
@@ -22,12 +22,17 @@ sidebar_label: CRUDRequest
 
 ↳  [RetrieveRequest](callbacks-api-interfaces-dynamicswebapi.retrieverequest)
 
+↳  [UploadRequest](callbacks-api-interfaces-dynamicswebapi.uploadrequest)
+
+↳  [DownloadRequest](callbacks-api-interfaces-dynamicswebapi.downloadrequest)
+
 ### Properties
 
 * [async](callbacks-api-interfaces-dynamicswebapi.crudrequest#async)
 * [collection](callbacks-api-interfaces-dynamicswebapi.crudrequest#collection)
 * [id](callbacks-api-interfaces-dynamicswebapi.crudrequest#id)
 * [impersonate](callbacks-api-interfaces-dynamicswebapi.crudrequest#impersonate)
+* [impersonateAAD](callbacks-api-interfaces-dynamicswebapi.crudrequest#impersonateaad)
 * [key](callbacks-api-interfaces-dynamicswebapi.crudrequest#key)
 * [noCache](callbacks-api-interfaces-dynamicswebapi.crudrequest#nocache)
 * [timeout](callbacks-api-interfaces-dynamicswebapi.crudrequest#timeout)
@@ -73,6 +78,15 @@ ___
 Impersonates the user.A String representing the GUID value for the Dynamics 365 system user id.
 
 ___
+<a id="impersonateaad"></a>
+
+### `<Optional>` impersonateAAD
+
+**● impersonateAAD**: *`string`*
+
+Impersonates the user.A String representing the GUID value for the Azure active directory object id.
+
+___
 <a id="key"></a>
 
 ### `<Optional>` key
@@ -97,7 +111,7 @@ ___
 
 **● timeout**: *`number`*
 
-Sets a number of milliseconds before a request times out
+Sets a number of milliseconds before a request times out.
 
 ___
 <a id="token"></a>

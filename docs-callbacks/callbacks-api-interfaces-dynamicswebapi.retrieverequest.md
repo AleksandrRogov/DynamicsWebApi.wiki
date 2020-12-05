@@ -19,11 +19,11 @@ sidebar_label: RetrieveRequest
 * [async](callbacks-api-interfaces-dynamicswebapi.retrieverequest#async)
 * [collection](callbacks-api-interfaces-dynamicswebapi.retrieverequest#collection)
 * [expand](callbacks-api-interfaces-dynamicswebapi.retrieverequest#expand)
-* [filter](callbacks-api-interfaces-dynamicswebapi.retrieverequest#filter)
 * [id](callbacks-api-interfaces-dynamicswebapi.retrieverequest#id)
 * [ifmatch](callbacks-api-interfaces-dynamicswebapi.retrieverequest#ifmatch)
 * [ifnonematch](callbacks-api-interfaces-dynamicswebapi.retrieverequest#ifnonematch)
 * [impersonate](callbacks-api-interfaces-dynamicswebapi.retrieverequest#impersonate)
+* [impersonateAAD](callbacks-api-interfaces-dynamicswebapi.retrieverequest#impersonateaad)
 * [includeAnnotations](callbacks-api-interfaces-dynamicswebapi.retrieverequest#includeannotations)
 * [key](callbacks-api-interfaces-dynamicswebapi.retrieverequest#key)
 * [metadataAttributeType](callbacks-api-interfaces-dynamicswebapi.retrieverequest#metadataattributetype)
@@ -67,15 +67,6 @@ ___
 An array of Expand Objects(described below the table) representing the $expand OData System Query Option value to control which related records are also returned.
 
 ___
-<a id="filter"></a>
-
-### `<Optional>` filter
-
-**● filter**: *`string`*
-
-Use the $filter system query option to set criteria for which entities will be returned.
-
-___
 <a id="id"></a>
 
 ### `<Optional>` id
@@ -110,6 +101,15 @@ ___
 **● impersonate**: *`string`*
 
 Impersonates the user.A String representing the GUID value for the Dynamics 365 system user id.
+
+___
+<a id="impersonateaad"></a>
+
+### `<Optional>` impersonateAAD
+
+**● impersonateAAD**: *`string`*
+
+Impersonates the user.A String representing the GUID value for the Azure active directory object id.
 
 ___
 <a id="includeannotations"></a>
@@ -190,7 +190,7 @@ ___
 
 **● timeout**: *`number`*
 
-Sets a number of milliseconds before a request times out
+Sets a number of milliseconds before a request times out.
 
 ___
 <a id="token"></a>

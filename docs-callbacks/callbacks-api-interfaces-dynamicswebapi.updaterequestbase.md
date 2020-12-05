@@ -29,6 +29,7 @@ sidebar_label: UpdateRequestBase
 * [id](callbacks-api-interfaces-dynamicswebapi.updaterequestbase#id)
 * [ifmatch](callbacks-api-interfaces-dynamicswebapi.updaterequestbase#ifmatch)
 * [impersonate](callbacks-api-interfaces-dynamicswebapi.updaterequestbase#impersonate)
+* [impersonateAAD](callbacks-api-interfaces-dynamicswebapi.updaterequestbase#impersonateaad)
 * [includeAnnotations](callbacks-api-interfaces-dynamicswebapi.updaterequestbase#includeannotations)
 * [key](callbacks-api-interfaces-dynamicswebapi.updaterequestbase#key)
 * [metadataAttributeType](callbacks-api-interfaces-dynamicswebapi.updaterequestbase#metadataattributetype)
@@ -125,6 +126,15 @@ ___
 Impersonates the user.A String representing the GUID value for the Dynamics 365 system user id.
 
 ___
+<a id="impersonateaad"></a>
+
+### `<Optional>` impersonateAAD
+
+**● impersonateAAD**: *`string`*
+
+Impersonates the user.A String representing the GUID value for the Azure active directory object id.
+
+___
 <a id="includeannotations"></a>
 
 ### `<Optional>` includeAnnotations
@@ -203,7 +213,7 @@ ___
 
 **● timeout**: *`number`*
 
-Sets a number of milliseconds before a request times out
+Sets a number of milliseconds before a request times out.
 
 ___
 <a id="token"></a>

@@ -24,6 +24,7 @@ sidebar_label: CreateRequest
 * [expand](api-interfaces-dynamicswebapi.createrequest#expand)
 * [id](api-interfaces-dynamicswebapi.createrequest#id)
 * [impersonate](api-interfaces-dynamicswebapi.createrequest#impersonate)
+* [impersonateAAD](api-interfaces-dynamicswebapi.createrequest#impersonateaad)
 * [includeAnnotations](api-interfaces-dynamicswebapi.createrequest#includeannotations)
 * [key](api-interfaces-dynamicswebapi.createrequest#key)
 * [navigationProperty](api-interfaces-dynamicswebapi.createrequest#navigationproperty)
@@ -107,6 +108,15 @@ ___
 **● impersonate**: *`string`*
 
 Impersonates the user.A String representing the GUID value for the Dynamics 365 system user id.
+
+___
+<a id="impersonateaad"></a>
+
+### `<Optional>` impersonateAAD
+
+**● impersonateAAD**: *`string`*
+
+Impersonates the user.A String representing the GUID value for the Azure active directory object id.
 
 ___
 <a id="includeannotations"></a>

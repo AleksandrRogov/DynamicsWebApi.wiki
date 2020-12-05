@@ -19,9 +19,11 @@ sidebar_label: DeleteRequest
 * [async](api-interfaces-dynamicswebapi.deleterequest#async)
 * [collection](api-interfaces-dynamicswebapi.deleterequest#collection)
 * [contentId](api-interfaces-dynamicswebapi.deleterequest#contentid)
+* [fieldName](api-interfaces-dynamicswebapi.deleterequest#fieldname)
 * [id](api-interfaces-dynamicswebapi.deleterequest#id)
 * [ifmatch](api-interfaces-dynamicswebapi.deleterequest#ifmatch)
 * [impersonate](api-interfaces-dynamicswebapi.deleterequest#impersonate)
+* [impersonateAAD](api-interfaces-dynamicswebapi.deleterequest#impersonateaad)
 * [key](api-interfaces-dynamicswebapi.deleterequest#key)
 * [noCache](api-interfaces-dynamicswebapi.deleterequest#nocache)
 * [timeout](api-interfaces-dynamicswebapi.deleterequest#timeout)
@@ -58,6 +60,15 @@ ___
 BATCH REQUESTS ONLY! Sets Content-ID header or references request in a Change Set.
 
 ___
+<a id="fieldname"></a>
+
+### `<Optional>` fieldName
+
+**● fieldName**: *`string`*
+
+Field name that needs to be cleared (for example File Field)
+
+___
 <a id="id"></a>
 
 ### `<Optional>` id
@@ -83,6 +94,15 @@ ___
 **● impersonate**: *`string`*
 
 Impersonates the user.A String representing the GUID value for the Dynamics 365 system user id.
+
+___
+<a id="impersonateaad"></a>
+
+### `<Optional>` impersonateAAD
+
+**● impersonateAAD**: *`string`*
+
+Impersonates the user.A String representing the GUID value for the Azure active directory object id.
 
 ___
 <a id="key"></a>

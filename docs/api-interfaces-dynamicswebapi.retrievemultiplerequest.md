@@ -10,7 +10,7 @@ sidebar_label: RetrieveMultipleRequest
 
 ## Hierarchy
 
- [Request](api-interfaces-dynamicswebapi.request)
+↳  [Request](api-interfaces-dynamicswebapi.request)
 
 **↳ RetrieveMultipleRequest**
 
@@ -23,6 +23,7 @@ sidebar_label: RetrieveMultipleRequest
 * [expand](api-interfaces-dynamicswebapi.retrievemultiplerequest#expand)
 * [filter](api-interfaces-dynamicswebapi.retrievemultiplerequest#filter)
 * [impersonate](api-interfaces-dynamicswebapi.retrievemultiplerequest#impersonate)
+* [impersonateAAD](api-interfaces-dynamicswebapi.retrievemultiplerequest#impersonateaad)
 * [includeAnnotations](api-interfaces-dynamicswebapi.retrievemultiplerequest#includeannotations)
 * [maxPageSize](api-interfaces-dynamicswebapi.retrievemultiplerequest#maxpagesize)
 * [noCache](api-interfaces-dynamicswebapi.retrievemultiplerequest#nocache)
@@ -98,6 +99,15 @@ ___
 **● impersonate**: *`string`*
 
 Impersonates the user.A String representing the GUID value for the Dynamics 365 system user id.
+
+___
+<a id="impersonateaad"></a>
+
+### `<Optional>` impersonateAAD
+
+**● impersonateAAD**: *`string`*
+
+Impersonates the user.A String representing the GUID value for the Azure active directory object id.
 
 ___
 <a id="includeannotations"></a>

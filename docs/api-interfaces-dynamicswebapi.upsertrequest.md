@@ -26,6 +26,7 @@ sidebar_label: UpsertRequest
 * [ifmatch](api-interfaces-dynamicswebapi.upsertrequest#ifmatch)
 * [ifnonematch](api-interfaces-dynamicswebapi.upsertrequest#ifnonematch)
 * [impersonate](api-interfaces-dynamicswebapi.upsertrequest#impersonate)
+* [impersonateAAD](api-interfaces-dynamicswebapi.upsertrequest#impersonateaad)
 * [includeAnnotations](api-interfaces-dynamicswebapi.upsertrequest#includeannotations)
 * [key](api-interfaces-dynamicswebapi.upsertrequest#key)
 * [metadataAttributeType](api-interfaces-dynamicswebapi.upsertrequest#metadataattributetype)
@@ -129,6 +130,15 @@ ___
 **● impersonate**: *`string`*
 
 Impersonates the user.A String representing the GUID value for the Dynamics 365 system user id.
+
+___
+<a id="impersonateaad"></a>
+
+### `<Optional>` impersonateAAD
+
+**● impersonateAAD**: *`string`*
+
+Impersonates the user.A String representing the GUID value for the Azure active directory object id.
 
 ___
 <a id="includeannotations"></a>

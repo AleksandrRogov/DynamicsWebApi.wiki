@@ -10,7 +10,7 @@ sidebar_label: CRUDRequest
 
 ## Hierarchy
 
- [Request](api-interfaces-dynamicswebapi.request)
+↳  [Request](api-interfaces-dynamicswebapi.request)
 
 **↳ CRUDRequest**
 
@@ -22,12 +22,17 @@ sidebar_label: CRUDRequest
 
 ↳  [RetrieveRequest](api-interfaces-dynamicswebapi.retrieverequest)
 
+↳  [UploadRequest](api-interfaces-dynamicswebapi.uploadrequest)
+
+↳  [DownloadRequest](api-interfaces-dynamicswebapi.downloadrequest)
+
 ### Properties
 
 * [async](api-interfaces-dynamicswebapi.crudrequest#async)
 * [collection](api-interfaces-dynamicswebapi.crudrequest#collection)
 * [id](api-interfaces-dynamicswebapi.crudrequest#id)
 * [impersonate](api-interfaces-dynamicswebapi.crudrequest#impersonate)
+* [impersonateAAD](api-interfaces-dynamicswebapi.crudrequest#impersonateaad)
 * [key](api-interfaces-dynamicswebapi.crudrequest#key)
 * [noCache](api-interfaces-dynamicswebapi.crudrequest#nocache)
 * [timeout](api-interfaces-dynamicswebapi.crudrequest#timeout)
@@ -71,6 +76,15 @@ ___
 **● impersonate**: *`string`*
 
 Impersonates the user.A String representing the GUID value for the Dynamics 365 system user id.
+
+___
+<a id="impersonateaad"></a>
+
+### `<Optional>` impersonateAAD
+
+**● impersonateAAD**: *`string`*
+
+Impersonates the user.A String representing the GUID value for the Azure active directory object id.
 
 ___
 <a id="key"></a>

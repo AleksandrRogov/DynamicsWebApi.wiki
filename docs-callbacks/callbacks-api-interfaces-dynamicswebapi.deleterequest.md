@@ -19,9 +19,11 @@ sidebar_label: DeleteRequest
 * [async](callbacks-api-interfaces-dynamicswebapi.deleterequest#async)
 * [collection](callbacks-api-interfaces-dynamicswebapi.deleterequest#collection)
 * [contentId](callbacks-api-interfaces-dynamicswebapi.deleterequest#contentid)
+* [fieldName](callbacks-api-interfaces-dynamicswebapi.deleterequest#fieldname)
 * [id](callbacks-api-interfaces-dynamicswebapi.deleterequest#id)
 * [ifmatch](callbacks-api-interfaces-dynamicswebapi.deleterequest#ifmatch)
 * [impersonate](callbacks-api-interfaces-dynamicswebapi.deleterequest#impersonate)
+* [impersonateAAD](callbacks-api-interfaces-dynamicswebapi.deleterequest#impersonateaad)
 * [key](callbacks-api-interfaces-dynamicswebapi.deleterequest#key)
 * [noCache](callbacks-api-interfaces-dynamicswebapi.deleterequest#nocache)
 * [timeout](callbacks-api-interfaces-dynamicswebapi.deleterequest#timeout)
@@ -58,6 +60,15 @@ ___
 BATCH REQUESTS ONLY! Sets Content-ID header or references request in a Change Set.
 
 ___
+<a id="fieldname"></a>
+
+### `<Optional>` fieldName
+
+**● fieldName**: *`string`*
+
+Field name that needs to be cleared (for example File Field)
+
+___
 <a id="id"></a>
 
 ### `<Optional>` id
@@ -85,6 +96,15 @@ ___
 Impersonates the user.A String representing the GUID value for the Dynamics 365 system user id.
 
 ___
+<a id="impersonateaad"></a>
+
+### `<Optional>` impersonateAAD
+
+**● impersonateAAD**: *`string`*
+
+Impersonates the user.A String representing the GUID value for the Azure active directory object id.
+
+___
 <a id="key"></a>
 
 ### `<Optional>` key
@@ -109,7 +129,7 @@ ___
 
 **● timeout**: *`number`*
 
-Sets a number of milliseconds before a request times out
+Sets a number of milliseconds before a request times out.
 
 ___
 <a id="token"></a>

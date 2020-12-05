@@ -15,6 +15,7 @@ sidebar_label: Config
 ### Properties
 
 * [impersonate](api-interfaces-dynamicswebapi.config#impersonate)
+* [impersonateAAD](api-interfaces-dynamicswebapi.config#impersonateaad)
 * [includeAnnotations](api-interfaces-dynamicswebapi.config#includeannotations)
 * [maxPageSize](api-interfaces-dynamicswebapi.config#maxpagesize)
 * [onTokenRefresh](api-interfaces-dynamicswebapi.config#ontokenrefresh)
@@ -34,7 +35,16 @@ sidebar_label: Config
 
 **● impersonate**: *`string`*
 
-A String representing a URL to Web API(webApiVersion not required if webApiUrl specified)\[not used inside of CRM\]
+A String representing a GUID value for the Dynamics 365 system user id
+
+___
+<a id="impersonateaad"></a>
+
+### `<Optional>` impersonateAAD
+
+**● impersonateAAD**: *`string`*
+
+Impersonates the user.A String representing the GUID value for the Azure active directory object id.
 
 ___
 <a id="includeannotations"></a>
@@ -108,7 +118,7 @@ ___
 
 **● webApiUrl**: *`string`*
 
-A String representing the GUID value for the Dynamics 365 system user id.Impersonates the user.
+A String representing a URL to Web API(webApiVersion not required if webApiUrl specified)\[not used inside of CRM\]
 
 ___
 <a id="webapiversion"></a>

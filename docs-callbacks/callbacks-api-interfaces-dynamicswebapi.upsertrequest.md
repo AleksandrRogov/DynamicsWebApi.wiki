@@ -26,6 +26,7 @@ sidebar_label: UpsertRequest
 * [ifmatch](callbacks-api-interfaces-dynamicswebapi.upsertrequest#ifmatch)
 * [ifnonematch](callbacks-api-interfaces-dynamicswebapi.upsertrequest#ifnonematch)
 * [impersonate](callbacks-api-interfaces-dynamicswebapi.upsertrequest#impersonate)
+* [impersonateAAD](callbacks-api-interfaces-dynamicswebapi.upsertrequest#impersonateaad)
 * [includeAnnotations](callbacks-api-interfaces-dynamicswebapi.upsertrequest#includeannotations)
 * [key](callbacks-api-interfaces-dynamicswebapi.upsertrequest#key)
 * [metadataAttributeType](callbacks-api-interfaces-dynamicswebapi.upsertrequest#metadataattributetype)
@@ -131,6 +132,15 @@ ___
 Impersonates the user.A String representing the GUID value for the Dynamics 365 system user id.
 
 ___
+<a id="impersonateaad"></a>
+
+### `<Optional>` impersonateAAD
+
+**● impersonateAAD**: *`string`*
+
+Impersonates the user.A String representing the GUID value for the Azure active directory object id.
+
+___
 <a id="includeannotations"></a>
 
 ### `<Optional>` includeAnnotations
@@ -209,7 +219,7 @@ ___
 
 **● timeout**: *`number`*
 
-Sets a number of milliseconds before a request times out
+Sets a number of milliseconds before a request times out.
 
 ___
 <a id="token"></a>

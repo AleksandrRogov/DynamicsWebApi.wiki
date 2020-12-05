@@ -19,17 +19,21 @@ sidebar_label: DynamicsWebApi
 * [Config](callbacks-api-interfaces-dynamicswebapi.config)
 * [CreateRequest](callbacks-api-interfaces-dynamicswebapi.createrequest)
 * [DeleteRequest](callbacks-api-interfaces-dynamicswebapi.deleterequest)
+* [DownloadRequest](callbacks-api-interfaces-dynamicswebapi.downloadrequest)
+* [DownloadResponse](callbacks-api-interfaces-dynamicswebapi.downloadresponse)
 * [Expand](callbacks-api-interfaces-dynamicswebapi.expand)
 * [FetchXmlResponse](callbacks-api-interfaces-dynamicswebapi.fetchxmlresponse)
 * [MultipleResponse](callbacks-api-interfaces-dynamicswebapi.multipleresponse)
 * [OnTokenAcquiredCallback](callbacks-api-interfaces-dynamicswebapi.ontokenacquiredcallback)
 * [Request](callbacks-api-interfaces-dynamicswebapi.request)
+* [RequestBase](callbacks-api-interfaces-dynamicswebapi.requestbase)
 * [RequestError](callbacks-api-interfaces-dynamicswebapi.requesterror)
 * [RetrieveMultipleRequest](callbacks-api-interfaces-dynamicswebapi.retrievemultiplerequest)
 * [RetrieveMultipleResponse](callbacks-api-interfaces-dynamicswebapi.retrievemultipleresponse)
 * [RetrieveRequest](callbacks-api-interfaces-dynamicswebapi.retrieverequest)
 * [UpdateRequest](callbacks-api-interfaces-dynamicswebapi.updaterequest)
 * [UpdateRequestBase](callbacks-api-interfaces-dynamicswebapi.updaterequestbase)
+* [UploadRequest](callbacks-api-interfaces-dynamicswebapi.uploadrequest)
 * [UpsertRequest](callbacks-api-interfaces-dynamicswebapi.upsertrequest)
 * [Utility](callbacks-api-interfaces-dynamicswebapi.utility)
 
@@ -59,6 +63,7 @@ sidebar_label: DynamicsWebApi
 * [deleteRequest](callbacks-api-classes-dynamicswebapi#deleterequest-1)
 * [disassociate](callbacks-api-classes-dynamicswebapi#disassociate)
 * [disassociateSingleValued](callbacks-api-classes-dynamicswebapi#disassociatesinglevalued)
+* [downloadFile](callbacks-api-classes-dynamicswebapi#downloadfile)
 * [executeBatch](callbacks-api-classes-dynamicswebapi#executebatch)
 * [executeBoundAction](callbacks-api-classes-dynamicswebapi#executeboundaction)
 * [executeBoundFunction](callbacks-api-classes-dynamicswebapi#executeboundfunction)
@@ -92,6 +97,7 @@ sidebar_label: DynamicsWebApi
 * [updateRelationship](callbacks-api-classes-dynamicswebapi#updaterelationship)
 * [updateRequest](callbacks-api-classes-dynamicswebapi#updaterequest-1)
 * [updateSingleProperty](callbacks-api-classes-dynamicswebapi#updatesingleproperty)
+* [uploadFile](callbacks-api-classes-dynamicswebapi#uploadfile)
 * [upsert](callbacks-api-classes-dynamicswebapi#upsert)
 * [upsertRequest](callbacks-api-classes-dynamicswebapi#upsertrequest-1)
 
@@ -487,11 +493,30 @@ Removes a reference to an entity for a single-valued navigation property. (1:N)
 **Returns:** `void`
 
 ___
+<a id="downloadfile"></a>
+
+###  downloadFile
+
+▸ **downloadFile**(request: *[DownloadRequest](callbacks-api-interfaces-dynamicswebapi.downloadrequest)*, successCallback: *`function`*, errorCallback: *`function`*): `void`
+
+Downloads a file from a file attribute
+
+**Parameters:**
+
+| Name | Type | Description |
+| ------ | ------ | ------ |
+| request | [DownloadRequest](callbacks-api-interfaces-dynamicswebapi.downloadrequest) |  An object that represents all possible options for a current request. |
+| successCallback | `function` |  The function that will be passed through and be called by a successful response. |
+| errorCallback | `function` |  The function that will be passed through and be called by a failed response. |
+
+**Returns:** `void`
+
+___
 <a id="executebatch"></a>
 
 ###  executeBatch
 
-▸ **executeBatch**(successCallback: *`Function`*, errorCallback: *`Function`*): `void`
+▸ **executeBatch**(successCallback: *`Function`*, errorCallback: *`Function`*, request?: *[RequestBase](callbacks-api-interfaces-dynamicswebapi.requestbase)*): `void`
 
 Executes a batch request. Please call DynamicsWebApi.startBatch() first to start a batch request.
 
@@ -501,6 +526,7 @@ Executes a batch request. Please call DynamicsWebApi.startBatch() first to start
 | ------ | ------ | ------ |
 | successCallback | `Function` |  The function that will be passed through and be called by a successful response. |
 | errorCallback | `Function` |  The function that will be passed through and be called by a failed response. |
+| `Optional` request | [RequestBase](callbacks-api-interfaces-dynamicswebapi.requestbase) |   |
 
 **Returns:** `void`
 
@@ -1069,7 +1095,7 @@ ___
 
 Sets DynamicsWebApi configuration parameters.
 
-*__example__*: dynamicsWebApi.setConfig({ webApiVersion: '9.0' });
+*__example__*: dynamicsWebApi.setConfig({ webApiVersion: '9.1' });
 
 **Parameters:**
 
@@ -1253,6 +1279,25 @@ Sends an asynchronous request to update a single value in the record.
 | `Optional` errorCallback | `function` |  The function that will be passed through and be called by a failed response. |
 | `Optional` prefer | `string` \| `string`[] |  If set to "return=representation" the function will return an updated object |
 | `Optional` select | `string`[] |  An Array representing the $select Query Option to control which attributes will be returned. |
+
+**Returns:** `void`
+
+___
+<a id="uploadfile"></a>
+
+###  uploadFile
+
+▸ **uploadFile**(request: *[UploadRequest](callbacks-api-interfaces-dynamicswebapi.uploadrequest)*, successCallback: *`function`*, errorCallback: *`function`*): `void`
+
+Uploads a file to a file attribute
+
+**Parameters:**
+
+| Name | Type | Description |
+| ------ | ------ | ------ |
+| request | [UploadRequest](callbacks-api-interfaces-dynamicswebapi.uploadrequest) |  An object that represents all possible options for a current request. |
+| successCallback | `function` |  The function that will be passed through and be called by a successful response. |
+| errorCallback | `function` |  The function that will be passed through and be called by a failed response. |
 
 **Returns:** `void`
 

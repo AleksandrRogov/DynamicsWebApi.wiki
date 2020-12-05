@@ -10,7 +10,7 @@ sidebar_label: RetrieveMultipleRequest
 
 ## Hierarchy
 
- [Request](callbacks-api-interfaces-dynamicswebapi.request)
+↳  [Request](callbacks-api-interfaces-dynamicswebapi.request)
 
 **↳ RetrieveMultipleRequest**
 
@@ -23,6 +23,7 @@ sidebar_label: RetrieveMultipleRequest
 * [expand](callbacks-api-interfaces-dynamicswebapi.retrievemultiplerequest#expand)
 * [filter](callbacks-api-interfaces-dynamicswebapi.retrievemultiplerequest#filter)
 * [impersonate](callbacks-api-interfaces-dynamicswebapi.retrievemultiplerequest#impersonate)
+* [impersonateAAD](callbacks-api-interfaces-dynamicswebapi.retrievemultiplerequest#impersonateaad)
 * [includeAnnotations](callbacks-api-interfaces-dynamicswebapi.retrievemultiplerequest#includeannotations)
 * [maxPageSize](callbacks-api-interfaces-dynamicswebapi.retrievemultiplerequest#maxpagesize)
 * [noCache](callbacks-api-interfaces-dynamicswebapi.retrievemultiplerequest#nocache)
@@ -99,6 +100,15 @@ ___
 Impersonates the user.A String representing the GUID value for the Dynamics 365 system user id.
 
 ___
+<a id="impersonateaad"></a>
+
+### `<Optional>` impersonateAAD
+
+**● impersonateAAD**: *`string`*
+
+Impersonates the user.A String representing the GUID value for the Azure active directory object id.
+
+___
 <a id="includeannotations"></a>
 
 ### `<Optional>` includeAnnotations
@@ -150,7 +160,7 @@ ___
 
 **● timeout**: *`number`*
 
-Sets a number of milliseconds before a request times out
+Sets a number of milliseconds before a request times out.
 
 ___
 <a id="token"></a>
