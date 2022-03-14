@@ -18,6 +18,8 @@ sidebar_label: AllResponse
 
 ### Properties
 
+* [oDataContext](callbacks-api-interfaces-dynamicswebapi.allresponse#odatacontext)
+* [oDataCount](callbacks-api-interfaces-dynamicswebapi.allresponse#odatacount)
 * [oDataDeltaLink](callbacks-api-interfaces-dynamicswebapi.allresponse#odatadeltalink)
 * [value](callbacks-api-interfaces-dynamicswebapi.allresponse#value)
 
@@ -25,13 +27,25 @@ sidebar_label: AllResponse
 
 ## Properties
 
+<a id="odatacontext"></a>
+
+### `<Optional>` oDataContext
+
+**● oDataContext**: *`string`*
+
+___
+<a id="odatacount"></a>
+
+### `<Optional>` oDataCount
+
+**● oDataCount**: *`number`*
+
+___
 <a id="odatadeltalink"></a>
 
 ### `<Optional>` oDataDeltaLink
 
 **● oDataDeltaLink**: *`string`*
-
-*__odata.deltalink__*: value
 
 ___
 <a id="value"></a>
@@ -39,8 +53,6 @@ ___
 ### `<Optional>` value
 
 **● value**: *`T`[]*
-
-Multiple respone entities
 
 ___
 

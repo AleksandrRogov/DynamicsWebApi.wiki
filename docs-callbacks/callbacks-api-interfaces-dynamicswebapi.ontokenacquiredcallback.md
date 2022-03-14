@@ -8,16 +8,12 @@ sidebar_label: OnTokenAcquiredCallback
 
 ## Interface
 
-Callback with an acquired token called by DynamicsWebApi; "token" argument can be a string or an object with a property {accessToken: }
-
 ## Hierarchy
 
 **OnTokenAcquiredCallback**
 
 ## Callable
 ▸ **__call**(token: *`any`*): `void`
-
-Callback with an acquired token called by DynamicsWebApi; "token" argument can be a string or an object with a property {accessToken: }
 
 **Parameters:**
 

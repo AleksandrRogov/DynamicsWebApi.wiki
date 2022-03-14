@@ -25,6 +25,7 @@ sidebar_label: DynamicsWebApi
 * [FetchXmlResponse](api-interfaces-dynamicswebapi.fetchxmlresponse)
 * [MultipleResponse](api-interfaces-dynamicswebapi.multipleresponse)
 * [OnTokenAcquiredCallback](api-interfaces-dynamicswebapi.ontokenacquiredcallback)
+* [ProxyConfig](api-interfaces-dynamicswebapi.proxyconfig)
 * [Request](api-interfaces-dynamicswebapi.request)
 * [RequestBase](api-interfaces-dynamicswebapi.requestbase)
 * [RequestError](api-interfaces-dynamicswebapi.requesterror)
@@ -109,9 +110,7 @@ sidebar_label: DynamicsWebApi
 
 ###  constructor
 
-⊕ **new DynamicsWebApi**(config?: *[Config](api-interfaces-dynamicswebapi.config)*): [DynamicsWebApi](api-classes-dynamicswebapi)
-
-DynamicsWebApi constructor
+⊕ **new DynamicsWebApi**(config: *[Config](api-interfaces-dynamicswebapi.config)*): [DynamicsWebApi](api-classes-dynamicswebapi)
 
 **Parameters:**
 
@@ -139,9 +138,7 @@ ___
 
 ###  associate
 
-▸ **associate**(collection: *`string`*, primaryKey: *`string`*, relationshipName: *`string`*, relatedCollection: *`string`*, relatedKey: *`string`*, impersonateUserId?: *`string`*): `Promise`<`any`>
-
-Associate for a collection-valued navigation property. (1:N or N:N)
+▸ **associate**(collection: *`string`*, primaryKey: *`string`*, relationshipName: *`string`*, relatedCollection: *`string`*, relatedKey: *`string`*, impersonateUserId: *`string`*): `Promise`<`any`>
 
 **Parameters:**
 
@@ -161,9 +158,7 @@ ___
 
 ###  associateSingleValued
 
-▸ **associateSingleValued**(collection: *`string`*, key: *`string`*, singleValuedNavigationPropertyName: *`string`*, relatedCollection: *`string`*, relatedKey: *`string`*, impersonateUserId?: *`string`*): `Promise`<`any`>
-
-Associate for a single-valued navigation property. (1:N)
+▸ **associateSingleValued**(collection: *`string`*, key: *`string`*, singleValuedNavigationPropertyName: *`string`*, relatedCollection: *`string`*, relatedKey: *`string`*, impersonateUserId: *`string`*): `Promise`<`any`>
 
 **Parameters:**
 
@@ -183,9 +178,7 @@ ___
 
 ###  count
 
-▸ **count**(collection: *`string`*, filter?: *`string`*): `Promise`<`number`>
-
-Sends an asynchronous request to count records. IMPORTANT! The count value does not represent the total number of entities in the system. It is limited by the maximum number of entities that can be returned. Returns: Number
+▸ **count**(collection: *`string`*, filter: *`string`*): `Promise`<`number`>
 
 **Parameters:**
 
@@ -201,9 +194,7 @@ ___
 
 ###  countAll
 
-▸ **countAll**(collection: *`string`*, filter?: *`string`*, select?: *`string`[]*): `Promise`<`number`>
-
-Sends an asynchronous request to count records. Returns: Number
+▸ **countAll**(collection: *`string`*, filter: *`string`*, select: *`string`[]*): `Promise`<`number`>
 
 **Parameters:**
 
@@ -220,13 +211,7 @@ ___
 
 ###  create
 
-▸ **create**<`T`>(object: *`Object`*, collection: *`string`*, prefer?: *`string` \| `string`[]*, select?: *`string`[]*): `Promise`<`T`>
-
-Sends an asynchronous request to create a new record.
-
-*__example__*: var lead = { subject: "Test WebAPI", firstname: "Test", lastname: "WebAPI", jobtitle: "Title" };
-
-dynamicsWebApi.create(lead, "leads").then(function (id) { }.catch(function (error) { });
+▸ **create**<`T`>(object: *`Object`*, collection: *`string`*, prefer: *`string` \| `string`[]*, select: *`string`[]*): `Promise`<`T`>
 
 **Type parameters:**
 
@@ -249,8 +234,6 @@ ___
 
 ▸ **createAttribute**<`T`>(entityKey: *`string`*, attributeDefinition: *`Object`*): `Promise`<`T`>
 
-Sends an asynchronous request to create an attribute.
-
 **Type parameters:**
 
 #### T 
@@ -270,8 +253,6 @@ ___
 
 ▸ **createEntity**<`T`>(entityDefinition: *`Object`*): `Promise`<`T`>
 
-Sends an asynchronous request to create an entity definition.
-
 **Type parameters:**
 
 #### T 
@@ -289,8 +270,6 @@ ___
 ###  createGlobalOptionSet
 
 ▸ **createGlobalOptionSet**<`T`>(globalOptionSetDefinition: *`Object`*): `Promise`<`T`>
-
-Sends an asynchronous request to create a Global Option Set definition
 
 **Type parameters:**
 
@@ -310,8 +289,6 @@ ___
 
 ▸ **createRelationship**<`T`>(relationshipDefinition: *`Object`*): `Promise`<`T`>
 
-Sends an asynchronous request to create a relationship definition.
-
 **Type parameters:**
 
 #### T 
@@ -329,14 +306,6 @@ ___
 ###  createRequest
 
 ▸ **createRequest**<`T`>(request: *[CreateRequest](api-interfaces-dynamicswebapi.createrequest)*): `Promise`<`T`>
-
-Sends an asynchronous request to create a new record.
-
-*__example__*: var lead = { subject: "Test WebAPI", firstname: "Test", lastname: "WebAPI", jobtitle: "Title" };
-
-var request = { entity: lead, collection: "leads", returnRepresentation: true }
-
-dynamicsWebApi.createRequest(request).then(function (response) { }.catch(function (error) { });
 
 **Type parameters:**
 
@@ -356,8 +325,6 @@ ___
 
 ▸ **deleteGlobalOptionSet**(globalOptionSetKey: *`string`*): `Promise`<`any`>
 
-Sends an asynchronous request to delete a Global Option Set.
-
 **Parameters:**
 
 | Name | Type | Description |
@@ -371,9 +338,7 @@ ___
 
 ###  deleteRecord
 
-▸ **deleteRecord**(key: *`string`*, collection: *`string`*, propertyName?: *`string`*): `Promise`<`any`>
-
-Sends an asynchronous request to delete a record.
+▸ **deleteRecord**(key: *`string`*, collection: *`string`*, propertyName: *`string`*): `Promise`<`any`>
 
 **Parameters:**
 
@@ -392,8 +357,6 @@ ___
 
 ▸ **deleteRelationship**(metadataId: *`string`*): `Promise`<`any`>
 
-Sends an asynchronous request to delete a relationship definition.
-
 **Parameters:**
 
 | Name | Type | Description |
@@ -409,8 +372,6 @@ ___
 
 ▸ **deleteRequest**(request: *[DeleteRequest](api-interfaces-dynamicswebapi.deleterequest)*): `Promise`<`any`>
 
-Sends an asynchronous request to delete a record.
-
 **Parameters:**
 
 | Name | Type | Description |
@@ -424,9 +385,7 @@ ___
 
 ###  disassociate
 
-▸ **disassociate**(collection: *`string`*, primaryKey: *`string`*, relationshipName: *`string`*, relatedKey: *`string`*, impersonateUserId?: *`string`*): `Promise`<`any`>
-
-Disassociate for a collection-valued navigation property.
+▸ **disassociate**(collection: *`string`*, primaryKey: *`string`*, relationshipName: *`string`*, relatedKey: *`string`*, impersonateUserId: *`string`*): `Promise`<`any`>
 
 **Parameters:**
 
@@ -445,9 +404,7 @@ ___
 
 ###  disassociateSingleValued
 
-▸ **disassociateSingleValued**(collection: *`string`*, key: *`string`*, singleValuedNavigationPropertyName: *`string`*, impersonateUserId?: *`string`*): `Promise`<`any`>
-
-Removes a reference to an entity for a single-valued navigation property. (1:N)
+▸ **disassociateSingleValued**(collection: *`string`*, key: *`string`*, singleValuedNavigationPropertyName: *`string`*, impersonateUserId: *`string`*): `Promise`<`any`>
 
 **Parameters:**
 
@@ -467,8 +424,6 @@ ___
 
 ▸ **downloadFile**(request: *[DownloadRequest](api-interfaces-dynamicswebapi.downloadrequest)*): `Promise`<[DownloadResponse](api-interfaces-dynamicswebapi.downloadresponse)>
 
-Downloads a file from a file attribute
-
 **Parameters:**
 
 | Name | Type | Description |
@@ -482,9 +437,7 @@ ___
 
 ###  executeBatch
 
-▸ **executeBatch**(request?: *[RequestBase](api-interfaces-dynamicswebapi.requestbase)*): `Promise`<`any`[]>
-
-Executes a batch request. Please call DynamicsWebApi.startBatch() first to start a batch request.
+▸ **executeBatch**(request: *[RequestBase](api-interfaces-dynamicswebapi.requestbase)*): `Promise`<`any`[]>
 
 **Parameters:**
 
@@ -499,9 +452,7 @@ ___
 
 ###  executeBoundAction
 
-▸ **executeBoundAction**<`T`>(id: *`string`*, collection: *`string`*, actionName: *`string`*, requestObject?: *`Object`*, impersonateUserId?: *`string`*): `Promise`<`T`>
-
-Executes a bound Web API action (bound to a particular entity record)
+▸ **executeBoundAction**<`T`>(id: *`string`*, collection: *`string`*, actionName: *`string`*, requestObject: *`Object`*, impersonateUserId: *`string`*): `Promise`<`T`>
 
 **Type parameters:**
 
@@ -523,9 +474,7 @@ ___
 
 ###  executeBoundFunction
 
-▸ **executeBoundFunction**<`T`>(id: *`string`*, collection: *`string`*, functionName: *`string`*, parameters?: *`Object`*, impersonateUserId?: *`string`*): `Promise`<`T`>
-
-Executes a bound function
+▸ **executeBoundFunction**<`T`>(id: *`string`*, collection: *`string`*, functionName: *`string`*, parameters: *`Object`*, impersonateUserId: *`string`*): `Promise`<`T`>
 
 **Type parameters:**
 
@@ -547,9 +496,7 @@ ___
 
 ###  executeFetchXml
 
-▸ **executeFetchXml**<`T`>(collection: *`string`*, fetchXml: *`string`*, includeAnnotations?: *`string`*, pageNumber?: *`number`*, pagingCookie?: *`string`*, impersonateUserId?: *`string`*): `Promise`<[FetchXmlResponse](api-interfaces-dynamicswebapi.fetchxmlresponse)<`T`>>
-
-Sends an asynchronous request to count records. Returns: DWA.Types.FetchXmlResponse
+▸ **executeFetchXml**<`T`>(collection: *`string`*, fetchXml: *`string`*, includeAnnotations: *`string`*, pageNumber: *`number`*, pagingCookie: *`string`*, impersonateUserId: *`string`*): `Promise`<[FetchXmlResponse](api-interfaces-dynamicswebapi.fetchxmlresponse)<`T`>>
 
 **Type parameters:**
 
@@ -572,9 +519,7 @@ ___
 
 ###  executeFetchXmlAll
 
-▸ **executeFetchXmlAll**<`T`>(collection: *`string`*, fetchXml: *`string`*, includeAnnotations?: *`string`*, impersonateUserId?: *`string`*): `Promise`<[MultipleResponse](api-interfaces-dynamicswebapi.multipleresponse)<`T`>>
-
-Sends an asynchronous request to execute FetchXml to retrieve all records.
+▸ **executeFetchXmlAll**<`T`>(collection: *`string`*, fetchXml: *`string`*, includeAnnotations: *`string`*, impersonateUserId: *`string`*): `Promise`<[MultipleResponse](api-interfaces-dynamicswebapi.multipleresponse)<`T`>>
 
 **Type parameters:**
 
@@ -595,9 +540,7 @@ ___
 
 ###  executeUnboundAction
 
-▸ **executeUnboundAction**<`T`>(actionName: *`string`*, requestObject?: *`Object`*, impersonateUserId?: *`string`*): `Promise`<`T`>
-
-Executes an unbound Web API action (not bound to a particular entity record)
+▸ **executeUnboundAction**<`T`>(actionName: *`string`*, requestObject: *`Object`*, impersonateUserId: *`string`*): `Promise`<`T`>
 
 **Type parameters:**
 
@@ -617,9 +560,7 @@ ___
 
 ###  executeUnboundFunction
 
-▸ **executeUnboundFunction**<`T`>(functionName: *`string`*, parameters?: *`Object`*, impersonateUserId?: *`string`*): `Promise`<`T`>
-
-Executes an unbound function (not bound to a particular entity record)
+▸ **executeUnboundFunction**<`T`>(functionName: *`string`*, parameters: *`Object`*, impersonateUserId: *`string`*): `Promise`<`T`>
 
 **Type parameters:**
 
@@ -639,9 +580,7 @@ ___
 
 ###  fetch
 
-▸ **fetch**<`T`>(collection: *`string`*, fetchXml: *`string`*, includeAnnotations?: *`string`*, pageNumber?: *`number`*, pagingCookie?: *`string`*, impersonateUserId?: *`string`*): `Promise`<[FetchXmlResponse](api-interfaces-dynamicswebapi.fetchxmlresponse)<`T`>>
-
-Sends an asynchronous request to count records. Returns: DWA.Types.FetchXmlResponse
+▸ **fetch**<`T`>(collection: *`string`*, fetchXml: *`string`*, includeAnnotations: *`string`*, pageNumber: *`number`*, pagingCookie: *`string`*, impersonateUserId: *`string`*): `Promise`<[FetchXmlResponse](api-interfaces-dynamicswebapi.fetchxmlresponse)<`T`>>
 
 **Type parameters:**
 
@@ -664,9 +603,7 @@ ___
 
 ###  fetchAll
 
-▸ **fetchAll**<`T`>(collection: *`string`*, fetchXml: *`string`*, includeAnnotations?: *`string`*, impersonateUserId?: *`string`*): `Promise`<[MultipleResponse](api-interfaces-dynamicswebapi.multipleresponse)<`T`>>
-
-Sends an asynchronous request to execute FetchXml to retrieve all records.
+▸ **fetchAll**<`T`>(collection: *`string`*, fetchXml: *`string`*, includeAnnotations: *`string`*, impersonateUserId: *`string`*): `Promise`<[MultipleResponse](api-interfaces-dynamicswebapi.multipleresponse)<`T`>>
 
 **Type parameters:**
 
@@ -687,9 +624,7 @@ ___
 
 ###  initializeInstance
 
-▸ **initializeInstance**(config?: *[Config](api-interfaces-dynamicswebapi.config)*): [DynamicsWebApi](api-classes-dynamicswebapi)
-
-Creates a new instance of DynamicsWebApi
+▸ **initializeInstance**(config: *[Config](api-interfaces-dynamicswebapi.config)*): [DynamicsWebApi](api-classes-dynamicswebapi)
 
 **Parameters:**
 
@@ -704,9 +639,7 @@ ___
 
 ###  retrieve
 
-▸ **retrieve**<`T`>(key: *`string`*, collection: *`string`*, select?: *`string`[]*, expand?: *[Expand](api-interfaces-dynamicswebapi.expand)[]*): `Promise`<`T`>
-
-Sends an asynchronous request to retrieve a record.
+▸ **retrieve**<`T`>(key: *`string`*, collection: *`string`*, select: *`string`[]*, expand: *[Expand](api-interfaces-dynamicswebapi.expand)[]*): `Promise`<`T`>
 
 **Type parameters:**
 
@@ -727,9 +660,7 @@ ___
 
 ###  retrieveAll
 
-▸ **retrieveAll**<`T`>(collection: *`string`*, select?: *`string`[]*, filter?: *`string`*): `Promise`<[AllResponse](api-interfaces-dynamicswebapi.allresponse)<`T`>>
-
-Sends an asynchronous request to retrieve all records.
+▸ **retrieveAll**<`T`>(collection: *`string`*, select: *`string`[]*, filter: *`string`*): `Promise`<[AllResponse](api-interfaces-dynamicswebapi.allresponse)<`T`>>
 
 **Type parameters:**
 
@@ -751,8 +682,6 @@ ___
 
 ▸ **retrieveAllRequest**<`T`>(request: *[RetrieveMultipleRequest](api-interfaces-dynamicswebapi.retrievemultiplerequest)*): `Promise`<[AllResponse](api-interfaces-dynamicswebapi.allresponse)<`T`>>
 
-Sends an asynchronous request to retrieve all records.
-
 **Type parameters:**
 
 #### T 
@@ -769,9 +698,7 @@ ___
 
 ###  retrieveAttribute
 
-▸ **retrieveAttribute**<`T`>(entityKey: *`string`*, attributeKey: *`string`*, attributeType?: *`string`*, select?: *`string`[]*, expand?: *[Expand](api-interfaces-dynamicswebapi.expand)[]*): `Promise`<`T`>
-
-Sends an asynchronous request to retrieve a specific attribute metadata for a specified entity definition.
+▸ **retrieveAttribute**<`T`>(entityKey: *`string`*, attributeKey: *`string`*, attributeType: *`string`*, select: *`string`[]*, expand: *[Expand](api-interfaces-dynamicswebapi.expand)[]*): `Promise`<`T`>
 
 **Type parameters:**
 
@@ -793,9 +720,7 @@ ___
 
 ###  retrieveAttributes
 
-▸ **retrieveAttributes**<`T`>(entityKey: *`string`*, attributeType?: *`string`*, select?: *`string`[]*, filter?: *`string`*, expand?: *[Expand](api-interfaces-dynamicswebapi.expand)[]*): `Promise`<[RetrieveMultipleResponse](api-interfaces-dynamicswebapi.retrievemultipleresponse)<`T`>>
-
-Sends an asynchronous request to retrieve attribute metadata for a specified entity definition.
+▸ **retrieveAttributes**<`T`>(entityKey: *`string`*, attributeType: *`string`*, select: *`string`[]*, filter: *`string`*, expand: *[Expand](api-interfaces-dynamicswebapi.expand)[]*): `Promise`<[RetrieveMultipleResponse](api-interfaces-dynamicswebapi.retrievemultipleresponse)<`T`>>
 
 **Type parameters:**
 
@@ -817,9 +742,7 @@ ___
 
 ###  retrieveEntities
 
-▸ **retrieveEntities**<`T`>(select?: *`string`[]*, filter?: *`string`*): `Promise`<[RetrieveMultipleResponse](api-interfaces-dynamicswebapi.retrievemultipleresponse)<`T`>>
-
-Sends an asynchronous request to retrieve entity definitions.
+▸ **retrieveEntities**<`T`>(select: *`string`[]*, filter: *`string`*): `Promise`<[RetrieveMultipleResponse](api-interfaces-dynamicswebapi.retrievemultipleresponse)<`T`>>
 
 **Type parameters:**
 
@@ -838,9 +761,7 @@ ___
 
 ###  retrieveEntity
 
-▸ **retrieveEntity**<`T`>(entityKey: *`string`*, select?: *`string`[]*, expand?: *[Expand](api-interfaces-dynamicswebapi.expand)[]*): `Promise`<`T`>
-
-Sends an asynchronous request to retrieve a specific entity definition.
+▸ **retrieveEntity**<`T`>(entityKey: *`string`*, select: *`string`[]*, expand: *[Expand](api-interfaces-dynamicswebapi.expand)[]*): `Promise`<`T`>
 
 **Type parameters:**
 
@@ -860,9 +781,7 @@ ___
 
 ###  retrieveGlobalOptionSet
 
-▸ **retrieveGlobalOptionSet**<`T`>(globalOptionSetKey: *`string`*, castType?: *`string`*, select?: *`string`[]*): `Promise`<`T`>
-
-Sends an asynchronous request to retrieve Global Option Set definitions.
+▸ **retrieveGlobalOptionSet**<`T`>(globalOptionSetKey: *`string`*, castType: *`string`*, select: *`string`[]*): `Promise`<`T`>
 
 **Type parameters:**
 
@@ -882,9 +801,7 @@ ___
 
 ###  retrieveGlobalOptionSets
 
-▸ **retrieveGlobalOptionSets**<`T`>(castType?: *`string`*, select?: *`string`[]*): `Promise`<[RetrieveMultipleResponse](api-interfaces-dynamicswebapi.retrievemultipleresponse)<`T`>>
-
-Sends an asynchronous request to retrieve Global Option Set definitions.
+▸ **retrieveGlobalOptionSets**<`T`>(castType: *`string`*, select: *`string`[]*): `Promise`<[RetrieveMultipleResponse](api-interfaces-dynamicswebapi.retrievemultipleresponse)<`T`>>
 
 **Type parameters:**
 
@@ -903,9 +820,7 @@ ___
 
 ###  retrieveMultiple
 
-▸ **retrieveMultiple**<`T`>(collection: *`string`*, select?: *`string`[]*, filter?: *`string`*, oDataLink?: *`string`*): `Promise`<[RetrieveMultipleResponse](api-interfaces-dynamicswebapi.retrievemultipleresponse)<`T`>>
-
-Sends an asynchronous request to retrieve records.
+▸ **retrieveMultiple**<`T`>(collection: *`string`*, select: *`string`[]*, filter: *`string`*, oDataLink: *`string`*): `Promise`<[RetrieveMultipleResponse](api-interfaces-dynamicswebapi.retrievemultipleresponse)<`T`>>
 
 **Type parameters:**
 
@@ -926,9 +841,7 @@ ___
 
 ###  retrieveMultipleRequest
 
-▸ **retrieveMultipleRequest**<`T`>(request: *[RetrieveMultipleRequest](api-interfaces-dynamicswebapi.retrievemultiplerequest)*, oDataLink?: *`string`*): `Promise`<[RetrieveMultipleResponse](api-interfaces-dynamicswebapi.retrievemultipleresponse)<`T`>>
-
-Sends an asynchronous request to retrieve records.
+▸ **retrieveMultipleRequest**<`T`>(request: *[RetrieveMultipleRequest](api-interfaces-dynamicswebapi.retrievemultiplerequest)*, oDataLink: *`string`*): `Promise`<[RetrieveMultipleResponse](api-interfaces-dynamicswebapi.retrievemultipleresponse)<`T`>>
 
 **Type parameters:**
 
@@ -947,9 +860,7 @@ ___
 
 ###  retrieveRelationship
 
-▸ **retrieveRelationship**<`T`>(metadataId: *`string`*, relationshipType?: *`string`*, select?: *`string`[]*): `Promise`<`T`>
-
-Sends an asynchronous request to retrieve a specific relationship definition.
+▸ **retrieveRelationship**<`T`>(metadataId: *`string`*, relationshipType: *`string`*, select: *`string`[]*): `Promise`<`T`>
 
 **Type parameters:**
 
@@ -969,9 +880,7 @@ ___
 
 ###  retrieveRelationships
 
-▸ **retrieveRelationships**<`T`>(relationshipType?: *`string`*, select?: *`string`[]*, filter?: *`string`*): `Promise`<[RetrieveMultipleResponse](api-interfaces-dynamicswebapi.retrievemultipleresponse)<`T`>>
-
-Sends an asynchronous request to retrieve relationship definitions.
+▸ **retrieveRelationships**<`T`>(relationshipType: *`string`*, select: *`string`[]*, filter: *`string`*): `Promise`<[RetrieveMultipleResponse](api-interfaces-dynamicswebapi.retrievemultipleresponse)<`T`>>
 
 **Type parameters:**
 
@@ -993,8 +902,6 @@ ___
 
 ▸ **retrieveRequest**<`T`>(request: *[RetrieveRequest](api-interfaces-dynamicswebapi.retrieverequest)*): `Promise`<`T`>
 
-Sends an asynchronous request to retrieve a record.
-
 **Type parameters:**
 
 #### T 
@@ -1013,10 +920,6 @@ ___
 
 ▸ **setConfig**(config: *[Config](api-interfaces-dynamicswebapi.config)*): `void`
 
-Sets DynamicsWebApi configuration parameters.
-
-*__example__*: dynamicsWebApi.setConfig({ webApiVersion: '9.1' });
-
 **Parameters:**
 
 | Name | Type | Description |
@@ -1032,8 +935,6 @@ ___
 
 ▸ **startBatch**(): `void`
 
-Starts a batch request.
-
 **Returns:** `void`
 
 ___
@@ -1041,9 +942,7 @@ ___
 
 ###  update
 
-▸ **update**<`T`>(key: *`string`*, collection: *`string`*, object: *`Object`*, prefer?: *`string` \| `string`[]*, select?: *`string`[]*): `Promise`<`T`>
-
-Sends an asynchronous request to update a record.
+▸ **update**<`T`>(key: *`string`*, collection: *`string`*, object: *`Object`*, prefer: *`string` \| `string`[]*, select: *`string`[]*): `Promise`<`T`>
 
 **Type parameters:**
 
@@ -1065,9 +964,7 @@ ___
 
 ###  updateAttribute
 
-▸ **updateAttribute**<`T`>(entityKey: *`string`*, attributeDefinition: *`Object`*, attributeType?: *`string`*, mergeLabels?: *`boolean`*): `Promise`<`T`>
-
-Sends an asynchronous request to update an attribute.
+▸ **updateAttribute**<`T`>(entityKey: *`string`*, attributeDefinition: *`Object`*, attributeType: *`string`*, mergeLabels: *`boolean`*): `Promise`<`T`>
 
 **Type parameters:**
 
@@ -1088,9 +985,7 @@ ___
 
 ###  updateEntity
 
-▸ **updateEntity**<`T`>(entityDefinition: *`Object`*, mergeLabels?: *`boolean`*): `Promise`<`T`>
-
-Sends an asynchronous request to update an entity definition.
+▸ **updateEntity**<`T`>(entityDefinition: *`Object`*, mergeLabels: *`boolean`*): `Promise`<`T`>
 
 **Type parameters:**
 
@@ -1109,9 +1004,7 @@ ___
 
 ###  updateGlobalOptionSet
 
-▸ **updateGlobalOptionSet**<`T`>(globalOptionSetDefinition: *`Object`*, mergeLabels?: *`boolean`*): `Promise`<`T`>
-
-Sends an asynchronous request to update a Global Option Set.
+▸ **updateGlobalOptionSet**<`T`>(globalOptionSetDefinition: *`Object`*, mergeLabels: *`boolean`*): `Promise`<`T`>
 
 **Type parameters:**
 
@@ -1130,9 +1023,7 @@ ___
 
 ###  updateRelationship
 
-▸ **updateRelationship**<`T`>(relationshipDefinition: *`Object`*, relationshipType?: *`string`*, mergeLabels?: *`boolean`*): `Promise`<`T`>
-
-Sends an asynchronous request to update a relationship definition.
+▸ **updateRelationship**<`T`>(relationshipDefinition: *`Object`*, relationshipType: *`string`*, mergeLabels: *`boolean`*): `Promise`<`T`>
 
 **Type parameters:**
 
@@ -1154,8 +1045,6 @@ ___
 
 ▸ **updateRequest**<`T`>(request: *[UpdateRequest](api-interfaces-dynamicswebapi.updaterequest)*): `Promise`<`T`>
 
-Sends an asynchronous request to update a record.
-
 **Type parameters:**
 
 #### T 
@@ -1172,9 +1061,7 @@ ___
 
 ###  updateSingleProperty
 
-▸ **updateSingleProperty**<`T`>(key: *`string`*, collection: *`string`*, keyValuePair: *`Object`*, prefer?: *`string` \| `string`[]*, select?: *`string`[]*): `Promise`<`T`>
-
-Sends an asynchronous request to update a single value in the record.
+▸ **updateSingleProperty**<`T`>(key: *`string`*, collection: *`string`*, keyValuePair: *`Object`*, prefer: *`string` \| `string`[]*, select: *`string`[]*): `Promise`<`T`>
 
 **Type parameters:**
 
@@ -1198,8 +1085,6 @@ ___
 
 ▸ **uploadFile**(request: *[UploadRequest](api-interfaces-dynamicswebapi.uploadrequest)*): `Promise`<`void`>
 
-Uploads a file to a file attribute
-
 **Parameters:**
 
 | Name | Type | Description |
@@ -1213,9 +1098,7 @@ ___
 
 ###  upsert
 
-▸ **upsert**<`T`>(key: *`string`*, collection: *`string`*, object: *`Object`*, prefer?: *`string` \| `string`[]*, select?: *`string`[]*): `Promise`<`T`>
-
-Sends an asynchronous request to upsert a record.
+▸ **upsert**<`T`>(key: *`string`*, collection: *`string`*, object: *`Object`*, prefer: *`string` \| `string`[]*, select: *`string`[]*): `Promise`<`T`>
 
 **Type parameters:**
 
@@ -1238,8 +1121,6 @@ ___
 ###  upsertRequest
 
 ▸ **upsertRequest**<`T`>(request: *[UpsertRequest](api-interfaces-dynamicswebapi.upsertrequest)*): `Promise`<`T`>
-
-Sends an asynchronous request to upsert a record.
 
 **Type parameters:**
 

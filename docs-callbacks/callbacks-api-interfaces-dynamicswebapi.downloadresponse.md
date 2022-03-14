@@ -28,8 +28,6 @@ sidebar_label: DownloadResponse
 
 **● data**: *`Uint8Array` \| `Buffer`*
 
-File Data
-
 ___
 <a id="filename"></a>
 
@@ -37,16 +35,12 @@ ___
 
 **● fileName**: *`string`*
 
-The name of the file
-
 ___
 <a id="filesize"></a>
 
 ###  fileSize
 
 **● fileSize**: *`number`*
-
-File size
 
 ___
 

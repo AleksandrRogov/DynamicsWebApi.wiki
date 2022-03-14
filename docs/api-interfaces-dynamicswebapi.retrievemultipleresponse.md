@@ -18,6 +18,8 @@ sidebar_label: RetrieveMultipleResponse
 
 ### Properties
 
+* [oDataContext](api-interfaces-dynamicswebapi.retrievemultipleresponse#odatacontext)
+* [oDataCount](api-interfaces-dynamicswebapi.retrievemultipleresponse#odatacount)
 * [oDataDeltaLink](api-interfaces-dynamicswebapi.retrievemultipleresponse#odatadeltalink)
 * [oDataNextLink](api-interfaces-dynamicswebapi.retrievemultipleresponse#odatanextlink)
 * [value](api-interfaces-dynamicswebapi.retrievemultipleresponse#value)
@@ -26,13 +28,25 @@ sidebar_label: RetrieveMultipleResponse
 
 ## Properties
 
+<a id="odatacontext"></a>
+
+### `<Optional>` oDataContext
+
+**● oDataContext**: *`string`*
+
+___
+<a id="odatacount"></a>
+
+### `<Optional>` oDataCount
+
+**● oDataCount**: *`number`*
+
+___
 <a id="odatadeltalink"></a>
 
 ### `<Optional>` oDataDeltaLink
 
 **● oDataDeltaLink**: *`string`*
-
-*__odata.deltalink__*: value
 
 ___
 <a id="odatanextlink"></a>
@@ -41,16 +55,12 @@ ___
 
 **● oDataNextLink**: *`string`*
 
-*__odata.nextlink__*: value
-
 ___
 <a id="value"></a>
 
 ### `<Optional>` value
 
 **● value**: *`T`[]*
-
-Multiple respone entities
 
 ___
 

@@ -33,16 +33,12 @@ sidebar_label: RequestBase
 
 **● async**: *`boolean`*
 
-XHR requests only! Indicates whether the requests should be made synchronously or asynchronously.Default value is 'true'(asynchronously).
-
 ___
 <a id="impersonate"></a>
 
 ### `<Optional>` impersonate
 
 **● impersonate**: *`string`*
-
-Impersonates the user.A String representing the GUID value for the Dynamics 365 system user id.
 
 ___
 <a id="impersonateaad"></a>
@@ -51,16 +47,12 @@ ___
 
 **● impersonateAAD**: *`string`*
 
-Impersonates the user.A String representing the GUID value for the Azure active directory object id.
-
 ___
 <a id="nocache"></a>
 
 ### `<Optional>` noCache
 
 **● noCache**: *`boolean`*
-
-If set to 'true', DynamicsWebApi adds a request header 'Cache-Control: no-cache'.Default value is 'false'.
 
 ___
 <a id="timeout"></a>
@@ -69,16 +61,12 @@ ___
 
 **● timeout**: *`number`*
 
-Sets a number of milliseconds before a request times out.
-
 ___
 <a id="token"></a>
 
 ### `<Optional>` token
 
 **● token**: *`string`*
-
-Authorization Token. If set, onTokenRefresh will not be called.
 
 ___
 

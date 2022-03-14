@@ -25,6 +25,7 @@ sidebar_label: DynamicsWebApi
 * [FetchXmlResponse](callbacks-api-interfaces-dynamicswebapi.fetchxmlresponse)
 * [MultipleResponse](callbacks-api-interfaces-dynamicswebapi.multipleresponse)
 * [OnTokenAcquiredCallback](callbacks-api-interfaces-dynamicswebapi.ontokenacquiredcallback)
+* [ProxyConfig](callbacks-api-interfaces-dynamicswebapi.proxyconfig)
 * [Request](callbacks-api-interfaces-dynamicswebapi.request)
 * [RequestBase](callbacks-api-interfaces-dynamicswebapi.requestbase)
 * [RequestError](callbacks-api-interfaces-dynamicswebapi.requesterror)
@@ -109,9 +110,7 @@ sidebar_label: DynamicsWebApi
 
 ###  constructor
 
-⊕ **new DynamicsWebApi**(config?: *[Config](callbacks-api-interfaces-dynamicswebapi.config)*): [DynamicsWebApi](callbacks-api-classes-dynamicswebapi)
-
-DynamicsWebApi constructor
+⊕ **new DynamicsWebApi**(config: *[Config](callbacks-api-interfaces-dynamicswebapi.config)*): [DynamicsWebApi](callbacks-api-classes-dynamicswebapi)
 
 **Parameters:**
 
@@ -139,9 +138,7 @@ ___
 
 ###  associate
 
-▸ **associate**(collection: *`string`*, primaryKey: *`string`*, relationshipName: *`string`*, relatedCollection: *`string`*, relatedKey: *`string`*, successCallback?: *`Function`*, errorCallback?: *`function`*, impersonateUserId?: *`string`*): `void`
-
-Associate for a collection-valued navigation property. (1:N or N:N)
+▸ **associate**(collection: *`string`*, primaryKey: *`string`*, relationshipName: *`string`*, relatedCollection: *`string`*, relatedKey: *`string`*, successCallback: *`Function`*, errorCallback: *`function`*, impersonateUserId: *`string`*): `void`
 
 **Parameters:**
 
@@ -163,9 +160,7 @@ ___
 
 ###  associateSingleValued
 
-▸ **associateSingleValued**(collection: *`string`*, key: *`string`*, singleValuedNavigationPropertyName: *`string`*, relatedCollection: *`string`*, relatedKey: *`string`*, successCallback?: *`Function`*, errorCallback?: *`function`*, impersonateUserId?: *`string`*): `void`
-
-Associate for a single-valued navigation property. (1:N)
+▸ **associateSingleValued**(collection: *`string`*, key: *`string`*, singleValuedNavigationPropertyName: *`string`*, relatedCollection: *`string`*, relatedKey: *`string`*, successCallback: *`Function`*, errorCallback: *`function`*, impersonateUserId: *`string`*): `void`
 
 **Parameters:**
 
@@ -187,9 +182,7 @@ ___
 
 ###  count
 
-▸ **count**(collection: *`string`*, successCallback?: *`function`*, errorCallback?: *`function`*, filter?: *`string`*): `void`
-
-Sends an asynchronous request to count records. IMPORTANT! The count value does not represent the total number of entities in the system. It is limited by the maximum number of entities that can be returned. Returns: Number
+▸ **count**(collection: *`string`*, successCallback: *`function`*, errorCallback: *`function`*, filter: *`string`*): `void`
 
 **Parameters:**
 
@@ -207,9 +200,7 @@ ___
 
 ###  countAll
 
-▸ **countAll**(collection: *`string`*, successCallback: *`function`*, errorCallback?: *`function`*, filter?: *`string`*, select?: *`string`[]*): `void`
-
-Sends an asynchronous request to count records. Returns: Number
+▸ **countAll**(collection: *`string`*, successCallback: *`function`*, errorCallback: *`function`*, filter: *`string`*, select: *`string`[]*): `void`
 
 **Parameters:**
 
@@ -228,13 +219,7 @@ ___
 
 ###  create
 
-▸ **create**<`T`>(object: *`Object`*, collection: *`string`*, successCallback?: *`function`*, errorCallback?: *`function`*, prefer?: *`string` \| `string`[]*, select?: *`string`[]*): `void`
-
-Sends an asynchronous request to create a new record.
-
-*__example__*: var lead = { subject: "Test WebAPI", firstname: "Test", lastname: "WebAPI", jobtitle: "Title" };
-
-dynamicsWebApi.create(lead, "leads", function (id) { }, function (error) { });
+▸ **create**<`T`>(object: *`Object`*, collection: *`string`*, successCallback: *`function`*, errorCallback: *`function`*, prefer: *`string` \| `string`[]*, select: *`string`[]*): `void`
 
 **Type parameters:**
 
@@ -257,9 +242,7 @@ ___
 
 ###  createAttribute
 
-▸ **createAttribute**<`T`>(entityKey: *`string`*, attributeDefinition: *`Object`*, successCallback?: *`function`*, errorCallback?: *`function`*): `void`
-
-Sends an asynchronous request to create an attribute.
+▸ **createAttribute**<`T`>(entityKey: *`string`*, attributeDefinition: *`Object`*, successCallback: *`function`*, errorCallback: *`function`*): `void`
 
 **Type parameters:**
 
@@ -280,9 +263,7 @@ ___
 
 ###  createEntity
 
-▸ **createEntity**<`T`>(entityDefinition: *`Object`*, successCallback?: *`function`*, errorCallback?: *`function`*): `void`
-
-Sends an asynchronous request to create an entity definition.
+▸ **createEntity**<`T`>(entityDefinition: *`Object`*, successCallback: *`function`*, errorCallback: *`function`*): `void`
 
 **Type parameters:**
 
@@ -302,9 +283,7 @@ ___
 
 ###  createGlobalOptionSet
 
-▸ **createGlobalOptionSet**<`T`>(globalOptionSetDefinition: *`Object`*, successCallback?: *`function`*, errorCallback?: *`function`*): `void`
-
-Sends an asynchronous request to create a Global Option Set definition
+▸ **createGlobalOptionSet**<`T`>(globalOptionSetDefinition: *`Object`*, successCallback: *`function`*, errorCallback: *`function`*): `void`
 
 **Type parameters:**
 
@@ -324,9 +303,7 @@ ___
 
 ###  createRelationship
 
-▸ **createRelationship**<`T`>(relationshipDefinition: *`Object`*, successCallback?: *`function`*, errorCallback?: *`function`*): `void`
-
-Sends an asynchronous request to create a relationship definition.
+▸ **createRelationship**<`T`>(relationshipDefinition: *`Object`*, successCallback: *`function`*, errorCallback: *`function`*): `void`
 
 **Type parameters:**
 
@@ -346,15 +323,7 @@ ___
 
 ###  createRequest
 
-▸ **createRequest**<`T`>(request: *[CreateRequest](callbacks-api-interfaces-dynamicswebapi.createrequest)*, successCallback?: *`function`*, errorCallback?: *`function`*): `void`
-
-Sends an asynchronous request to create a new record.
-
-*__example__*: var lead = { subject: "Test WebAPI", firstname: "Test", lastname: "WebAPI", jobtitle: "Title" };
-
-var request = { entity: lead, collection: "leads", returnRepresentation: true }
-
-dynamicsWebApi.createRequest(request, function (response) { }, function (error) { });
+▸ **createRequest**<`T`>(request: *[CreateRequest](callbacks-api-interfaces-dynamicswebapi.createrequest)*, successCallback: *`function`*, errorCallback: *`function`*): `void`
 
 **Type parameters:**
 
@@ -374,9 +343,7 @@ ___
 
 ###  deleteGlobalOptionSet
 
-▸ **deleteGlobalOptionSet**(globalOptionSetKey: *`string`*, successCallback?: *`Function`*, errorCallback?: *`function`*): `void`
-
-Sends an asynchronous request to delete a Global Option Set.
+▸ **deleteGlobalOptionSet**(globalOptionSetKey: *`string`*, successCallback: *`Function`*, errorCallback: *`function`*): `void`
 
 **Parameters:**
 
@@ -393,9 +360,7 @@ ___
 
 ###  deleteRecord
 
-▸ **deleteRecord**(key: *`string`*, collection: *`string`*, successCallback?: *`Function`*, errorCallback?: *`function`*, propertyName?: *`string`*): `void`
-
-Sends an asynchronous request to delete a record.
+▸ **deleteRecord**(key: *`string`*, collection: *`string`*, successCallback: *`Function`*, errorCallback: *`function`*, propertyName: *`string`*): `void`
 
 **Parameters:**
 
@@ -414,9 +379,7 @@ ___
 
 ###  deleteRelationship
 
-▸ **deleteRelationship**(metadataId: *`string`*, successCallback?: *`Function`*, errorCallback?: *`function`*): `void`
-
-Sends an asynchronous request to delete a relationship definition.
+▸ **deleteRelationship**(metadataId: *`string`*, successCallback: *`Function`*, errorCallback: *`function`*): `void`
 
 **Parameters:**
 
@@ -433,9 +396,7 @@ ___
 
 ###  deleteRequest
 
-▸ **deleteRequest**(request: *[DeleteRequest](callbacks-api-interfaces-dynamicswebapi.deleterequest)*, successCallback?: *`Function`*, errorCallback?: *`function`*): `void`
-
-Sends an asynchronous request to delete a record.
+▸ **deleteRequest**(request: *[DeleteRequest](callbacks-api-interfaces-dynamicswebapi.deleterequest)*, successCallback: *`Function`*, errorCallback: *`function`*): `void`
 
 **Parameters:**
 
@@ -452,9 +413,7 @@ ___
 
 ###  disassociate
 
-▸ **disassociate**(collection: *`string`*, primaryKey: *`string`*, relationshipName: *`string`*, relatedKey: *`string`*, successCallback?: *`Function`*, errorCallback?: *`function`*, impersonateUserId?: *`string`*): `void`
-
-Disassociate for a collection-valued navigation property.
+▸ **disassociate**(collection: *`string`*, primaryKey: *`string`*, relationshipName: *`string`*, relatedKey: *`string`*, successCallback: *`Function`*, errorCallback: *`function`*, impersonateUserId: *`string`*): `void`
 
 **Parameters:**
 
@@ -475,9 +434,7 @@ ___
 
 ###  disassociateSingleValued
 
-▸ **disassociateSingleValued**(collection: *`string`*, key: *`string`*, singleValuedNavigationPropertyName: *`string`*, successCallback?: *`Function`*, errorCallback?: *`function`*, impersonateUserId?: *`string`*): `void`
-
-Removes a reference to an entity for a single-valued navigation property. (1:N)
+▸ **disassociateSingleValued**(collection: *`string`*, key: *`string`*, singleValuedNavigationPropertyName: *`string`*, successCallback: *`Function`*, errorCallback: *`function`*, impersonateUserId: *`string`*): `void`
 
 **Parameters:**
 
@@ -499,8 +456,6 @@ ___
 
 ▸ **downloadFile**(request: *[DownloadRequest](callbacks-api-interfaces-dynamicswebapi.downloadrequest)*, successCallback: *`function`*, errorCallback: *`function`*): `void`
 
-Downloads a file from a file attribute
-
 **Parameters:**
 
 | Name | Type | Description |
@@ -516,9 +471,7 @@ ___
 
 ###  executeBatch
 
-▸ **executeBatch**(successCallback: *`Function`*, errorCallback: *`Function`*, request?: *[RequestBase](callbacks-api-interfaces-dynamicswebapi.requestbase)*): `void`
-
-Executes a batch request. Please call DynamicsWebApi.startBatch() first to start a batch request.
+▸ **executeBatch**(successCallback: *`Function`*, errorCallback: *`Function`*, request: *[RequestBase](callbacks-api-interfaces-dynamicswebapi.requestbase)*): `void`
 
 **Parameters:**
 
@@ -535,9 +488,7 @@ ___
 
 ###  executeBoundAction
 
-▸ **executeBoundAction**<`T`>(id: *`string`*, collection: *`string`*, actionName: *`string`*, requestObject: *`Object`*, successCallback?: *`function`*, errorCallback?: *`function`*, impersonateUserId?: *`string`*): `void`
-
-Executes a bound Web API action (bound to a particular entity record)
+▸ **executeBoundAction**<`T`>(id: *`string`*, collection: *`string`*, actionName: *`string`*, requestObject: *`Object`*, successCallback: *`function`*, errorCallback: *`function`*, impersonateUserId: *`string`*): `void`
 
 **Type parameters:**
 
@@ -561,9 +512,7 @@ ___
 
 ###  executeBoundFunction
 
-▸ **executeBoundFunction**<`T`>(id: *`string`*, collection: *`string`*, functionName: *`string`*, successCallback?: *`function`*, errorCallback?: *`function`*, parameters?: *`Object`*, impersonateUserId?: *`string`*): `void`
-
-Executes a bound function
+▸ **executeBoundFunction**<`T`>(id: *`string`*, collection: *`string`*, functionName: *`string`*, successCallback: *`function`*, errorCallback: *`function`*, parameters: *`Object`*, impersonateUserId: *`string`*): `void`
 
 **Type parameters:**
 
@@ -587,9 +536,7 @@ ___
 
 ###  executeFetchXml
 
-▸ **executeFetchXml**<`T`>(collection: *`string`*, fetchXml: *`string`*, successCallback?: *`function`*, errorCallback?: *`function`*, includeAnnotations?: *`string`*, pageNumber?: *`number`*, pagingCookie?: *`string`*, impersonateUserId?: *`string`*): `void`
-
-Sends an asynchronous request to count records. Returns: DWA.Types.FetchXmlResponse
+▸ **executeFetchXml**<`T`>(collection: *`string`*, fetchXml: *`string`*, successCallback: *`function`*, errorCallback: *`function`*, includeAnnotations: *`string`*, pageNumber: *`number`*, pagingCookie: *`string`*, impersonateUserId: *`string`*): `void`
 
 **Type parameters:**
 
@@ -614,9 +561,7 @@ ___
 
 ###  executeFetchXmlAll
 
-▸ **executeFetchXmlAll**<`T`>(collection: *`string`*, fetchXml: *`string`*, successCallback: *`function`*, errorCallback: *`function`*, includeAnnotations?: *`string`*, impersonateUserId?: *`string`*): `void`
-
-Sends an asynchronous request to execute FetchXml to retrieve all records.
+▸ **executeFetchXmlAll**<`T`>(collection: *`string`*, fetchXml: *`string`*, successCallback: *`function`*, errorCallback: *`function`*, includeAnnotations: *`string`*, impersonateUserId: *`string`*): `void`
 
 **Type parameters:**
 
@@ -639,9 +584,7 @@ ___
 
 ###  executeUnboundAction
 
-▸ **executeUnboundAction**<`T`>(actionName: *`string`*, requestObject: *`Object`*, successCallback?: *`function`*, errorCallback?: *`function`*, impersonateUserId?: *`string`*): `void`
-
-Executes an unbound Web API action (not bound to a particular entity record)
+▸ **executeUnboundAction**<`T`>(actionName: *`string`*, requestObject: *`Object`*, successCallback: *`function`*, errorCallback: *`function`*, impersonateUserId: *`string`*): `void`
 
 **Type parameters:**
 
@@ -663,9 +606,7 @@ ___
 
 ###  executeUnboundFunction
 
-▸ **executeUnboundFunction**<`T`>(functionName: *`string`*, successCallback?: *`function`*, errorCallback?: *`function`*, parameters?: *`Object`*, impersonateUserId?: *`string`*): `void`
-
-Executes an unbound function (not bound to a particular entity record)
+▸ **executeUnboundFunction**<`T`>(functionName: *`string`*, successCallback: *`function`*, errorCallback: *`function`*, parameters: *`Object`*, impersonateUserId: *`string`*): `void`
 
 **Type parameters:**
 
@@ -687,9 +628,7 @@ ___
 
 ###  fetch
 
-▸ **fetch**<`T`>(collection: *`string`*, fetchXml: *`string`*, successCallback?: *`function`*, errorCallback?: *`function`*, includeAnnotations?: *`string`*, pageNumber?: *`number`*, pagingCookie?: *`string`*, impersonateUserId?: *`string`*): `void`
-
-Sends an asynchronous request to count records. Returns: DWA.Types.FetchXmlResponse
+▸ **fetch**<`T`>(collection: *`string`*, fetchXml: *`string`*, successCallback: *`function`*, errorCallback: *`function`*, includeAnnotations: *`string`*, pageNumber: *`number`*, pagingCookie: *`string`*, impersonateUserId: *`string`*): `void`
 
 **Type parameters:**
 
@@ -714,9 +653,7 @@ ___
 
 ###  fetchAll
 
-▸ **fetchAll**<`T`>(collection: *`string`*, fetchXml: *`string`*, successCallback: *`function`*, errorCallback: *`function`*, includeAnnotations?: *`string`*, impersonateUserId?: *`string`*): `void`
-
-Sends an asynchronous request to execute FetchXml to retrieve all records.
+▸ **fetchAll**<`T`>(collection: *`string`*, fetchXml: *`string`*, successCallback: *`function`*, errorCallback: *`function`*, includeAnnotations: *`string`*, impersonateUserId: *`string`*): `void`
 
 **Type parameters:**
 
@@ -739,9 +676,7 @@ ___
 
 ###  initializeInstance
 
-▸ **initializeInstance**(config?: *[Config](callbacks-api-interfaces-dynamicswebapi.config)*): [DynamicsWebApi](callbacks-api-classes-dynamicswebapi)
-
-Creates a new instance of DynamicsWebApi
+▸ **initializeInstance**(config: *[Config](callbacks-api-interfaces-dynamicswebapi.config)*): [DynamicsWebApi](callbacks-api-classes-dynamicswebapi)
 
 **Parameters:**
 
@@ -756,9 +691,7 @@ ___
 
 ###  retrieve
 
-▸ **retrieve**<`T`>(key: *`string`*, collection: *`string`*, successCallback?: *`function`*, errorCallback?: *`function`*, select?: *`string`[]*, expand?: *[Expand](callbacks-api-interfaces-dynamicswebapi.expand)[]*): `void`
-
-Sends an asynchronous request to retrieve a record.
+▸ **retrieve**<`T`>(key: *`string`*, collection: *`string`*, successCallback: *`function`*, errorCallback: *`function`*, select: *`string`[]*, expand: *[Expand](callbacks-api-interfaces-dynamicswebapi.expand)[]*): `void`
 
 **Type parameters:**
 
@@ -781,9 +714,7 @@ ___
 
 ###  retrieveAll
 
-▸ **retrieveAll**<`T`>(collection: *`string`*, successCallback: *`function`*, errorCallback: *`function`*, select?: *`string`[]*, filter?: *`string`*): `void`
-
-Sends an asynchronous request to retrieve all records.
+▸ **retrieveAll**<`T`>(collection: *`string`*, successCallback: *`function`*, errorCallback: *`function`*, select: *`string`[]*, filter: *`string`*): `void`
 
 **Type parameters:**
 
@@ -807,8 +738,6 @@ ___
 
 ▸ **retrieveAllRequest**<`T`>(request: *[RetrieveMultipleRequest](callbacks-api-interfaces-dynamicswebapi.retrievemultiplerequest)*, successCallback: *`function`*, errorCallback: *`function`*): `void`
 
-Sends an asynchronous request to retrieve all records.
-
 **Type parameters:**
 
 #### T 
@@ -827,9 +756,7 @@ ___
 
 ###  retrieveAttribute
 
-▸ **retrieveAttribute**<`T`>(entityKey: *`string`*, attributeKey: *`string`*, successCallback?: *`function`*, errorCallback?: *`function`*, attributeType?: *`string`*, select?: *`string`[]*, expand?: *[Expand](callbacks-api-interfaces-dynamicswebapi.expand)[]*): `void`
-
-Sends an asynchronous request to retrieve a specific attribute metadata for a specified entity definition.
+▸ **retrieveAttribute**<`T`>(entityKey: *`string`*, attributeKey: *`string`*, successCallback: *`function`*, errorCallback: *`function`*, attributeType: *`string`*, select: *`string`[]*, expand: *[Expand](callbacks-api-interfaces-dynamicswebapi.expand)[]*): `void`
 
 **Type parameters:**
 
@@ -853,9 +780,7 @@ ___
 
 ###  retrieveAttributes
 
-▸ **retrieveAttributes**<`T`>(entityKey: *`string`*, successCallback?: *`function`*, errorCallback?: *`function`*, attributeType?: *`string`*, select?: *`string`[]*, filter?: *`string`*, expand?: *[Expand](callbacks-api-interfaces-dynamicswebapi.expand)[]*): `void`
-
-Sends an asynchronous request to retrieve attribute metadata for a specified entity definition.
+▸ **retrieveAttributes**<`T`>(entityKey: *`string`*, successCallback: *`function`*, errorCallback: *`function`*, attributeType: *`string`*, select: *`string`[]*, filter: *`string`*, expand: *[Expand](callbacks-api-interfaces-dynamicswebapi.expand)[]*): `void`
 
 **Type parameters:**
 
@@ -879,9 +804,7 @@ ___
 
 ###  retrieveEntities
 
-▸ **retrieveEntities**<`T`>(successCallback?: *`function`*, errorCallback?: *`function`*, select?: *`string`[]*, filter?: *`string`*): `void`
-
-Sends an asynchronous request to retrieve entity definitions.
+▸ **retrieveEntities**<`T`>(successCallback: *`function`*, errorCallback: *`function`*, select: *`string`[]*, filter: *`string`*): `void`
 
 **Type parameters:**
 
@@ -902,9 +825,7 @@ ___
 
 ###  retrieveEntity
 
-▸ **retrieveEntity**<`T`>(entityKey: *`string`*, successCallback?: *`function`*, errorCallback?: *`function`*, select?: *`string`[]*, expand?: *[Expand](callbacks-api-interfaces-dynamicswebapi.expand)[]*): `void`
-
-Sends an asynchronous request to retrieve a specific entity definition.
+▸ **retrieveEntity**<`T`>(entityKey: *`string`*, successCallback: *`function`*, errorCallback: *`function`*, select: *`string`[]*, expand: *[Expand](callbacks-api-interfaces-dynamicswebapi.expand)[]*): `void`
 
 **Type parameters:**
 
@@ -926,9 +847,7 @@ ___
 
 ###  retrieveGlobalOptionSet
 
-▸ **retrieveGlobalOptionSet**<`T`>(globalOptionSetKey: *`string`*, successCallback?: *`function`*, errorCallback?: *`function`*, castType?: *`string`*, select?: *`string`[]*): `void`
-
-Sends an asynchronous request to retrieve Global Option Set definitions.
+▸ **retrieveGlobalOptionSet**<`T`>(globalOptionSetKey: *`string`*, successCallback: *`function`*, errorCallback: *`function`*, castType: *`string`*, select: *`string`[]*): `void`
 
 **Type parameters:**
 
@@ -950,9 +869,7 @@ ___
 
 ###  retrieveGlobalOptionSets
 
-▸ **retrieveGlobalOptionSets**<`T`>(successCallback?: *`function`*, errorCallback?: *`function`*, castType?: *`string`*, select?: *`string`[]*): `void`
-
-Sends an asynchronous request to retrieve Global Option Set definitions.
+▸ **retrieveGlobalOptionSets**<`T`>(successCallback: *`function`*, errorCallback: *`function`*, castType: *`string`*, select: *`string`[]*): `void`
 
 **Type parameters:**
 
@@ -973,9 +890,7 @@ ___
 
 ###  retrieveMultiple
 
-▸ **retrieveMultiple**<`T`>(collection: *`string`*, successCallback?: *`function`*, errorCallback?: *`function`*, select?: *`string`[]*, filter?: *`string`*, oDataLink?: *`string`*): `void`
-
-Sends an asynchronous request to retrieve records.
+▸ **retrieveMultiple**<`T`>(collection: *`string`*, successCallback: *`function`*, errorCallback: *`function`*, select: *`string`[]*, filter: *`string`*, oDataLink: *`string`*): `void`
 
 **Type parameters:**
 
@@ -998,9 +913,7 @@ ___
 
 ###  retrieveMultipleRequest
 
-▸ **retrieveMultipleRequest**<`T`>(request: *[RetrieveMultipleRequest](callbacks-api-interfaces-dynamicswebapi.retrievemultiplerequest)*, successCallback?: *`function`*, errorCallback?: *`function`*, oDataLink?: *`string`*): `void`
-
-Sends an asynchronous request to retrieve records.
+▸ **retrieveMultipleRequest**<`T`>(request: *[RetrieveMultipleRequest](callbacks-api-interfaces-dynamicswebapi.retrievemultiplerequest)*, successCallback: *`function`*, errorCallback: *`function`*, oDataLink: *`string`*): `void`
 
 **Type parameters:**
 
@@ -1021,9 +934,7 @@ ___
 
 ###  retrieveRelationship
 
-▸ **retrieveRelationship**<`T`>(metadataId: *`string`*, successCallback?: *`function`*, errorCallback?: *`function`*, relationshipType?: *`string`*, select?: *`string`[]*): `void`
-
-Sends an asynchronous request to retrieve a specific relationship definition.
+▸ **retrieveRelationship**<`T`>(metadataId: *`string`*, successCallback: *`function`*, errorCallback: *`function`*, relationshipType: *`string`*, select: *`string`[]*): `void`
 
 **Type parameters:**
 
@@ -1045,9 +956,7 @@ ___
 
 ###  retrieveRelationships
 
-▸ **retrieveRelationships**<`T`>(successCallback?: *`function`*, errorCallback?: *`function`*, relationshipType?: *`string`*, select?: *`string`[]*, filter?: *`string`*): `void`
-
-Sends an asynchronous request to retrieve relationship definitions.
+▸ **retrieveRelationships**<`T`>(successCallback: *`function`*, errorCallback: *`function`*, relationshipType: *`string`*, select: *`string`[]*, filter: *`string`*): `void`
 
 **Type parameters:**
 
@@ -1069,9 +978,7 @@ ___
 
 ###  retrieveRequest
 
-▸ **retrieveRequest**<`T`>(request: *[RetrieveRequest](callbacks-api-interfaces-dynamicswebapi.retrieverequest)*, successCallback?: *`function`*, errorCallback?: *`function`*): `void`
-
-Sends an asynchronous request to retrieve a record.
+▸ **retrieveRequest**<`T`>(request: *[RetrieveRequest](callbacks-api-interfaces-dynamicswebapi.retrieverequest)*, successCallback: *`function`*, errorCallback: *`function`*): `void`
 
 **Type parameters:**
 
@@ -1093,10 +1000,6 @@ ___
 
 ▸ **setConfig**(config: *[Config](callbacks-api-interfaces-dynamicswebapi.config)*): `void`
 
-Sets DynamicsWebApi configuration parameters.
-
-*__example__*: dynamicsWebApi.setConfig({ webApiVersion: '9.1' });
-
 **Parameters:**
 
 | Name | Type | Description |
@@ -1112,8 +1015,6 @@ ___
 
 ▸ **startBatch**(): `void`
 
-Starts a batch request.
-
 **Returns:** `void`
 
 ___
@@ -1121,9 +1022,7 @@ ___
 
 ###  update
 
-▸ **update**<`T`>(key: *`string`*, collection: *`string`*, object: *`Object`*, successCallback?: *`function`*, errorCallback?: *`function`*, prefer?: *`string` \| `string`[]*, select?: *`string`[]*): `void`
-
-Sends an asynchronous request to update a record.
+▸ **update**<`T`>(key: *`string`*, collection: *`string`*, object: *`Object`*, successCallback: *`function`*, errorCallback: *`function`*, prefer: *`string` \| `string`[]*, select: *`string`[]*): `void`
 
 **Type parameters:**
 
@@ -1147,9 +1046,7 @@ ___
 
 ###  updateAttribute
 
-▸ **updateAttribute**<`T`>(entityKey: *`string`*, attributeDefinition: *`Object`*, successCallback?: *`function`*, errorCallback?: *`function`*, attributeType?: *`string`*, mergeLabels?: *`boolean`*): `void`
-
-Sends an asynchronous request to update an attribute.
+▸ **updateAttribute**<`T`>(entityKey: *`string`*, attributeDefinition: *`Object`*, successCallback: *`function`*, errorCallback: *`function`*, attributeType: *`string`*, mergeLabels: *`boolean`*): `void`
 
 **Type parameters:**
 
@@ -1172,9 +1069,7 @@ ___
 
 ###  updateEntity
 
-▸ **updateEntity**<`T`>(entityDefinition: *`Object`*, successCallback?: *`function`*, errorCallback?: *`function`*, mergeLabels?: *`boolean`*): `void`
-
-Sends an asynchronous request to update an entity definition.
+▸ **updateEntity**<`T`>(entityDefinition: *`Object`*, successCallback: *`function`*, errorCallback: *`function`*, mergeLabels: *`boolean`*): `void`
 
 **Type parameters:**
 
@@ -1195,9 +1090,7 @@ ___
 
 ###  updateGlobalOptionSet
 
-▸ **updateGlobalOptionSet**<`T`>(globalOptionSetDefinition: *`Object`*, successCallback?: *`function`*, errorCallback?: *`function`*, mergeLabels?: *`boolean`*): `void`
-
-Sends an asynchronous request to update a Global Option Set.
+▸ **updateGlobalOptionSet**<`T`>(globalOptionSetDefinition: *`Object`*, successCallback: *`function`*, errorCallback: *`function`*, mergeLabels: *`boolean`*): `void`
 
 **Type parameters:**
 
@@ -1218,9 +1111,7 @@ ___
 
 ###  updateRelationship
 
-▸ **updateRelationship**<`T`>(relationshipDefinition: *`Object`*, successCallback?: *`function`*, errorCallback?: *`function`*, relationshipType?: *`string`*, mergeLabels?: *`boolean`*): `void`
-
-Sends an asynchronous request to update a relationship definition.
+▸ **updateRelationship**<`T`>(relationshipDefinition: *`Object`*, successCallback: *`function`*, errorCallback: *`function`*, relationshipType: *`string`*, mergeLabels: *`boolean`*): `void`
 
 **Type parameters:**
 
@@ -1242,9 +1133,7 @@ ___
 
 ###  updateRequest
 
-▸ **updateRequest**<`T`>(request: *[UpdateRequest](callbacks-api-interfaces-dynamicswebapi.updaterequest)*, successCallback?: *`function`*, errorCallback?: *`function`*): `void`
-
-Sends an asynchronous request to update a record.
+▸ **updateRequest**<`T`>(request: *[UpdateRequest](callbacks-api-interfaces-dynamicswebapi.updaterequest)*, successCallback: *`function`*, errorCallback: *`function`*): `void`
 
 **Type parameters:**
 
@@ -1264,9 +1153,7 @@ ___
 
 ###  updateSingleProperty
 
-▸ **updateSingleProperty**(key: *`string`*, collection: *`string`*, keyValuePair: *`Object`*, successCallback?: *`Function`*, errorCallback?: *`function`*, prefer?: *`string` \| `string`[]*, select?: *`string`[]*): `void`
-
-Sends an asynchronous request to update a single value in the record.
+▸ **updateSingleProperty**(key: *`string`*, collection: *`string`*, keyValuePair: *`Object`*, successCallback: *`Function`*, errorCallback: *`function`*, prefer: *`string` \| `string`[]*, select: *`string`[]*): `void`
 
 **Parameters:**
 
@@ -1289,8 +1176,6 @@ ___
 
 ▸ **uploadFile**(request: *[UploadRequest](callbacks-api-interfaces-dynamicswebapi.uploadrequest)*, successCallback: *`function`*, errorCallback: *`function`*): `void`
 
-Uploads a file to a file attribute
-
 **Parameters:**
 
 | Name | Type | Description |
@@ -1306,9 +1191,7 @@ ___
 
 ###  upsert
 
-▸ **upsert**<`T`>(key: *`string`*, collection: *`string`*, object: *`Object`*, successCallback?: *`function`*, errorCallback?: *`function`*, prefer?: *`string` \| `string`[]*, select?: *`string`[]*): `void`
-
-Sends an asynchronous request to upsert a record.
+▸ **upsert**<`T`>(key: *`string`*, collection: *`string`*, object: *`Object`*, successCallback: *`function`*, errorCallback: *`function`*, prefer: *`string` \| `string`[]*, select: *`string`[]*): `void`
 
 **Type parameters:**
 
@@ -1332,9 +1215,7 @@ ___
 
 ###  upsertRequest
 
-▸ **upsertRequest**<`T`>(request: *[UpsertRequest](callbacks-api-interfaces-dynamicswebapi.upsertrequest)*, successCallback?: *`function`*, errorCallback?: *`function`*): `void`
-
-Sends an asynchronous request to upsert a record.
+▸ **upsertRequest**<`T`>(request: *[UpsertRequest](callbacks-api-interfaces-dynamicswebapi.upsertrequest)*, successCallback: *`function`*, errorCallback: *`function`*): `void`
 
 **Type parameters:**
 

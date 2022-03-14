@@ -17,6 +17,7 @@ sidebar_label: DeleteRequest
 ### Properties
 
 * [async](api-interfaces-dynamicswebapi.deleterequest#async)
+* [bypassCustomPluginExecution](api-interfaces-dynamicswebapi.deleterequest#bypasscustompluginexecution)
 * [collection](api-interfaces-dynamicswebapi.deleterequest#collection)
 * [contentId](api-interfaces-dynamicswebapi.deleterequest#contentid)
 * [fieldName](api-interfaces-dynamicswebapi.deleterequest#fieldname)
@@ -39,7 +40,12 @@ sidebar_label: DeleteRequest
 
 **● async**: *`boolean`*
 
-XHR requests only! Indicates whether the requests should be made synchronously or asynchronously.Default value is 'true'(asynchronously).
+___
+<a id="bypasscustompluginexecution"></a>
+
+### `<Optional>` bypassCustomPluginExecution
+
+**● bypassCustomPluginExecution**: *`boolean`*
 
 ___
 <a id="collection"></a>
@@ -48,16 +54,12 @@ ___
 
 **● collection**: *`string`*
 
-The name of the Entity Collection or Entity Logical name.
-
 ___
 <a id="contentid"></a>
 
 ### `<Optional>` contentId
 
 **● contentId**: *`string`*
-
-BATCH REQUESTS ONLY! Sets Content-ID header or references request in a Change Set.
 
 ___
 <a id="fieldname"></a>
@@ -66,16 +68,12 @@ ___
 
 **● fieldName**: *`string`*
 
-Field name that needs to be cleared (for example File Field)
-
 ___
 <a id="id"></a>
 
 ### `<Optional>` id
 
 **● id**: *`string`*
-
-DEPRECATED Use "key" instead. A String representing the Primary Key(GUID) of the record.
 
 ___
 <a id="ifmatch"></a>
@@ -84,16 +82,12 @@ ___
 
 **● ifmatch**: *`string`*
 
-Sets If-Match header value that enables to use conditional retrieval or optimistic concurrency in applicable requests.
-
 ___
 <a id="impersonate"></a>
 
 ### `<Optional>` impersonate
 
 **● impersonate**: *`string`*
-
-Impersonates the user.A String representing the GUID value for the Dynamics 365 system user id.
 
 ___
 <a id="impersonateaad"></a>
@@ -102,16 +96,12 @@ ___
 
 **● impersonateAAD**: *`string`*
 
-Impersonates the user.A String representing the GUID value for the Azure active directory object id.
-
 ___
 <a id="key"></a>
 
 ### `<Optional>` key
 
 **● key**: *`string`*
-
-A String representing collection record's Primary Key (GUID) or Alternate Key(s).
 
 ___
 <a id="nocache"></a>
@@ -120,8 +110,6 @@ ___
 
 **● noCache**: *`boolean`*
 
-If set to 'true', DynamicsWebApi adds a request header 'Cache-Control: no-cache'.Default value is 'false'.
-
 ___
 <a id="timeout"></a>
 
@@ -129,16 +117,12 @@ ___
 
 **● timeout**: *`number`*
 
-Sets a number of milliseconds before a request times out.
-
 ___
 <a id="token"></a>
 
 ### `<Optional>` token
 
 **● token**: *`string`*
-
-Authorization Token. If set, onTokenRefresh will not be called.
 
 ___
 

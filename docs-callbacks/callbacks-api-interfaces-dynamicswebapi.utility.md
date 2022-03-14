@@ -26,8 +26,6 @@ sidebar_label: Utility
 
 ▸ **getCollectionName**(entityName: *`string`*): `string`
 
-Searches for a collection name by provided entity name in a cached entity metadata. The returned collection name can be null.
-
 **Parameters:**
 
 | Name | Type | Description |

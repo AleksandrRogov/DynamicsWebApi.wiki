@@ -19,6 +19,7 @@ sidebar_label: Config
 * [includeAnnotations](api-interfaces-dynamicswebapi.config#includeannotations)
 * [maxPageSize](api-interfaces-dynamicswebapi.config#maxpagesize)
 * [onTokenRefresh](api-interfaces-dynamicswebapi.config#ontokenrefresh)
+* [proxy](api-interfaces-dynamicswebapi.config#proxy)
 * [returnRepresentation](api-interfaces-dynamicswebapi.config#returnrepresentation)
 * [timeout](api-interfaces-dynamicswebapi.config#timeout)
 * [useEntityNames](api-interfaces-dynamicswebapi.config#useentitynames)
@@ -35,16 +36,12 @@ sidebar_label: Config
 
 **● impersonate**: *`string`*
 
-A String representing a GUID value for the Dynamics 365 system user id
-
 ___
 <a id="impersonateaad"></a>
 
 ### `<Optional>` impersonateAAD
 
 **● impersonateAAD**: *`string`*
-
-Impersonates the user.A String representing the GUID value for the Azure active directory object id.
 
 ___
 <a id="includeannotations"></a>
@@ -53,8 +50,6 @@ ___
 
 **● includeAnnotations**: *`string`*
 
-Sets Prefer header with value "odata.include-annotations=" and the specified annotation.Annotations provide additional information about lookups, options sets and other complex attribute types.
-
 ___
 <a id="maxpagesize"></a>
 
@@ -62,16 +57,12 @@ ___
 
 **● maxPageSize**: *`string`*
 
-Sets the odata.maxpagesize preference value to request the number of entities returned in the response.
-
 ___
 <a id="ontokenrefresh"></a>
 
 ### `<Optional>` onTokenRefresh
 
 **● onTokenRefresh**: *`function`*
-
-A function that is called when a security token needs to be refreshed.
 
 #### Type declaration
 ▸(callback: *[OnTokenAcquiredCallback](api-interfaces-dynamicswebapi.ontokenacquiredcallback)*): `void`
@@ -85,13 +76,18 @@ A function that is called when a security token needs to be refreshed.
 **Returns:** `void`
 
 ___
+<a id="proxy"></a>
+
+### `<Optional>` proxy
+
+**● proxy**: *[ProxyConfig](api-interfaces-dynamicswebapi.proxyconfig)*
+
+___
 <a id="returnrepresentation"></a>
 
 ### `<Optional>` returnRepresentation
 
 **● returnRepresentation**: *`boolean`*
-
-Sets Prefer header request with value "return=representation".Use this property to return just created or updated entity in a single request.
 
 ___
 <a id="timeout"></a>
@@ -100,16 +96,12 @@ ___
 
 **● timeout**: *`number`*
 
-Sets a number of milliseconds before a request times out
-
 ___
 <a id="useentitynames"></a>
 
 ### `<Optional>` useEntityNames
 
 **● useEntityNames**: *`boolean`*
-
-Indicates whether to use Entity Logical Names instead of Collection Logical Names.
 
 ___
 <a id="webapiurl"></a>
@@ -118,16 +110,12 @@ ___
 
 **● webApiUrl**: *`string`*
 
-A String representing a URL to Web API(webApiVersion not required if webApiUrl specified)\[not used inside of CRM\]
-
 ___
 <a id="webapiversion"></a>
 
 ### `<Optional>` webApiVersion
 
 **● webApiVersion**: *`string`*
-
-The version of Web API to use, for example: "8.1"
 
 ___
 

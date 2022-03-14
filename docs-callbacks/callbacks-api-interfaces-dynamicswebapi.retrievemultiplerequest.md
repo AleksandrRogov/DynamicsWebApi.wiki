@@ -43,16 +43,12 @@ sidebar_label: RetrieveMultipleRequest
 
 **● apply**: *`string`*
 
-Use the $apply to aggregate and group your data dynamically
-
 ___
 <a id="async"></a>
 
 ### `<Optional>` async
 
 **● async**: *`boolean`*
-
-XHR requests only! Indicates whether the requests should be made synchronously or asynchronously.Default value is 'true'(asynchronously).
 
 ___
 <a id="collection"></a>
@@ -61,16 +57,12 @@ ___
 
 **● collection**: *`string`*
 
-The name of the Entity Collection or Entity Logical name.
-
 ___
 <a id="count"></a>
 
 ### `<Optional>` count
 
 **● count**: *`boolean`*
-
-Boolean that sets the $count system query option with a value of true to include a count of entities that match the filter criteria up to 5000(per page).Do not use $top with $count!
 
 ___
 <a id="expand"></a>
@@ -79,16 +71,12 @@ ___
 
 **● expand**: *[Expand](callbacks-api-interfaces-dynamicswebapi.expand)[]*
 
-An array of Expand Objects(described below the table) representing the $expand OData System Query Option value to control which related records are also returned.
-
 ___
 <a id="filter"></a>
 
 ### `<Optional>` filter
 
 **● filter**: *`string`*
-
-Use the $filter system query option to set criteria for which entities will be returned.
 
 ___
 <a id="impersonate"></a>
@@ -97,16 +85,12 @@ ___
 
 **● impersonate**: *`string`*
 
-Impersonates the user.A String representing the GUID value for the Dynamics 365 system user id.
-
 ___
 <a id="impersonateaad"></a>
 
 ### `<Optional>` impersonateAAD
 
 **● impersonateAAD**: *`string`*
-
-Impersonates the user.A String representing the GUID value for the Azure active directory object id.
 
 ___
 <a id="includeannotations"></a>
@@ -115,16 +99,12 @@ ___
 
 **● includeAnnotations**: *`string`*
 
-Sets Prefer header with value "odata.include-annotations=" and the specified annotation.Annotations provide additional information about lookups, options sets and other complex attribute types.
-
 ___
 <a id="maxpagesize"></a>
 
 ### `<Optional>` maxPageSize
 
 **● maxPageSize**: *`number`*
-
-Sets the odata.maxpagesize preference value to request the number of entities returned in the response.
 
 ___
 <a id="nocache"></a>
@@ -133,16 +113,12 @@ ___
 
 **● noCache**: *`boolean`*
 
-If set to 'true', DynamicsWebApi adds a request header 'Cache-Control: no-cache'.Default value is 'false'.
-
 ___
 <a id="orderby"></a>
 
 ### `<Optional>` orderBy
 
 **● orderBy**: *`string`[]*
-
-An Array(of string) representing the order in which items are returned using the $orderby system query option.Use the asc or desc suffix to specify ascending or descending order respectively.The default is ascending if the suffix isn't applied.
 
 ___
 <a id="select"></a>
@@ -151,16 +127,12 @@ ___
 
 **● select**: *`string`[]*
 
-An Array(of Strings) representing the $select OData System Query Option to control which attributes will be returned.
-
 ___
 <a id="timeout"></a>
 
 ### `<Optional>` timeout
 
 **● timeout**: *`number`*
-
-Sets a number of milliseconds before a request times out.
 
 ___
 <a id="token"></a>
@@ -169,16 +141,12 @@ ___
 
 **● token**: *`string`*
 
-Authorization Token. If set, onTokenRefresh will not be called.
-
 ___
 <a id="top"></a>
 
 ### `<Optional>` top
 
 **● top**: *`number`*
-
-Limit the number of results returned by using the $top system query option.Do not use $top with $count!
 
 ___
 

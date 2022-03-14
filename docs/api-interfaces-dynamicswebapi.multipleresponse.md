@@ -22,19 +22,33 @@ sidebar_label: MultipleResponse
 
 ### Properties
 
+* [oDataContext](api-interfaces-dynamicswebapi.multipleresponse#odatacontext)
+* [oDataCount](api-interfaces-dynamicswebapi.multipleresponse#odatacount)
 * [value](api-interfaces-dynamicswebapi.multipleresponse#value)
 
 ---
 
 ## Properties
 
+<a id="odatacontext"></a>
+
+### `<Optional>` oDataContext
+
+**● oDataContext**: *`string`*
+
+___
+<a id="odatacount"></a>
+
+### `<Optional>` oDataCount
+
+**● oDataCount**: *`number`*
+
+___
 <a id="value"></a>
 
 ### `<Optional>` value
 
 **● value**: *`T`[]*
-
-Multiple respone entities
 
 ___
 
