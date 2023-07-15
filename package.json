@@ -16,10 +16,12 @@
     "typescript": "^5.1.6"
   },
   "scripts": {
-    "doc": "npm run typedoc-v1 && npm run typedoc-v2 && npm run typedoc-v2-rename",
+    "doc": "npm run typedoc-v1 && npm run typedoc-v2",
     "typedoc-v1": "npm run typedoc-promises-v1 && npm run typedoc-callbacks-v1 && npm run typedoc-promises-v1-rename && npm run typedoc-callbacks-v1-rename && npm run typedoc-promises-v1-replace && npm run typedoc-callbacks-v1-replace",
-    "typedoc-v2": "typedoc \"../DynamicsWebApi/src/dynamics-web-api.ts\" --plugin typedoc-plugin-markdown --plugin typedoc-github-wiki-theme --tsconfig \"../DynamicsWebApi/tsconfig.json\" --excludeExternals --excludePrivate --out docs-v2 --disableSources --readme none --entryDocument v2-dynamics-web-api.md",
+    "typedoc-v2": "npm run typedoc-v2-doc && npm run typedoc-v2-rename && npm run typedoc-v2-replace",
+    "typedoc-v2-doc": "typedoc \"../DynamicsWebApi/src/dynamics-web-api.ts\" --plugin typedoc-plugin-markdown --plugin typedoc-github-wiki-theme --tsconfig \"../DynamicsWebApi/tsconfig.json\" --excludeExternals --excludePrivate --out docs-v2 --disableSources --readme none --entryDocument v2-dynamics-web-api.md",
     "typedoc-v2-rename": "cd docs-v2 && rname Home.md v2-{{f}}",
+    "typedoc-v2-replace": "replace-in-file --configFile replace-in-files-v2.js",
     "typedoc-promises-v1": "typedoc \"./v1/dynamics-web-api.d.ts\" --plugin typedoc-plugin-markdown --plugin typedoc-github-wiki-theme --tsconfig \"./tsconfig.json\" --excludeExternals --exclude \"./v1/dynamics-web-api-callbacks.d.ts\" --out docs-v1 --disableSources --readme none --entryDocument v1-dynamics-web-api.md",
     "typedoc-promises-v1-rename": "cd docs-v1 && rname *.md v1-{{f}}",
     "typedoc-promises-v1-replace": "replace-in-file --configFile replace-in-files.js",

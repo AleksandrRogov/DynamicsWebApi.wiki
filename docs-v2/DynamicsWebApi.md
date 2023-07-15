@@ -92,7 +92,7 @@ ___
 
 ### autocomplete
 
-• **autocomplete**: [`AutocompleteFunction`](../wiki/Home#autocompletefunction)
+• **autocomplete**: [`AutocompleteFunction`](../wiki/v2-Home#autocompletefunction)
 
 Provides autocompletion of input as the user enters text into a form field.
 
@@ -104,7 +104,7 @@ ___
 
 ### callAction
 
-• **callAction**: [`CallAction`](../wiki/Home#callaction)
+• **callAction**: [`CallAction`](../wiki/v2-Home#callaction)
 
 Calls a Web API action
 
@@ -116,7 +116,7 @@ ___
 
 ### callFunction
 
-• **callFunction**: [`CallFunction`](../wiki/Home#callfunction)
+• **callFunction**: [`CallFunction`](../wiki/v2-Home#callfunction)
 
 Calls a Web API function
 
@@ -128,7 +128,7 @@ ___
 
 ### search
 
-• **search**: [`SearchFunction`](../wiki/Home#searchfunction)
+• **search**: [`SearchFunction`](../wiki/v2-Home#searchfunction)
 
 Provides a search results page.
 
@@ -140,7 +140,7 @@ ___
 
 ### suggest
 
-• **suggest**: [`SuggestFunction`](../wiki/Home#suggestfunction)
+• **suggest**: [`SuggestFunction`](../wiki/v2-Home#suggestfunction)
 
 Provides suggestions as the user enters text into a form field.
 

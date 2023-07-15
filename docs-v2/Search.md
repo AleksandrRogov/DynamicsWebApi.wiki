@@ -85,7 +85,7 @@ ___
 
 ### searchMode
 
-• `Optional` **searchMode**: [`SearchMode`](../wiki/Home#searchmode)
+• `Optional` **searchMode**: [`SearchMode`](../wiki/v2-Home#searchmode)
 
 Specifies whether any or all the search terms must be matched to count the document as a match. The default is 'any'.
 
@@ -93,7 +93,7 @@ ___
 
 ### searchType
 
-• `Optional` **searchType**: [`SearchType`](../wiki/Home#searchtype)
+• `Optional` **searchType**: [`SearchType`](../wiki/v2-Home#searchtype)
 
 The search type specifies the syntax of a search query. Using 'simple' selects simple query syntax and 'full' selects Lucene query syntax. The default is 'simple'.
 

@@ -78,13 +78,13 @@
 
 ### Type Aliases
 
-- [AutocompleteFunction](../wiki/Home#autocompletefunction)
-- [CallAction](../wiki/Home#callaction)
-- [CallFunction](../wiki/Home#callfunction)
-- [SearchFunction](../wiki/Home#searchfunction)
-- [SearchMode](../wiki/Home#searchmode)
-- [SearchType](../wiki/Home#searchtype)
-- [SuggestFunction](../wiki/Home#suggestfunction)
+- [AutocompleteFunction](../wiki/v2-Home#autocompletefunction)
+- [CallAction](../wiki/v2-Home#callaction)
+- [CallFunction](../wiki/v2-Home#callfunction)
+- [SearchFunction](../wiki/v2-Home#searchfunction)
+- [SearchMode](../wiki/v2-Home#searchmode)
+- [SearchType](../wiki/v2-Home#searchtype)
+- [SuggestFunction](../wiki/v2-Home#suggestfunction)
 
 ## Type Aliases
 
