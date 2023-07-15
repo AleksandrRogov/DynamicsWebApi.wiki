@@ -6,7 +6,7 @@ This wiki is automatically generated using `typedoc` and `typedoc-plugin-markdow
 
 A couple of notes here: `typedoc` does not support TypeScript 5.x yet, so declarations of some methods will be shown as properties. Those include: `callAction`, `callFunction`, `search`, `suggest`, `autocomplete`. At this moment, I cannot do anything with it but wait until typedoc starts supporting newer versions of TypeScript.
 
-- [[DynamicsWebApi v2 API|v2-dynamics-web-api]]
+- [[DynamicsWebApi v2 API|v2-Home]]
 
 ## DynamicsWebApi v1 - API documentation
 
