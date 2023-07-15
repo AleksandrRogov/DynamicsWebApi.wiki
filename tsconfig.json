@@ -1,0 +1,18 @@
+{
+	"compilerOptions": {
+	  "allowJs": true,
+	  "lib": [ "ES2015.Promise", "ES2015.Core", "ES5", "DOM" ],
+	  "noEmitOnError": true,
+	  "noImplicitAny": false,
+	  "outDir": "dist/js",
+	  "removeComments": false,
+	  "rootDir": "./src/ts",
+	  "target": "ES5",
+	  "typeRoots": [ "./types/**/*", "node_modules/@types" ],
+	  "esModuleInterop": true,
+	  "allowSyntheticDefaultImports": true,
+	  "module": "CommonJS",
+	},
+	"include": ["./v1/**/*"],
+	"exclude": ["node_modules", "typesold", "./tests/"]
+}
