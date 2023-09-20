@@ -16,6 +16,7 @@
 - [count](../wiki/RetrieveMultipleRequest#count)
 - [expand](../wiki/RetrieveMultipleRequest#expand)
 - [filter](../wiki/RetrieveMultipleRequest#filter)
+- [headers](../wiki/RetrieveMultipleRequest#headers)
 - [impersonate](../wiki/RetrieveMultipleRequest#impersonate)
 - [impersonateAAD](../wiki/RetrieveMultipleRequest#impersonateaad)
 - [inChangeSet](../wiki/RetrieveMultipleRequest#inchangeset)
@@ -87,6 +88,18 @@ ___
 • `Optional` **filter**: `string`
 
 Use the $filter system query option to set criteria for which entities will be returned.
+
+___
+
+### headers
+
+• `Optional` **headers**: [`HeaderCollection`](../wiki/v2-Home#headercollection)
+
+Headers to supply with a request. These headers will override configuraiton headers if the identical ones were set.
+
+#### Inherited from
+
+[Request](../wiki/Request).[headers](../wiki/Request#headers)
 
 ___
 
@@ -166,7 +179,7 @@ ___
 
 • `Optional` **partitionId**: `string`
 
-v.1.7.7+ A unique partition key value of a logical partition for non-relational custom entity data stored in NoSql tables of Azure heterogenous storage.
+A unique partition key value of a logical partition for non-relational custom entity data stored in NoSql tables of Azure heterogenous storage.
 
 ___
 
@@ -174,7 +187,7 @@ ___
 
 • `Optional` **queryParams**: `string`[]
 
-v.1.7.7+ Additional query parameters that either have not been implemented yet or they are parameter aliases for "$filter" and "$orderBy". Important! These parameters ARE NOT URI encoded!
+Additional query parameters that either have not been implemented yet or they are parameter aliases for "$filter" and "$orderBy". Important! These parameters ARE NOT URI encoded!
 
 ___
 

@@ -15,6 +15,7 @@
 - [async](../wiki/BoundFunctionRequest#async)
 - [collection](../wiki/BoundFunctionRequest#collection)
 - [functionName](../wiki/BoundFunctionRequest#functionname)
+- [headers](../wiki/BoundFunctionRequest#headers)
 - [impersonate](../wiki/BoundFunctionRequest#impersonate)
 - [impersonateAAD](../wiki/BoundFunctionRequest#impersonateaad)
 - [inChangeSet](../wiki/BoundFunctionRequest#inchangeset)
@@ -60,6 +61,18 @@ Name of the function.
 #### Inherited from
 
 [UnboundFunctionRequest](../wiki/UnboundFunctionRequest).[functionName](../wiki/UnboundFunctionRequest#functionname)
+
+___
+
+### headers
+
+• `Optional` **headers**: [`HeaderCollection`](../wiki/v2-Home#headercollection)
+
+Headers to supply with a request. These headers will override configuraiton headers if the identical ones were set.
+
+#### Inherited from
+
+[Request](../wiki/Request).[headers](../wiki/Request#headers)
 
 ___
 

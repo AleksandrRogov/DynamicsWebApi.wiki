@@ -13,6 +13,7 @@
 - [async](../wiki/UpdateEntityRequest#async)
 - [collection](../wiki/UpdateEntityRequest#collection)
 - [data](../wiki/UpdateEntityRequest#data)
+- [headers](../wiki/UpdateEntityRequest#headers)
 - [impersonate](../wiki/UpdateEntityRequest#impersonate)
 - [impersonateAAD](../wiki/UpdateEntityRequest#impersonateaad)
 - [inChangeSet](../wiki/UpdateEntityRequest#inchangeset)
@@ -54,6 +55,18 @@ ___
 • **data**: `any`
 
 An object with properties corresponding to the logical name of entity attributes(exceptions are lookups and single-valued navigation properties).
+
+___
+
+### headers
+
+• `Optional` **headers**: [`HeaderCollection`](../wiki/v2-Home#headercollection)
+
+Headers to supply with a request. These headers will override configuraiton headers if the identical ones were set.
+
+#### Inherited from
+
+[CRUDRequest](../wiki/CRUDRequest).[headers](../wiki/CRUDRequest#headers)
 
 ___
 

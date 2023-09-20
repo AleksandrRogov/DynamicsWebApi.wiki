@@ -92,7 +92,7 @@ ___
 
 ### autocomplete
 
-• **autocomplete**: [`AutocompleteFunction`](../wiki/v2-Home#autocompletefunction)
+• **autocomplete**: `AutocompleteFunction`
 
 Provides autocompletion of input as the user enters text into a form field.
 
@@ -104,7 +104,7 @@ ___
 
 ### callAction
 
-• **callAction**: [`CallAction`](../wiki/v2-Home#callaction)
+• **callAction**: `CallAction`
 
 Calls a Web API action
 
@@ -116,7 +116,7 @@ ___
 
 ### callFunction
 
-• **callFunction**: [`CallFunction`](../wiki/v2-Home#callfunction)
+• **callFunction**: `CallFunction`
 
 Calls a Web API function
 
@@ -128,7 +128,7 @@ ___
 
 ### search
 
-• **search**: [`SearchFunction`](../wiki/v2-Home#searchfunction)
+• **search**: `SearchFunction`
 
 Provides a search results page.
 
@@ -140,7 +140,7 @@ ___
 
 ### suggest
 
-• **suggest**: [`SuggestFunction`](../wiki/v2-Home#suggestfunction)
+• **suggest**: `SuggestFunction`
 
 Provides suggestions as the user enters text into a form field.
 
@@ -711,7 +711,7 @@ ___
 
 ▸ **retrieveCsdlMetadata**(`request?`): `Promise`<`string`\>
 
-Retrieves CSDL Document Metadata
+Retrieves a CSDL Document Metadata
 
 #### Parameters
 
@@ -723,7 +723,7 @@ Retrieves CSDL Document Metadata
 
 `Promise`<`string`\>
 
-Unformatted and unparsed CSDL $metadata document.
+A raw CSDL $metadata document.
 
 ___
 

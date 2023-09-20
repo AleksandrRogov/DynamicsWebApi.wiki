@@ -13,6 +13,7 @@
 - [async](../wiki/CountAllRequest#async)
 - [collection](../wiki/CountAllRequest#collection)
 - [filter](../wiki/CountAllRequest#filter)
+- [headers](../wiki/CountAllRequest#headers)
 - [impersonate](../wiki/CountAllRequest#impersonate)
 - [impersonateAAD](../wiki/CountAllRequest#impersonateaad)
 - [inChangeSet](../wiki/CountAllRequest#inchangeset)
@@ -57,6 +58,18 @@ Use the $filter system query option to set criteria for which entities will be r
 #### Inherited from
 
 [CountRequest](../wiki/CountRequest).[filter](../wiki/CountRequest#filter)
+
+___
+
+### headers
+
+• `Optional` **headers**: [`HeaderCollection`](../wiki/v2-Home#headercollection)
+
+Headers to supply with a request. These headers will override configuraiton headers if the identical ones were set.
+
+#### Inherited from
+
+[CountRequest](../wiki/CountRequest).[headers](../wiki/CountRequest#headers)
 
 ___
 

@@ -14,6 +14,7 @@
 - [castType](../wiki/RetrieveRelationshipsRequest#casttype)
 - [expand](../wiki/RetrieveRelationshipsRequest#expand)
 - [filter](../wiki/RetrieveRelationshipsRequest#filter)
+- [headers](../wiki/RetrieveRelationshipsRequest#headers)
 - [impersonate](../wiki/RetrieveRelationshipsRequest#impersonate)
 - [impersonateAAD](../wiki/RetrieveRelationshipsRequest#impersonateaad)
 - [inChangeSet](../wiki/RetrieveRelationshipsRequest#inchangeset)
@@ -58,6 +59,18 @@ ___
 • `Optional` **filter**: `string`
 
 Use the $filter system query option to set criteria for which entities will be returned.
+
+___
+
+### headers
+
+• `Optional` **headers**: [`HeaderCollection`](../wiki/v2-Home#headercollection)
+
+Headers to supply with a request. These headers will override configuraiton headers if the identical ones were set.
+
+#### Inherited from
+
+[BaseRequest](../wiki/BaseRequest).[headers](../wiki/BaseRequest#headers)
 
 ___
 

@@ -53,6 +53,7 @@
 ### Properties
 
 - [async](../wiki/BaseRequest#async)
+- [headers](../wiki/BaseRequest#headers)
 - [impersonate](../wiki/BaseRequest#impersonate)
 - [impersonateAAD](../wiki/BaseRequest#impersonateaad)
 - [inChangeSet](../wiki/BaseRequest#inchangeset)
@@ -68,6 +69,14 @@
 • `Optional` **async**: `boolean`
 
 XHR requests only! Indicates whether the requests should be made synchronously or asynchronously.Default value is 'true'(asynchronously).
+
+___
+
+### headers
+
+• `Optional` **headers**: [`HeaderCollection`](../wiki/v2-Home#headercollection)
+
+Headers to supply with a request. These headers will override configuraiton headers if the identical ones were set.
 
 ___
 

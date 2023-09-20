@@ -13,6 +13,7 @@
 - [async](../wiki/FetchXmlRequest#async)
 - [collection](../wiki/FetchXmlRequest#collection)
 - [fetchXml](../wiki/FetchXmlRequest#fetchxml)
+- [headers](../wiki/FetchXmlRequest#headers)
 - [impersonate](../wiki/FetchXmlRequest#impersonate)
 - [impersonateAAD](../wiki/FetchXmlRequest#impersonateaad)
 - [inChangeSet](../wiki/FetchXmlRequest#inchangeset)
@@ -59,6 +60,18 @@ Sets FetchXML - a proprietary query language that provides capabilities to perfo
 #### Inherited from
 
 [FetchAllRequest](../wiki/FetchAllRequest).[fetchXml](../wiki/FetchAllRequest#fetchxml)
+
+___
+
+### headers
+
+• `Optional` **headers**: [`HeaderCollection`](../wiki/v2-Home#headercollection)
+
+Headers to supply with a request. These headers will override configuraiton headers if the identical ones were set.
+
+#### Inherited from
+
+[FetchAllRequest](../wiki/FetchAllRequest).[headers](../wiki/FetchAllRequest#headers)
 
 ___
 

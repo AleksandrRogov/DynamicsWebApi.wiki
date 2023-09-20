@@ -12,6 +12,7 @@
 
 - [async](../wiki/CreateGlobalOptionSetRequest#async)
 - [data](../wiki/CreateGlobalOptionSetRequest#data)
+- [headers](../wiki/CreateGlobalOptionSetRequest#headers)
 - [impersonate](../wiki/CreateGlobalOptionSetRequest#impersonate)
 - [impersonateAAD](../wiki/CreateGlobalOptionSetRequest#impersonateaad)
 - [inChangeSet](../wiki/CreateGlobalOptionSetRequest#inchangeset)
@@ -39,6 +40,18 @@ ___
 • **data**: `any`
 
 Global Option Set Definition.
+
+___
+
+### headers
+
+• `Optional` **headers**: [`HeaderCollection`](../wiki/v2-Home#headercollection)
+
+Headers to supply with a request. These headers will override configuraiton headers if the identical ones were set.
+
+#### Inherited from
+
+[BaseRequest](../wiki/BaseRequest).[headers](../wiki/BaseRequest#headers)
 
 ___
 

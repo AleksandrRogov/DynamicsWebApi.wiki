@@ -16,6 +16,7 @@
 
 - [async](../wiki/CreateRelationshipRequest#async)
 - [data](../wiki/CreateRelationshipRequest#data)
+- [headers](../wiki/CreateRelationshipRequest#headers)
 - [impersonate](../wiki/CreateRelationshipRequest#impersonate)
 - [impersonateAAD](../wiki/CreateRelationshipRequest#impersonateaad)
 - [inChangeSet](../wiki/CreateRelationshipRequest#inchangeset)
@@ -43,6 +44,18 @@ ___
 • **data**: `any`
 
 Relationship Definition.
+
+___
+
+### headers
+
+• `Optional` **headers**: [`HeaderCollection`](../wiki/v2-Home#headercollection)
+
+Headers to supply with a request. These headers will override configuraiton headers if the identical ones were set.
+
+#### Inherited from
+
+[BaseRequest](../wiki/BaseRequest).[headers](../wiki/BaseRequest#headers)
 
 ___
 

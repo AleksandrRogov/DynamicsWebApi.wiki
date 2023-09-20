@@ -14,6 +14,7 @@
 - [castType](../wiki/UpdateAttributeRequest#casttype)
 - [data](../wiki/UpdateAttributeRequest#data)
 - [entityKey](../wiki/UpdateAttributeRequest#entitykey)
+- [headers](../wiki/UpdateAttributeRequest#headers)
 - [impersonate](../wiki/UpdateAttributeRequest#impersonate)
 - [impersonateAAD](../wiki/UpdateAttributeRequest#impersonateaad)
 - [inChangeSet](../wiki/UpdateAttributeRequest#inchangeset)
@@ -66,6 +67,18 @@ An Entity MetadataId or Alternate Key (such as LogicalName).
 #### Inherited from
 
 [CreateAttributeRequest](../wiki/CreateAttributeRequest).[entityKey](../wiki/CreateAttributeRequest#entitykey)
+
+___
+
+### headers
+
+• `Optional` **headers**: [`HeaderCollection`](../wiki/v2-Home#headercollection)
+
+Headers to supply with a request. These headers will override configuraiton headers if the identical ones were set.
+
+#### Inherited from
+
+[CreateAttributeRequest](../wiki/CreateAttributeRequest).[headers](../wiki/CreateAttributeRequest#headers)
 
 ___
 

@@ -23,6 +23,7 @@
 - [data](../wiki/CreateRequest#data)
 - [duplicateDetection](../wiki/CreateRequest#duplicatedetection)
 - [expand](../wiki/CreateRequest#expand)
+- [headers](../wiki/CreateRequest#headers)
 - [impersonate](../wiki/CreateRequest#impersonate)
 - [impersonateAAD](../wiki/CreateRequest#impersonateaad)
 - [inChangeSet](../wiki/CreateRequest#inchangeset)
@@ -56,7 +57,7 @@ ___
 
 • `Optional` **bypassCustomPluginExecution**: `boolean`
 
-v.1.7.5+ If set to true, the request bypasses custom business logic, all synchronous plug-ins and real-time workflows are disabled. Check for special exceptions in Microsft Docs.
+If set to true, the request bypasses custom business logic, all synchronous plug-ins and real-time workflows are disabled. Check for special exceptions in Microsft Docs.
 
 ___
 
@@ -101,6 +102,18 @@ ___
 • `Optional` **expand**: [`Expand`](../wiki/Expand)[]
 
 An array of Expand Objects(described below the table) representing the $expand OData System Query Option value to control which related records are also returned.
+
+___
+
+### headers
+
+• `Optional` **headers**: [`HeaderCollection`](../wiki/v2-Home#headercollection)
+
+Headers to supply with a request. These headers will override configuraiton headers if the identical ones were set.
+
+#### Inherited from
+
+[CRUDRequest](../wiki/CRUDRequest).[headers](../wiki/CRUDRequest#headers)
 
 ___
 
@@ -192,7 +205,7 @@ ___
 
 • `Optional` **partitionId**: `string`
 
-v.1.7.7+ A unique partition key value of a logical partition for non-relational custom entity data stored in NoSql tables of Azure heterogenous storage.
+A unique partition key value of a logical partition for non-relational custom entity data stored in NoSql tables of Azure heterogenous storage.
 
 ___
 

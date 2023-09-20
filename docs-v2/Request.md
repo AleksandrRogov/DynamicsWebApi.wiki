@@ -32,6 +32,7 @@
 
 - [async](../wiki/Request#async)
 - [collection](../wiki/Request#collection)
+- [headers](../wiki/Request#headers)
 - [impersonate](../wiki/Request#impersonate)
 - [impersonateAAD](../wiki/Request#impersonateaad)
 - [inChangeSet](../wiki/Request#inchangeset)
@@ -59,6 +60,18 @@ ___
 • **collection**: `string`
 
 A name of the Entity Collection or Entity Logical name.
+
+___
+
+### headers
+
+• `Optional` **headers**: [`HeaderCollection`](../wiki/v2-Home#headercollection)
+
+Headers to supply with a request. These headers will override configuraiton headers if the identical ones were set.
+
+#### Inherited from
+
+[BaseRequest](../wiki/BaseRequest).[headers](../wiki/BaseRequest#headers)
 
 ___
 

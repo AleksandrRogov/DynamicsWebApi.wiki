@@ -15,6 +15,7 @@
 - [contentId](../wiki/UpdateSinglePropertyRequest#contentid)
 - [expand](../wiki/UpdateSinglePropertyRequest#expand)
 - [fieldValuePair](../wiki/UpdateSinglePropertyRequest#fieldvaluepair)
+- [headers](../wiki/UpdateSinglePropertyRequest#headers)
 - [ifmatch](../wiki/UpdateSinglePropertyRequest#ifmatch)
 - [impersonate](../wiki/UpdateSinglePropertyRequest#impersonate)
 - [impersonateAAD](../wiki/UpdateSinglePropertyRequest#impersonateaad)
@@ -79,6 +80,18 @@ Object with a logical name of the field as a key and a value to update with. Exa
 #### Index signature
 
 ▪ [key: `string`]: `any`
+
+___
+
+### headers
+
+• `Optional` **headers**: [`HeaderCollection`](../wiki/v2-Home#headercollection)
+
+Headers to supply with a request. These headers will override configuraiton headers if the identical ones were set.
+
+#### Inherited from
+
+[CRUDRequest](../wiki/CRUDRequest).[headers](../wiki/CRUDRequest#headers)
 
 ___
 

@@ -13,6 +13,7 @@
 - [async](../wiki/UpdateRelationshipRequest#async)
 - [castType](../wiki/UpdateRelationshipRequest#casttype)
 - [data](../wiki/UpdateRelationshipRequest#data)
+- [headers](../wiki/UpdateRelationshipRequest#headers)
 - [impersonate](../wiki/UpdateRelationshipRequest#impersonate)
 - [impersonateAAD](../wiki/UpdateRelationshipRequest#impersonateaad)
 - [inChangeSet](../wiki/UpdateRelationshipRequest#inchangeset)
@@ -53,6 +54,18 @@ Relationship Definition.
 #### Inherited from
 
 [CreateRelationshipRequest](../wiki/CreateRelationshipRequest).[data](../wiki/CreateRelationshipRequest#data)
+
+___
+
+### headers
+
+• `Optional` **headers**: [`HeaderCollection`](../wiki/v2-Home#headercollection)
+
+Headers to supply with a request. These headers will override configuraiton headers if the identical ones were set.
+
+#### Inherited from
+
+[CreateRelationshipRequest](../wiki/CreateRelationshipRequest).[headers](../wiki/CreateRelationshipRequest#headers)
 
 ___
 

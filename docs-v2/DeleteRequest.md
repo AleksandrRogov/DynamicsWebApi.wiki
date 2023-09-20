@@ -15,6 +15,7 @@
 - [collection](../wiki/DeleteRequest#collection)
 - [contentId](../wiki/DeleteRequest#contentid)
 - [fieldName](../wiki/DeleteRequest#fieldname)
+- [headers](../wiki/DeleteRequest#headers)
 - [ifmatch](../wiki/DeleteRequest#ifmatch)
 - [impersonate](../wiki/DeleteRequest#impersonate)
 - [impersonateAAD](../wiki/DeleteRequest#impersonateaad)
@@ -43,7 +44,7 @@ ___
 
 • `Optional` **bypassCustomPluginExecution**: `boolean`
 
-v.1.7.5+ If set to true, the request bypasses custom business logic, all synchronous plug-ins and real-time workflows are disabled. Check for special exceptions in Microsft Docs.
+If set to true, the request bypasses custom business logic, all synchronous plug-ins and real-time workflows are disabled. Check for special exceptions in Microsft Docs.
 
 ___
 
@@ -72,6 +73,18 @@ ___
 • `Optional` **fieldName**: `string`
 
 Field name that needs to be cleared (for example File Field)
+
+___
+
+### headers
+
+• `Optional` **headers**: [`HeaderCollection`](../wiki/v2-Home#headercollection)
+
+Headers to supply with a request. These headers will override configuraiton headers if the identical ones were set.
+
+#### Inherited from
+
+[CRUDRequest](../wiki/CRUDRequest).[headers](../wiki/CRUDRequest#headers)
 
 ___
 

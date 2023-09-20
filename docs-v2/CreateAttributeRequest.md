@@ -15,6 +15,7 @@
 - [async](../wiki/CreateAttributeRequest#async)
 - [data](../wiki/CreateAttributeRequest#data)
 - [entityKey](../wiki/CreateAttributeRequest#entitykey)
+- [headers](../wiki/CreateAttributeRequest#headers)
 - [impersonate](../wiki/CreateAttributeRequest#impersonate)
 - [impersonateAAD](../wiki/CreateAttributeRequest#impersonateaad)
 - [inChangeSet](../wiki/CreateAttributeRequest#inchangeset)
@@ -50,6 +51,18 @@ ___
 • **entityKey**: `string`
 
 An Entity MetadataId or Alternate Key (such as LogicalName).
+
+___
+
+### headers
+
+• `Optional` **headers**: [`HeaderCollection`](../wiki/v2-Home#headercollection)
+
+Headers to supply with a request. These headers will override configuraiton headers if the identical ones were set.
+
+#### Inherited from
+
+[BaseRequest](../wiki/BaseRequest).[headers](../wiki/BaseRequest#headers)
 
 ___
 

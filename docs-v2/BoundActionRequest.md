@@ -22,6 +22,7 @@
 - [actionName](../wiki/BoundActionRequest#actionname)
 - [async](../wiki/BoundActionRequest#async)
 - [collection](../wiki/BoundActionRequest#collection)
+- [headers](../wiki/BoundActionRequest#headers)
 - [impersonate](../wiki/BoundActionRequest#impersonate)
 - [impersonateAAD](../wiki/BoundActionRequest#impersonateaad)
 - [inChangeSet](../wiki/BoundActionRequest#inchangeset)
@@ -78,6 +79,18 @@ A name of the Entity Collection or Entity Logical name.
 #### Inherited from
 
 [Request](../wiki/Request).[collection](../wiki/Request#collection)
+
+___
+
+### headers
+
+• `Optional` **headers**: [`HeaderCollection`](../wiki/v2-Home#headercollection)
+
+Headers to supply with a request. These headers will override configuraiton headers if the identical ones were set.
+
+#### Inherited from
+
+[Request](../wiki/Request).[headers](../wiki/Request#headers)
 
 ___
 

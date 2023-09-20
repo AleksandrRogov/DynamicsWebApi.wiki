@@ -11,3 +11,5 @@
 ### accessToken
 
 • **accessToken**: `string`
+
+Access Token

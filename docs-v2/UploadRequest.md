@@ -15,6 +15,7 @@
 - [data](../wiki/UploadRequest#data)
 - [fieldName](../wiki/UploadRequest#fieldname)
 - [fileName](../wiki/UploadRequest#filename)
+- [headers](../wiki/UploadRequest#headers)
 - [impersonate](../wiki/UploadRequest#impersonate)
 - [impersonateAAD](../wiki/UploadRequest#impersonateaad)
 - [inChangeSet](../wiki/UploadRequest#inchangeset)
@@ -71,6 +72,18 @@ ___
 • **fileName**: `string`
 
 Name of the file
+
+___
+
+### headers
+
+• `Optional` **headers**: [`HeaderCollection`](../wiki/v2-Home#headercollection)
+
+Headers to supply with a request. These headers will override configuraiton headers if the identical ones were set.
+
+#### Inherited from
+
+[CRUDRequest](../wiki/CRUDRequest).[headers](../wiki/CRUDRequest#headers)
 
 ___
 

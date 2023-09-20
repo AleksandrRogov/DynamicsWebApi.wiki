@@ -15,6 +15,7 @@
 - [castType](../wiki/RetrieveAttributeRequest#casttype)
 - [entityKey](../wiki/RetrieveAttributeRequest#entitykey)
 - [expand](../wiki/RetrieveAttributeRequest#expand)
+- [headers](../wiki/RetrieveAttributeRequest#headers)
 - [impersonate](../wiki/RetrieveAttributeRequest#impersonate)
 - [impersonateAAD](../wiki/RetrieveAttributeRequest#impersonateaad)
 - [inChangeSet](../wiki/RetrieveAttributeRequest#inchangeset)
@@ -67,6 +68,18 @@ ___
 • `Optional` **expand**: [`Expand`](../wiki/Expand)[]
 
 An array of Expand Objects(described below the table) representing the $expand OData System Query Option value to control which related records are also returned.
+
+___
+
+### headers
+
+• `Optional` **headers**: [`HeaderCollection`](../wiki/v2-Home#headercollection)
+
+Headers to supply with a request. These headers will override configuraiton headers if the identical ones were set.
+
+#### Inherited from
+
+[BaseRequest](../wiki/BaseRequest).[headers](../wiki/BaseRequest#headers)
 
 ___
 

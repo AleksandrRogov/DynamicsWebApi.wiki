@@ -14,6 +14,7 @@
 
 - [async](../wiki/UnboundFunctionRequest#async)
 - [functionName](../wiki/UnboundFunctionRequest#functionname)
+- [headers](../wiki/UnboundFunctionRequest#headers)
 - [impersonate](../wiki/UnboundFunctionRequest#impersonate)
 - [impersonateAAD](../wiki/UnboundFunctionRequest#impersonateaad)
 - [inChangeSet](../wiki/UnboundFunctionRequest#inchangeset)
@@ -42,6 +43,18 @@ ___
 • **functionName**: `string`
 
 Name of the function.
+
+___
+
+### headers
+
+• `Optional` **headers**: [`HeaderCollection`](../wiki/v2-Home#headercollection)
+
+Headers to supply with a request. These headers will override configuraiton headers if the identical ones were set.
+
+#### Inherited from
+
+[BaseRequest](../wiki/BaseRequest).[headers](../wiki/BaseRequest#headers)
 
 ___
 

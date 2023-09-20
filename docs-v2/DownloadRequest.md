@@ -13,6 +13,7 @@
 - [async](../wiki/DownloadRequest#async)
 - [collection](../wiki/DownloadRequest#collection)
 - [fieldName](../wiki/DownloadRequest#fieldname)
+- [headers](../wiki/DownloadRequest#headers)
 - [impersonate](../wiki/DownloadRequest#impersonate)
 - [impersonateAAD](../wiki/DownloadRequest#impersonateaad)
 - [inChangeSet](../wiki/DownloadRequest#inchangeset)
@@ -53,6 +54,18 @@ ___
 • **fieldName**: `string`
 
 File Field Name
+
+___
+
+### headers
+
+• `Optional` **headers**: [`HeaderCollection`](../wiki/v2-Home#headercollection)
+
+Headers to supply with a request. These headers will override configuraiton headers if the identical ones were set.
+
+#### Inherited from
+
+[CRUDRequest](../wiki/CRUDRequest).[headers](../wiki/CRUDRequest#headers)
 
 ___
 

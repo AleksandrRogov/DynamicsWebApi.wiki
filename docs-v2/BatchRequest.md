@@ -12,6 +12,7 @@
 
 - [async](../wiki/BatchRequest#async)
 - [continueOnError](../wiki/BatchRequest#continueonerror)
+- [headers](../wiki/BatchRequest#headers)
 - [impersonate](../wiki/BatchRequest#impersonate)
 - [impersonateAAD](../wiki/BatchRequest#impersonateaad)
 - [inChangeSet](../wiki/BatchRequest#inchangeset)
@@ -37,6 +38,20 @@ ___
 ### continueOnError
 
 • `Optional` **continueOnError**: `boolean`
+
+Sets Prefer header to "odata.continue-on-error" that allows more requests be processed when errors occur. The batch request will return '200 OK' and individual response errors will be returned in the batch response body.
+
+___
+
+### headers
+
+• `Optional` **headers**: [`HeaderCollection`](../wiki/v2-Home#headercollection)
+
+Headers to supply with a request. These headers will override configuraiton headers if the identical ones were set.
+
+#### Inherited from
+
+[BaseRequest](../wiki/BaseRequest).[headers](../wiki/BaseRequest#headers)
 
 ___
 

@@ -13,6 +13,7 @@
 - [async](../wiki/RetrieveRequest#async)
 - [collection](../wiki/RetrieveRequest#collection)
 - [expand](../wiki/RetrieveRequest#expand)
+- [headers](../wiki/RetrieveRequest#headers)
 - [ifmatch](../wiki/RetrieveRequest#ifmatch)
 - [ifnonematch](../wiki/RetrieveRequest#ifnonematch)
 - [impersonate](../wiki/RetrieveRequest#impersonate)
@@ -63,6 +64,18 @@ ___
 • `Optional` **expand**: [`Expand`](../wiki/Expand)[]
 
 An array of Expand Objects(described below the table) representing the $expand OData System Query Option value to control which related records are also returned.
+
+___
+
+### headers
+
+• `Optional` **headers**: [`HeaderCollection`](../wiki/v2-Home#headercollection)
+
+Headers to supply with a request. These headers will override configuraiton headers if the identical ones were set.
+
+#### Inherited from
+
+[CRUDRequest](../wiki/CRUDRequest).[headers](../wiki/CRUDRequest#headers)
 
 ___
 
@@ -178,7 +191,7 @@ ___
 
 • `Optional` **partitionId**: `string`
 
-v.1.7.7+ A unique partition key value of a logical partition for non-relational custom entity data stored in NoSql tables of Azure heterogenous storage.
+A unique partition key value of a logical partition for non-relational custom entity data stored in NoSql tables of Azure heterogenous storage.
 
 ___
 

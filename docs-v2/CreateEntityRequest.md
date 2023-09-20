@@ -12,6 +12,7 @@
 
 - [async](../wiki/CreateEntityRequest#async)
 - [data](../wiki/CreateEntityRequest#data)
+- [headers](../wiki/CreateEntityRequest#headers)
 - [impersonate](../wiki/CreateEntityRequest#impersonate)
 - [impersonateAAD](../wiki/CreateEntityRequest#impersonateaad)
 - [inChangeSet](../wiki/CreateEntityRequest#inchangeset)
@@ -39,6 +40,18 @@ ___
 • **data**: `any`
 
 An object with properties corresponding to the logical name of entity attributes(exceptions are lookups and single-valued navigation properties).
+
+___
+
+### headers
+
+• `Optional` **headers**: [`HeaderCollection`](../wiki/v2-Home#headercollection)
+
+Headers to supply with a request. These headers will override configuraiton headers if the identical ones were set.
+
+#### Inherited from
+
+[BaseRequest](../wiki/BaseRequest).[headers](../wiki/BaseRequest#headers)
 
 ___
 

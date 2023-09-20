@@ -15,6 +15,7 @@
 - [async](../wiki/CountRequest#async)
 - [collection](../wiki/CountRequest#collection)
 - [filter](../wiki/CountRequest#filter)
+- [headers](../wiki/CountRequest#headers)
 - [impersonate](../wiki/CountRequest#impersonate)
 - [impersonateAAD](../wiki/CountRequest#impersonateaad)
 - [inChangeSet](../wiki/CountRequest#inchangeset)
@@ -54,6 +55,18 @@ ___
 • `Optional` **filter**: `string`
 
 Use the $filter system query option to set criteria for which entities will be returned.
+
+___
+
+### headers
+
+• `Optional` **headers**: [`HeaderCollection`](../wiki/v2-Home#headercollection)
+
+Headers to supply with a request. These headers will override configuraiton headers if the identical ones were set.
+
+#### Inherited from
+
+[Request](../wiki/Request).[headers](../wiki/Request#headers)
 
 ___
 

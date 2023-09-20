@@ -12,6 +12,7 @@
 
 - [addAnnotations](../wiki/CsdlMetadataRequest#addannotations)
 - [async](../wiki/CsdlMetadataRequest#async)
+- [headers](../wiki/CsdlMetadataRequest#headers)
 - [impersonate](../wiki/CsdlMetadataRequest#impersonate)
 - [impersonateAAD](../wiki/CsdlMetadataRequest#impersonateaad)
 - [inChangeSet](../wiki/CsdlMetadataRequest#inchangeset)
@@ -39,6 +40,18 @@ XHR requests only! Indicates whether the requests should be made synchronously o
 #### Inherited from
 
 [BaseRequest](../wiki/BaseRequest).[async](../wiki/BaseRequest#async)
+
+___
+
+### headers
+
+• `Optional` **headers**: [`HeaderCollection`](../wiki/v2-Home#headercollection)
+
+Headers to supply with a request. These headers will override configuraiton headers if the identical ones were set.
+
+#### Inherited from
+
+[BaseRequest](../wiki/BaseRequest).[headers](../wiki/BaseRequest#headers)
 
 ___
 

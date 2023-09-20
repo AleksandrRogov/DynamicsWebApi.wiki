@@ -5,6 +5,7 @@
 ### Properties
 
 - [dataApi](../wiki/Config#dataapi)
+- [headers](../wiki/Config#headers)
 - [impersonate](../wiki/Config#impersonate)
 - [impersonateAAD](../wiki/Config#impersonateaad)
 - [includeAnnotations](../wiki/Config#includeannotations)
@@ -24,6 +25,14 @@
 • `Optional` **dataApi**: [`ApiConfig`](../wiki/ApiConfig)
 
 Configuration object for Dataverse Web API (with path "data").
+
+___
+
+### headers
+
+• `Optional` **headers**: [`HeaderCollection`](../wiki/v2-Home#headercollection)
+
+Default headers to supply with each request.
 
 ___
 
@@ -61,7 +70,7 @@ ___
 
 ### onTokenRefresh
 
-• `Optional` **onTokenRefresh**: ``null`` \| () => `Promise`<`string` \| [`AccessToken`](../wiki/AccessToken)\>
+• `Optional` **onTokenRefresh**: ``null`` \| () => `Promise`<``null`` \| `string` \| [`AccessToken`](../wiki/AccessToken)\>
 
 A function that is called when a security token needs to be refreshed.
 
@@ -87,7 +96,7 @@ ___
 
 • `Optional` **searchApi**: [`ApiConfig`](../wiki/ApiConfig)
 
-Configuration object for Dataverse Search API (with path "search")
+Configuration object for Dataverse Search API (with path "search").
 
 ___
 

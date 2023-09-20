@@ -15,6 +15,7 @@
 - [async](../wiki/FetchAllRequest#async)
 - [collection](../wiki/FetchAllRequest#collection)
 - [fetchXml](../wiki/FetchAllRequest#fetchxml)
+- [headers](../wiki/FetchAllRequest#headers)
 - [impersonate](../wiki/FetchAllRequest#impersonate)
 - [impersonateAAD](../wiki/FetchAllRequest#impersonateaad)
 - [inChangeSet](../wiki/FetchAllRequest#inchangeset)
@@ -55,6 +56,18 @@ ___
 • **fetchXml**: `string`
 
 Sets FetchXML - a proprietary query language that provides capabilities to perform aggregation.
+
+___
+
+### headers
+
+• `Optional` **headers**: [`HeaderCollection`](../wiki/v2-Home#headercollection)
+
+Headers to supply with a request. These headers will override configuraiton headers if the identical ones were set.
+
+#### Inherited from
+
+[Request](../wiki/Request).[headers](../wiki/Request#headers)
 
 ___
 

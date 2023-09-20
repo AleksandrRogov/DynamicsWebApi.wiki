@@ -15,6 +15,7 @@
 - [entityKey](../wiki/RetrieveAttributesRequest#entitykey)
 - [expand](../wiki/RetrieveAttributesRequest#expand)
 - [filter](../wiki/RetrieveAttributesRequest#filter)
+- [headers](../wiki/RetrieveAttributesRequest#headers)
 - [impersonate](../wiki/RetrieveAttributesRequest#impersonate)
 - [impersonateAAD](../wiki/RetrieveAttributesRequest#impersonateaad)
 - [inChangeSet](../wiki/RetrieveAttributesRequest#inchangeset)
@@ -67,6 +68,18 @@ ___
 • `Optional` **filter**: `string`
 
 Use the $filter system query option to set criteria for which entities will be returned.
+
+___
+
+### headers
+
+• `Optional` **headers**: [`HeaderCollection`](../wiki/v2-Home#headercollection)
+
+Headers to supply with a request. These headers will override configuraiton headers if the identical ones were set.
+
+#### Inherited from
+
+[BaseRequest](../wiki/BaseRequest).[headers](../wiki/BaseRequest#headers)
 
 ___
 
