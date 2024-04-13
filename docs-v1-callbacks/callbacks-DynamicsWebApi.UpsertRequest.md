@@ -40,6 +40,7 @@
 - [partitionId](../wiki/callbacks-DynamicsWebApi.UpsertRequest#partitionid)
 - [returnRepresentation](../wiki/callbacks-DynamicsWebApi.UpsertRequest#returnrepresentation)
 - [select](../wiki/callbacks-DynamicsWebApi.UpsertRequest#select)
+- [skipNameCheck](../wiki/callbacks-DynamicsWebApi.UpsertRequest#skipnamecheck)
 - [timeout](../wiki/callbacks-DynamicsWebApi.UpsertRequest#timeout)
 - [token](../wiki/callbacks-DynamicsWebApi.UpsertRequest#token)
 
@@ -306,6 +307,18 @@ An Array(of Strings) representing the $select OData System Query Option to contr
 #### Inherited from
 
 [UpdateRequestBase](../wiki/callbacks-DynamicsWebApi.UpdateRequestBase).[select](../wiki/callbacks-DynamicsWebApi.UpdateRequestBase#select)
+
+___
+
+### skipNameCheck
+
+• `Optional` **skipNameCheck**: `boolean`
+
+Skips the collection name check in DynamicsWebApi.
+
+#### Inherited from
+
+[UpdateRequestBase](../wiki/callbacks-DynamicsWebApi.UpdateRequestBase).[skipNameCheck](../wiki/callbacks-DynamicsWebApi.UpdateRequestBase#skipnamecheck)
 
 ___
 

@@ -36,6 +36,7 @@
 - [navigationPropertyKey](../wiki/UpsertRequest#navigationpropertykey)
 - [noCache](../wiki/UpsertRequest#nocache)
 - [partitionId](../wiki/UpsertRequest#partitionid)
+- [queryParams](../wiki/UpsertRequest#queryparams)
 - [returnRepresentation](../wiki/UpsertRequest#returnrepresentation)
 - [select](../wiki/UpsertRequest#select)
 - [signal](../wiki/UpsertRequest#signal)
@@ -70,7 +71,7 @@ ___
 
 ### collection
 
-• **collection**: `string`
+• `Optional` **collection**: `string`
 
 A name of the Entity Collection or Entity Logical name.
 
@@ -277,6 +278,18 @@ A unique partition key value of a logical partition for non-relational custom en
 #### Inherited from
 
 [UpdateRequestBase](../wiki/UpdateRequestBase).[partitionId](../wiki/UpdateRequestBase#partitionid)
+
+___
+
+### queryParams
+
+• `Optional` **queryParams**: `string`[]
+
+Custom query parameters. Can be used to set parameter aliases for "$filter" and "$orderBy". Important! These parameters ARE NOT URI encoded!
+
+#### Inherited from
+
+[UpdateRequestBase](../wiki/UpdateRequestBase).[queryParams](../wiki/UpdateRequestBase#queryparams)
 
 ___
 

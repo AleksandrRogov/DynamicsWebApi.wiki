@@ -18,6 +18,7 @@
 - [impersonateAAD](../wiki/CountAllRequest#impersonateaad)
 - [inChangeSet](../wiki/CountAllRequest#inchangeset)
 - [noCache](../wiki/CountAllRequest#nocache)
+- [queryParams](../wiki/CountAllRequest#queryparams)
 - [select](../wiki/CountAllRequest#select)
 - [signal](../wiki/CountAllRequest#signal)
 - [timeout](../wiki/CountAllRequest#timeout)
@@ -43,7 +44,7 @@ ___
 
 A name of the Entity Collection or Entity Logical name.
 
-#### Inherited from
+#### Overrides
 
 [CountRequest](../wiki/CountRequest).[collection](../wiki/CountRequest#collection)
 
@@ -118,6 +119,18 @@ If set to 'true', DynamicsWebApi adds a request header 'Cache-Control: no-cache'
 #### Inherited from
 
 [CountRequest](../wiki/CountRequest).[noCache](../wiki/CountRequest#nocache)
+
+___
+
+### queryParams
+
+• `Optional` **queryParams**: `string`[]
+
+Custom query parameters. Can be used to set parameter aliases for "$filter" and "$orderBy". Important! These parameters ARE NOT URI encoded!
+
+#### Inherited from
+
+[CountRequest](../wiki/CountRequest).[queryParams](../wiki/CountRequest#queryparams)
 
 ___
 

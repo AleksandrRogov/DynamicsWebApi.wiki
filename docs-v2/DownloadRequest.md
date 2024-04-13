@@ -19,6 +19,7 @@
 - [inChangeSet](../wiki/DownloadRequest#inchangeset)
 - [key](../wiki/DownloadRequest#key)
 - [noCache](../wiki/DownloadRequest#nocache)
+- [queryParams](../wiki/DownloadRequest#queryparams)
 - [signal](../wiki/DownloadRequest#signal)
 - [timeout](../wiki/DownloadRequest#timeout)
 - [token](../wiki/DownloadRequest#token)
@@ -39,7 +40,7 @@ ___
 
 ### collection
 
-• **collection**: `string`
+• `Optional` **collection**: `string`
 
 A name of the Entity Collection or Entity Logical name.
 
@@ -126,6 +127,18 @@ If set to 'true', DynamicsWebApi adds a request header 'Cache-Control: no-cache'
 #### Inherited from
 
 [CRUDRequest](../wiki/CRUDRequest).[noCache](../wiki/CRUDRequest#nocache)
+
+___
+
+### queryParams
+
+• `Optional` **queryParams**: `string`[]
+
+Custom query parameters. Can be used to set parameter aliases for "$filter" and "$orderBy". Important! These parameters ARE NOT URI encoded!
+
+#### Inherited from
+
+[CRUDRequest](../wiki/CRUDRequest).[queryParams](../wiki/CRUDRequest#queryparams)
 
 ___
 

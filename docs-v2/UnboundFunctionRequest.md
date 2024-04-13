@@ -13,13 +13,17 @@
 ### Properties
 
 - [async](../wiki/UnboundFunctionRequest#async)
+- [filter](../wiki/UnboundFunctionRequest#filter)
 - [functionName](../wiki/UnboundFunctionRequest#functionname)
 - [headers](../wiki/UnboundFunctionRequest#headers)
 - [impersonate](../wiki/UnboundFunctionRequest#impersonate)
 - [impersonateAAD](../wiki/UnboundFunctionRequest#impersonateaad)
 - [inChangeSet](../wiki/UnboundFunctionRequest#inchangeset)
+- [name](../wiki/UnboundFunctionRequest#name)
 - [noCache](../wiki/UnboundFunctionRequest#nocache)
 - [parameters](../wiki/UnboundFunctionRequest#parameters)
+- [queryParams](../wiki/UnboundFunctionRequest#queryparams)
+- [select](../wiki/UnboundFunctionRequest#select)
 - [signal](../wiki/UnboundFunctionRequest#signal)
 - [timeout](../wiki/UnboundFunctionRequest#timeout)
 - [token](../wiki/UnboundFunctionRequest#token)
@@ -38,11 +42,23 @@ XHR requests only! Indicates whether the requests should be made synchronously o
 
 ___
 
+### filter
+
+• `Optional` **filter**: `string`
+
+Use the $filter system query option to set criteria for which entities will be returned.
+
+___
+
 ### functionName
 
-• **functionName**: `string`
+• `Optional` **functionName**: `string`
 
 Name of the function.
+
+**`Deprecated`**
+
+Use "name" parameter.
 
 ___
 
@@ -94,6 +110,14 @@ Indicates if an operation must be included in a Change Set or not. Works in Batc
 
 ___
 
+### name
+
+• `Optional` **name**: `string`
+
+Name of the function.
+
+___
+
 ### noCache
 
 • `Optional` **noCache**: `boolean`
@@ -111,6 +135,26 @@ ___
 • `Optional` **parameters**: `any`
 
 Function's input parameters. Example: { param1: "test", param2: 3 }.
+
+___
+
+### queryParams
+
+• `Optional` **queryParams**: `string`[]
+
+Custom query parameters. Can be used to set parameter aliases for "$filter" and "$orderBy". Important! These parameters ARE NOT URI encoded!
+
+#### Inherited from
+
+[BaseRequest](../wiki/BaseRequest).[queryParams](../wiki/BaseRequest#queryparams)
+
+___
+
+### select
+
+• `Optional` **select**: `string`[]
+
+An Array(of Strings) representing the $select OData System Query Option to control which attributes will be returned.
 
 ___
 

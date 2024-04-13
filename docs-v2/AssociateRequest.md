@@ -18,6 +18,7 @@
 - [inChangeSet](../wiki/AssociateRequest#inchangeset)
 - [noCache](../wiki/AssociateRequest#nocache)
 - [primaryKey](../wiki/AssociateRequest#primarykey)
+- [queryParams](../wiki/AssociateRequest#queryparams)
 - [relatedCollection](../wiki/AssociateRequest#relatedcollection)
 - [relatedKey](../wiki/AssociateRequest#relatedkey)
 - [relationshipName](../wiki/AssociateRequest#relationshipname)
@@ -41,7 +42,7 @@ ___
 
 ### collection
 
-• **collection**: `string`
+• `Optional` **collection**: `string`
 
 A name of the Entity Collection or Entity Logical name.
 
@@ -116,6 +117,18 @@ ___
 • **primaryKey**: `string`
 
 Primary entity record id/key.
+
+___
+
+### queryParams
+
+• `Optional` **queryParams**: `string`[]
+
+Custom query parameters. Can be used to set parameter aliases for "$filter" and "$orderBy". Important! These parameters ARE NOT URI encoded!
+
+#### Inherited from
+
+[Request](../wiki/Request).[queryParams](../wiki/Request#queryparams)
 
 ___
 

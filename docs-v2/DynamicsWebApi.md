@@ -573,7 +573,7 @@ ___
 
 ▸ **initializeInstance**(`config?`): [`DynamicsWebApi`](../wiki/DynamicsWebApi)
 
-Creates a new instance of DynamicsWebApi. If the config is not provided, it is copied from the current instance.
+Creates a new instance of DynamicsWebApi. If config is not provided, it is copied from a current instance.
 
 #### Parameters
 
@@ -585,7 +585,7 @@ Creates a new instance of DynamicsWebApi. If the config is not provided, it is c
 
 [`DynamicsWebApi`](../wiki/DynamicsWebApi)
 
-The new instance of a DynamicsWebApi
+A new instance of DynamicsWebApi
 
 ___
 

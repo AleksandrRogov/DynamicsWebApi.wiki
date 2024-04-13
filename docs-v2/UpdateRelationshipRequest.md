@@ -19,6 +19,7 @@
 - [inChangeSet](../wiki/UpdateRelationshipRequest#inchangeset)
 - [mergeLabels](../wiki/UpdateRelationshipRequest#mergelabels)
 - [noCache](../wiki/UpdateRelationshipRequest#nocache)
+- [queryParams](../wiki/UpdateRelationshipRequest#queryparams)
 - [signal](../wiki/UpdateRelationshipRequest#signal)
 - [timeout](../wiki/UpdateRelationshipRequest#timeout)
 - [token](../wiki/UpdateRelationshipRequest#token)
@@ -122,6 +123,18 @@ If set to 'true', DynamicsWebApi adds a request header 'Cache-Control: no-cache'
 #### Inherited from
 
 [CreateRelationshipRequest](../wiki/CreateRelationshipRequest).[noCache](../wiki/CreateRelationshipRequest#nocache)
+
+___
+
+### queryParams
+
+• `Optional` **queryParams**: `string`[]
+
+Custom query parameters. Can be used to set parameter aliases for "$filter" and "$orderBy". Important! These parameters ARE NOT URI encoded!
+
+#### Inherited from
+
+[CreateRelationshipRequest](../wiki/CreateRelationshipRequest).[queryParams](../wiki/CreateRelationshipRequest#queryparams)
 
 ___
 

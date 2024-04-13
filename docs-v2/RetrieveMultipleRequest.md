@@ -61,7 +61,7 @@ ___
 
 A name of the Entity Collection or Entity Logical name.
 
-#### Inherited from
+#### Overrides
 
 [Request](../wiki/Request).[collection](../wiki/Request#collection)
 
@@ -187,7 +187,11 @@ ___
 
 • `Optional` **queryParams**: `string`[]
 
-Additional query parameters that either have not been implemented yet or they are parameter aliases for "$filter" and "$orderBy". Important! These parameters ARE NOT URI encoded!
+Custom query parameters. Can be used to set parameter aliases for "$filter" and "$orderBy". Important! These parameters ARE NOT URI encoded!
+
+#### Inherited from
+
+[Request](../wiki/Request).[queryParams](../wiki/Request#queryparams)
 
 ___
 

@@ -28,6 +28,7 @@
 - [inChangeSet](../wiki/BoundActionRequest#inchangeset)
 - [key](../wiki/BoundActionRequest#key)
 - [noCache](../wiki/BoundActionRequest#nocache)
+- [queryParams](../wiki/BoundActionRequest#queryparams)
 - [signal](../wiki/BoundActionRequest#signal)
 - [timeout](../wiki/BoundActionRequest#timeout)
 - [token](../wiki/BoundActionRequest#token)
@@ -72,7 +73,7 @@ ___
 
 ### collection
 
-• **collection**: `string`
+• `Optional` **collection**: `string`
 
 A name of the Entity Collection or Entity Logical name.
 
@@ -147,6 +148,18 @@ If set to 'true', DynamicsWebApi adds a request header 'Cache-Control: no-cache'
 #### Inherited from
 
 [Request](../wiki/Request).[noCache](../wiki/Request#nocache)
+
+___
+
+### queryParams
+
+• `Optional` **queryParams**: `string`[]
+
+Custom query parameters. Can be used to set parameter aliases for "$filter" and "$orderBy". Important! These parameters ARE NOT URI encoded!
+
+#### Inherited from
+
+[Request](../wiki/Request).[queryParams](../wiki/Request#queryparams)
 
 ___
 

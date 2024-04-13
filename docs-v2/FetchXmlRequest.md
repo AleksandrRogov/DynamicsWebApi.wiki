@@ -21,6 +21,7 @@
 - [noCache](../wiki/FetchXmlRequest#nocache)
 - [pageNumber](../wiki/FetchXmlRequest#pagenumber)
 - [pagingCookie](../wiki/FetchXmlRequest#pagingcookie)
+- [queryParams](../wiki/FetchXmlRequest#queryparams)
 - [signal](../wiki/FetchXmlRequest#signal)
 - [timeout](../wiki/FetchXmlRequest#timeout)
 - [token](../wiki/FetchXmlRequest#token)
@@ -41,7 +42,7 @@ ___
 
 ### collection
 
-• **collection**: `string`
+• `Optional` **collection**: `string`
 
 A name of the Entity Collection or Entity Logical name.
 
@@ -148,6 +149,18 @@ ___
 • `Optional` **pagingCookie**: `string`
 
 Paging cookie. To retrive the first page, pagingCookie must be null.
+
+___
+
+### queryParams
+
+• `Optional` **queryParams**: `string`[]
+
+Custom query parameters. Can be used to set parameter aliases for "$filter" and "$orderBy". Important! These parameters ARE NOT URI encoded!
+
+#### Inherited from
+
+[FetchAllRequest](../wiki/FetchAllRequest).[queryParams](../wiki/FetchAllRequest#queryparams)
 
 ___
 

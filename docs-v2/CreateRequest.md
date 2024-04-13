@@ -33,6 +33,7 @@
 - [navigationPropertyKey](../wiki/CreateRequest#navigationpropertykey)
 - [noCache](../wiki/CreateRequest#nocache)
 - [partitionId](../wiki/CreateRequest#partitionid)
+- [queryParams](../wiki/CreateRequest#queryparams)
 - [returnRepresentation](../wiki/CreateRequest#returnrepresentation)
 - [select](../wiki/CreateRequest#select)
 - [signal](../wiki/CreateRequest#signal)
@@ -63,7 +64,7 @@ ___
 
 ### collection
 
-• **collection**: `string`
+• `Optional` **collection**: `string`
 
 A name of the Entity Collection or Entity Logical name.
 
@@ -206,6 +207,18 @@ ___
 • `Optional` **partitionId**: `string`
 
 A unique partition key value of a logical partition for non-relational custom entity data stored in NoSql tables of Azure heterogenous storage.
+
+___
+
+### queryParams
+
+• `Optional` **queryParams**: `string`[]
+
+Custom query parameters. Can be used to set parameter aliases for "$filter" and "$orderBy". Important! These parameters ARE NOT URI encoded!
+
+#### Inherited from
+
+[CRUDRequest](../wiki/CRUDRequest).[queryParams](../wiki/CRUDRequest#queryparams)
 
 ___
 

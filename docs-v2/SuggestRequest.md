@@ -17,6 +17,7 @@
 - [inChangeSet](../wiki/SuggestRequest#inchangeset)
 - [noCache](../wiki/SuggestRequest#nocache)
 - [query](../wiki/SuggestRequest#query)
+- [queryParams](../wiki/SuggestRequest#queryparams)
 - [signal](../wiki/SuggestRequest#signal)
 - [timeout](../wiki/SuggestRequest#timeout)
 - [token](../wiki/SuggestRequest#token)
@@ -100,6 +101,18 @@ ___
 • **query**: [`Suggest`](../wiki/Suggest)
 
 Suggestion query object
+
+___
+
+### queryParams
+
+• `Optional` **queryParams**: `string`[]
+
+Custom query parameters. Can be used to set parameter aliases for "$filter" and "$orderBy". Important! These parameters ARE NOT URI encoded!
+
+#### Inherited from
+
+[BaseRequest](../wiki/BaseRequest).[queryParams](../wiki/BaseRequest#queryparams)
 
 ___
 

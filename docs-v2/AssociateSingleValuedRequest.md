@@ -19,6 +19,7 @@
 - [navigationProperty](../wiki/AssociateSingleValuedRequest#navigationproperty)
 - [noCache](../wiki/AssociateSingleValuedRequest#nocache)
 - [primaryKey](../wiki/AssociateSingleValuedRequest#primarykey)
+- [queryParams](../wiki/AssociateSingleValuedRequest#queryparams)
 - [relatedCollection](../wiki/AssociateSingleValuedRequest#relatedcollection)
 - [relatedKey](../wiki/AssociateSingleValuedRequest#relatedkey)
 - [signal](../wiki/AssociateSingleValuedRequest#signal)
@@ -41,7 +42,7 @@ ___
 
 ### collection
 
-• **collection**: `string`
+• `Optional` **collection**: `string`
 
 A name of the Entity Collection or Entity Logical name.
 
@@ -124,6 +125,18 @@ ___
 • **primaryKey**: `string`
 
 Primary entity record id/key.
+
+___
+
+### queryParams
+
+• `Optional` **queryParams**: `string`[]
+
+Custom query parameters. Can be used to set parameter aliases for "$filter" and "$orderBy". Important! These parameters ARE NOT URI encoded!
+
+#### Inherited from
+
+[Request](../wiki/Request).[queryParams](../wiki/Request#queryparams)
 
 ___
 

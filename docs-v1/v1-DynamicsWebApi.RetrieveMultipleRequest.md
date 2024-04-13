@@ -27,6 +27,7 @@
 - [partitionId](../wiki/v1-DynamicsWebApi.RetrieveMultipleRequest#partitionid)
 - [queryParams](../wiki/v1-DynamicsWebApi.RetrieveMultipleRequest#queryparams)
 - [select](../wiki/v1-DynamicsWebApi.RetrieveMultipleRequest#select)
+- [skipNameCheck](../wiki/v1-DynamicsWebApi.RetrieveMultipleRequest#skipnamecheck)
 - [timeout](../wiki/v1-DynamicsWebApi.RetrieveMultipleRequest#timeout)
 - [token](../wiki/v1-DynamicsWebApi.RetrieveMultipleRequest#token)
 - [top](../wiki/v1-DynamicsWebApi.RetrieveMultipleRequest#top)
@@ -171,6 +172,18 @@ ___
 • `Optional` **select**: `string`[]
 
 An Array(of Strings) representing the $select OData System Query Option to control which attributes will be returned.
+
+___
+
+### skipNameCheck
+
+• `Optional` **skipNameCheck**: `boolean`
+
+Skips the collection name check in DynamicsWebApi.
+
+#### Inherited from
+
+[Request](../wiki/v1-DynamicsWebApi.Request).[skipNameCheck](../wiki/v1-DynamicsWebApi.Request#skipnamecheck)
 
 ___
 

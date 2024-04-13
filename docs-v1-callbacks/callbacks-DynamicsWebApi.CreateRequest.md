@@ -37,6 +37,7 @@
 - [partitionId](../wiki/callbacks-DynamicsWebApi.CreateRequest#partitionid)
 - [returnRepresentation](../wiki/callbacks-DynamicsWebApi.CreateRequest#returnrepresentation)
 - [select](../wiki/callbacks-DynamicsWebApi.CreateRequest#select)
+- [skipNameCheck](../wiki/callbacks-DynamicsWebApi.CreateRequest#skipnamecheck)
 - [timeout](../wiki/callbacks-DynamicsWebApi.CreateRequest#timeout)
 - [token](../wiki/callbacks-DynamicsWebApi.CreateRequest#token)
 
@@ -223,6 +224,18 @@ ___
 • `Optional` **select**: `string`[]
 
 An Array(of Strings) representing the $select OData System Query Option to control which attributes will be returned.
+
+___
+
+### skipNameCheck
+
+• `Optional` **skipNameCheck**: `boolean`
+
+Skips the collection name check in DynamicsWebApi.
+
+#### Inherited from
+
+[CRUDRequest](../wiki/callbacks-DynamicsWebApi.CRUDRequest).[skipNameCheck](../wiki/callbacks-DynamicsWebApi.CRUDRequest#skipnamecheck)
 
 ___
 

@@ -20,11 +20,25 @@
 
 ### Properties
 
+- [@odata.context](../wiki/MultipleResponse#@odata.context)
+- [@odata.count](../wiki/MultipleResponse#@odata.count)
 - [oDataContext](../wiki/MultipleResponse#odatacontext)
 - [oDataCount](../wiki/MultipleResponse#odatacount)
 - [value](../wiki/MultipleResponse#value)
 
 ## Properties
+
+### @odata.context
+
+• `Optional` **@odata.context**: `number`
+
+___
+
+### @odata.count
+
+• `Optional` **@odata.count**: `number`
+
+___
 
 ### oDataContext
 

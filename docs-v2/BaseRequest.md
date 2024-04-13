@@ -58,6 +58,7 @@
 - [impersonateAAD](../wiki/BaseRequest#impersonateaad)
 - [inChangeSet](../wiki/BaseRequest#inchangeset)
 - [noCache](../wiki/BaseRequest#nocache)
+- [queryParams](../wiki/BaseRequest#queryparams)
 - [signal](../wiki/BaseRequest#signal)
 - [timeout](../wiki/BaseRequest#timeout)
 - [token](../wiki/BaseRequest#token)
@@ -109,6 +110,14 @@ ___
 • `Optional` **noCache**: `boolean`
 
 If set to 'true', DynamicsWebApi adds a request header 'Cache-Control: no-cache'.Default value is 'false'.
+
+___
+
+### queryParams
+
+• `Optional` **queryParams**: `string`[]
+
+Custom query parameters. Can be used to set parameter aliases for "$filter" and "$orderBy". Important! These parameters ARE NOT URI encoded!
 
 ___
 

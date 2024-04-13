@@ -18,6 +18,8 @@
 
 - [@Microsoft.Dynamics.CRM.totalrecordcount](../wiki/FetchXmlResponse#@microsoft.dynamics.crm.totalrecordcount)
 - [@Microsoft.Dynamics.CRM.totalrecordcountlimitexceeded](../wiki/FetchXmlResponse#@microsoft.dynamics.crm.totalrecordcountlimitexceeded)
+- [@odata.context](../wiki/FetchXmlResponse#@odata.context)
+- [@odata.count](../wiki/FetchXmlResponse#@odata.count)
 - [PagingInfo](../wiki/FetchXmlResponse#paginginfo)
 - [oDataContext](../wiki/FetchXmlResponse#odatacontext)
 - [oDataCount](../wiki/FetchXmlResponse#odatacount)
@@ -34,6 +36,26 @@ ___
 ### @Microsoft.Dynamics.CRM.totalrecordcountlimitexceeded
 
 • `Optional` **@Microsoft.Dynamics.CRM.totalrecordcountlimitexceeded**: `boolean`
+
+___
+
+### @odata.context
+
+• `Optional` **@odata.context**: `number`
+
+#### Inherited from
+
+[MultipleResponse](../wiki/MultipleResponse).[@odata.context](../wiki/MultipleResponse#@odata.context)
+
+___
+
+### @odata.count
+
+• `Optional` **@odata.count**: `number`
+
+#### Inherited from
+
+[MultipleResponse](../wiki/MultipleResponse).[@odata.count](../wiki/MultipleResponse#@odata.count)
 
 ___
 

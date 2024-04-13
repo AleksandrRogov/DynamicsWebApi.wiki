@@ -18,6 +18,7 @@
 - [inChangeSet](../wiki/RetrieveEntityRequest#inchangeset)
 - [key](../wiki/RetrieveEntityRequest#key)
 - [noCache](../wiki/RetrieveEntityRequest#nocache)
+- [queryParams](../wiki/RetrieveEntityRequest#queryparams)
 - [select](../wiki/RetrieveEntityRequest#select)
 - [signal](../wiki/RetrieveEntityRequest#signal)
 - [timeout](../wiki/RetrieveEntityRequest#timeout)
@@ -110,6 +111,18 @@ If set to 'true', DynamicsWebApi adds a request header 'Cache-Control: no-cache'
 #### Inherited from
 
 [BaseRequest](../wiki/BaseRequest).[noCache](../wiki/BaseRequest#nocache)
+
+___
+
+### queryParams
+
+• `Optional` **queryParams**: `string`[]
+
+Custom query parameters. Can be used to set parameter aliases for "$filter" and "$orderBy". Important! These parameters ARE NOT URI encoded!
+
+#### Inherited from
+
+[BaseRequest](../wiki/BaseRequest).[queryParams](../wiki/BaseRequest#queryparams)
 
 ___
 

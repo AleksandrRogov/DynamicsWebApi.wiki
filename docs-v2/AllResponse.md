@@ -16,12 +16,34 @@
 
 ### Properties
 
+- [@odata.context](../wiki/AllResponse#@odata.context)
+- [@odata.count](../wiki/AllResponse#@odata.count)
 - [oDataContext](../wiki/AllResponse#odatacontext)
 - [oDataCount](../wiki/AllResponse#odatacount)
 - [oDataDeltaLink](../wiki/AllResponse#odatadeltalink)
 - [value](../wiki/AllResponse#value)
 
 ## Properties
+
+### @odata.context
+
+• `Optional` **@odata.context**: `number`
+
+#### Inherited from
+
+[MultipleResponse](../wiki/MultipleResponse).[@odata.context](../wiki/MultipleResponse#@odata.context)
+
+___
+
+### @odata.count
+
+• `Optional` **@odata.count**: `number`
+
+#### Inherited from
+
+[MultipleResponse](../wiki/MultipleResponse).[@odata.count](../wiki/MultipleResponse#@odata.count)
+
+___
 
 ### oDataContext
 

@@ -40,6 +40,7 @@
 - [partitionId](../wiki/v1-DynamicsWebApi.UpsertRequest#partitionid)
 - [returnRepresentation](../wiki/v1-DynamicsWebApi.UpsertRequest#returnrepresentation)
 - [select](../wiki/v1-DynamicsWebApi.UpsertRequest#select)
+- [skipNameCheck](../wiki/v1-DynamicsWebApi.UpsertRequest#skipnamecheck)
 - [timeout](../wiki/v1-DynamicsWebApi.UpsertRequest#timeout)
 - [token](../wiki/v1-DynamicsWebApi.UpsertRequest#token)
 
@@ -306,6 +307,18 @@ An Array(of Strings) representing the $select OData System Query Option to contr
 #### Inherited from
 
 [UpdateRequestBase](../wiki/v1-DynamicsWebApi.UpdateRequestBase).[select](../wiki/v1-DynamicsWebApi.UpdateRequestBase#select)
+
+___
+
+### skipNameCheck
+
+• `Optional` **skipNameCheck**: `boolean`
+
+Skips the collection name check in DynamicsWebApi.
+
+#### Inherited from
+
+[UpdateRequestBase](../wiki/v1-DynamicsWebApi.UpdateRequestBase).[skipNameCheck](../wiki/v1-DynamicsWebApi.UpdateRequestBase#skipnamecheck)
 
 ___
 

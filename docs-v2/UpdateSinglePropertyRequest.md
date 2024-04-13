@@ -23,6 +23,7 @@
 - [includeAnnotations](../wiki/UpdateSinglePropertyRequest#includeannotations)
 - [key](../wiki/UpdateSinglePropertyRequest#key)
 - [noCache](../wiki/UpdateSinglePropertyRequest#nocache)
+- [queryParams](../wiki/UpdateSinglePropertyRequest#queryparams)
 - [returnRepresentation](../wiki/UpdateSinglePropertyRequest#returnrepresentation)
 - [select](../wiki/UpdateSinglePropertyRequest#select)
 - [signal](../wiki/UpdateSinglePropertyRequest#signal)
@@ -45,7 +46,7 @@ ___
 
 ### collection
 
-• **collection**: `string`
+• `Optional` **collection**: `string`
 
 A name of the Entity Collection or Entity Logical name.
 
@@ -168,6 +169,18 @@ If set to 'true', DynamicsWebApi adds a request header 'Cache-Control: no-cache'
 #### Inherited from
 
 [CRUDRequest](../wiki/CRUDRequest).[noCache](../wiki/CRUDRequest#nocache)
+
+___
+
+### queryParams
+
+• `Optional` **queryParams**: `string`[]
+
+Custom query parameters. Can be used to set parameter aliases for "$filter" and "$orderBy". Important! These parameters ARE NOT URI encoded!
+
+#### Inherited from
+
+[CRUDRequest](../wiki/CRUDRequest).[queryParams](../wiki/CRUDRequest#queryparams)
 
 ___
 

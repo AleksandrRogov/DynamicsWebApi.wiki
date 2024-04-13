@@ -24,6 +24,7 @@
 - [key](../wiki/callbacks-DynamicsWebApi.DeleteRequest#key)
 - [noCache](../wiki/callbacks-DynamicsWebApi.DeleteRequest#nocache)
 - [partitionId](../wiki/callbacks-DynamicsWebApi.DeleteRequest#partitionid)
+- [skipNameCheck](../wiki/callbacks-DynamicsWebApi.DeleteRequest#skipnamecheck)
 - [timeout](../wiki/callbacks-DynamicsWebApi.DeleteRequest#timeout)
 - [token](../wiki/callbacks-DynamicsWebApi.DeleteRequest#token)
 
@@ -152,6 +153,18 @@ ___
 • `Optional` **partitionId**: `string`
 
 v.1.7.7+ A unique partition key value of a logical partition for non-relational custom entity data stored in NoSql tables of Azure heterogenous storage.
+
+___
+
+### skipNameCheck
+
+• `Optional` **skipNameCheck**: `boolean`
+
+Skips the collection name check in DynamicsWebApi.
+
+#### Inherited from
+
+[CRUDRequest](../wiki/callbacks-DynamicsWebApi.CRUDRequest).[skipNameCheck](../wiki/callbacks-DynamicsWebApi.CRUDRequest#skipnamecheck)
 
 ___
 

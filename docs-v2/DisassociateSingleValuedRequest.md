@@ -19,6 +19,7 @@
 - [navigationProperty](../wiki/DisassociateSingleValuedRequest#navigationproperty)
 - [noCache](../wiki/DisassociateSingleValuedRequest#nocache)
 - [primaryKey](../wiki/DisassociateSingleValuedRequest#primarykey)
+- [queryParams](../wiki/DisassociateSingleValuedRequest#queryparams)
 - [signal](../wiki/DisassociateSingleValuedRequest#signal)
 - [timeout](../wiki/DisassociateSingleValuedRequest#timeout)
 - [token](../wiki/DisassociateSingleValuedRequest#token)
@@ -39,7 +40,7 @@ ___
 
 ### collection
 
-• **collection**: `string`
+• `Optional` **collection**: `string`
 
 A name of the Entity Collection or Entity Logical name.
 
@@ -122,6 +123,18 @@ ___
 • **primaryKey**: `string`
 
 Primary entity record id/key.
+
+___
+
+### queryParams
+
+• `Optional` **queryParams**: `string`[]
+
+Custom query parameters. Can be used to set parameter aliases for "$filter" and "$orderBy". Important! These parameters ARE NOT URI encoded!
+
+#### Inherited from
+
+[Request](../wiki/Request).[queryParams](../wiki/Request#queryparams)
 
 ___
 

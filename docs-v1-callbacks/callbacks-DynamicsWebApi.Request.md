@@ -21,6 +21,7 @@
 - [impersonate](../wiki/callbacks-DynamicsWebApi.Request#impersonate)
 - [impersonateAAD](../wiki/callbacks-DynamicsWebApi.Request#impersonateaad)
 - [noCache](../wiki/callbacks-DynamicsWebApi.Request#nocache)
+- [skipNameCheck](../wiki/callbacks-DynamicsWebApi.Request#skipnamecheck)
 - [timeout](../wiki/callbacks-DynamicsWebApi.Request#timeout)
 - [token](../wiki/callbacks-DynamicsWebApi.Request#token)
 
@@ -79,6 +80,14 @@ If set to 'true', DynamicsWebApi adds a request header 'Cache-Control: no-cache'
 #### Inherited from
 
 [RequestBase](../wiki/callbacks-DynamicsWebApi.RequestBase).[noCache](../wiki/callbacks-DynamicsWebApi.RequestBase#nocache)
+
+___
+
+### skipNameCheck
+
+• `Optional` **skipNameCheck**: `boolean`
+
+Skips the collection name check in DynamicsWebApi.
 
 ___
 

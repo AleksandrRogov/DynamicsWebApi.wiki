@@ -14,14 +14,18 @@
 
 - [async](../wiki/BoundFunctionRequest#async)
 - [collection](../wiki/BoundFunctionRequest#collection)
+- [filter](../wiki/BoundFunctionRequest#filter)
 - [functionName](../wiki/BoundFunctionRequest#functionname)
 - [headers](../wiki/BoundFunctionRequest#headers)
 - [impersonate](../wiki/BoundFunctionRequest#impersonate)
 - [impersonateAAD](../wiki/BoundFunctionRequest#impersonateaad)
 - [inChangeSet](../wiki/BoundFunctionRequest#inchangeset)
 - [key](../wiki/BoundFunctionRequest#key)
+- [name](../wiki/BoundFunctionRequest#name)
 - [noCache](../wiki/BoundFunctionRequest#nocache)
 - [parameters](../wiki/BoundFunctionRequest#parameters)
+- [queryParams](../wiki/BoundFunctionRequest#queryparams)
+- [select](../wiki/BoundFunctionRequest#select)
 - [signal](../wiki/BoundFunctionRequest#signal)
 - [timeout](../wiki/BoundFunctionRequest#timeout)
 - [token](../wiki/BoundFunctionRequest#token)
@@ -42,7 +46,7 @@ ___
 
 ### collection
 
-• **collection**: `string`
+• `Optional` **collection**: `string`
 
 A name of the Entity Collection or Entity Logical name.
 
@@ -52,11 +56,27 @@ A name of the Entity Collection or Entity Logical name.
 
 ___
 
+### filter
+
+• `Optional` **filter**: `string`
+
+Use the $filter system query option to set criteria for which entities will be returned.
+
+#### Inherited from
+
+[UnboundFunctionRequest](../wiki/UnboundFunctionRequest).[filter](../wiki/UnboundFunctionRequest#filter)
+
+___
+
 ### functionName
 
-• **functionName**: `string`
+• `Optional` **functionName**: `string`
 
 Name of the function.
+
+**`Deprecated`**
+
+Use "name" parameter.
 
 #### Inherited from
 
@@ -120,6 +140,18 @@ A String representing the GUID value for the record.
 
 ___
 
+### name
+
+• `Optional` **name**: `string`
+
+Name of the function.
+
+#### Inherited from
+
+[UnboundFunctionRequest](../wiki/UnboundFunctionRequest).[name](../wiki/UnboundFunctionRequest#name)
+
+___
+
 ### noCache
 
 • `Optional` **noCache**: `boolean`
@@ -141,6 +173,30 @@ Function's input parameters. Example: { param1: "test", param2: 3 }.
 #### Inherited from
 
 [UnboundFunctionRequest](../wiki/UnboundFunctionRequest).[parameters](../wiki/UnboundFunctionRequest#parameters)
+
+___
+
+### queryParams
+
+• `Optional` **queryParams**: `string`[]
+
+Custom query parameters. Can be used to set parameter aliases for "$filter" and "$orderBy". Important! These parameters ARE NOT URI encoded!
+
+#### Inherited from
+
+[Request](../wiki/Request).[queryParams](../wiki/Request#queryparams)
+
+___
+
+### select
+
+• `Optional` **select**: `string`[]
+
+An Array(of Strings) representing the $select OData System Query Option to control which attributes will be returned.
+
+#### Inherited from
+
+[UnboundFunctionRequest](../wiki/UnboundFunctionRequest).[select](../wiki/UnboundFunctionRequest#select)
 
 ___
 

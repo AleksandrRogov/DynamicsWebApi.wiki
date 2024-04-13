@@ -20,6 +20,7 @@
 - [inChangeSet](../wiki/UpdateAttributeRequest#inchangeset)
 - [mergeLabels](../wiki/UpdateAttributeRequest#mergelabels)
 - [noCache](../wiki/UpdateAttributeRequest#nocache)
+- [queryParams](../wiki/UpdateAttributeRequest#queryparams)
 - [signal](../wiki/UpdateAttributeRequest#signal)
 - [timeout](../wiki/UpdateAttributeRequest#timeout)
 - [token](../wiki/UpdateAttributeRequest#token)
@@ -135,6 +136,18 @@ If set to 'true', DynamicsWebApi adds a request header 'Cache-Control: no-cache'
 #### Inherited from
 
 [CreateAttributeRequest](../wiki/CreateAttributeRequest).[noCache](../wiki/CreateAttributeRequest#nocache)
+
+___
+
+### queryParams
+
+• `Optional` **queryParams**: `string`[]
+
+Custom query parameters. Can be used to set parameter aliases for "$filter" and "$orderBy". Important! These parameters ARE NOT URI encoded!
+
+#### Inherited from
+
+[CreateAttributeRequest](../wiki/CreateAttributeRequest).[queryParams](../wiki/CreateAttributeRequest#queryparams)
 
 ___
 

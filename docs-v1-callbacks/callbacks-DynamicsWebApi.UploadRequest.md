@@ -22,6 +22,7 @@
 - [impersonateAAD](../wiki/callbacks-DynamicsWebApi.UploadRequest#impersonateaad)
 - [key](../wiki/callbacks-DynamicsWebApi.UploadRequest#key)
 - [noCache](../wiki/callbacks-DynamicsWebApi.UploadRequest#nocache)
+- [skipNameCheck](../wiki/callbacks-DynamicsWebApi.UploadRequest#skipnamecheck)
 - [timeout](../wiki/callbacks-DynamicsWebApi.UploadRequest#timeout)
 - [token](../wiki/callbacks-DynamicsWebApi.UploadRequest#token)
 
@@ -134,6 +135,18 @@ If set to 'true', DynamicsWebApi adds a request header 'Cache-Control: no-cache'
 #### Inherited from
 
 [CRUDRequest](../wiki/callbacks-DynamicsWebApi.CRUDRequest).[noCache](../wiki/callbacks-DynamicsWebApi.CRUDRequest#nocache)
+
+___
+
+### skipNameCheck
+
+• `Optional` **skipNameCheck**: `boolean`
+
+Skips the collection name check in DynamicsWebApi.
+
+#### Inherited from
+
+[CRUDRequest](../wiki/callbacks-DynamicsWebApi.CRUDRequest).[skipNameCheck](../wiki/callbacks-DynamicsWebApi.CRUDRequest#skipnamecheck)
 
 ___
 
