@@ -1,7 +1,9 @@
-## dynamics-web-api-wiki
-
-- [Home](../wiki/callbacks-Home)
+## API
 
 ### Namespaces
 
-- [DynamicsWebApi](../wiki/callbacks-DynamicsWebApi)
+- [DynamicsWebApi](../wiki/callbacks-Namespace.DynamicsWebApi)
+
+### Classes
+
+- [DynamicsWebApi](../wiki/callbacks-Class.DynamicsWebApi)

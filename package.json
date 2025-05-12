@@ -4,30 +4,30 @@
   "description": "wiki",
   "main": "index.js",
   "dependencies": {
-    "jsdoc-to-markdown": "^8.0.0"
+    "jsdoc-to-markdown": "^9.1.1"
   },
   "devDependencies": {
-    "@types/node": "^20.4.2",
+    "@types/node": "^22.15.17",
     "rename-cli": "^6.2.1",
-    "replace-in-file": "^7.0.1",
-    "typedoc": "^0.24.8",
-    "typedoc-github-wiki-theme": "^1.1.0",
-    "typedoc-plugin-markdown": "^3.15.3",
-    "typescript": "^5.1.6"
+    "replace-in-file": "^8.3.0",
+    "typedoc": "^0.28.4",
+    "typedoc-github-wiki-theme": "^2.1.0",
+    "typedoc-plugin-markdown": "^4.6.3",
+    "typescript": "^5.8.3"
   },
   "scripts": {
     "doc": "npm run typedoc-v1 && npm run typedoc-v2",
     "typedoc-v1": "npm run typedoc-promises-v1 && npm run typedoc-callbacks-v1 && npm run typedoc-promises-v1-rename && npm run typedoc-callbacks-v1-rename && npm run typedoc-promises-v1-replace && npm run typedoc-callbacks-v1-replace",
     "typedoc-v2": "npm run typedoc-v2-doc && npm run typedoc-v2-rename && npm run typedoc-v2-replace",
-    "typedoc-v2-doc": "typedoc \"../DynamicsWebApi/src/dynamics-web-api.ts\" --plugin typedoc-plugin-markdown --plugin typedoc-github-wiki-theme --tsconfig \"../DynamicsWebApi/tsconfig.json\" --excludeExternals --excludePrivate --out docs-v2 --disableSources --readme none --entryDocument v2-dynamics-web-api.md",
+    "typedoc-v2-doc": "typedoc \"../DynamicsWebApi/src/dynamics-web-api.ts\" --plugin typedoc-plugin-markdown --plugin typedoc-github-wiki-theme --tsconfig \"../DynamicsWebApi/tsconfig.json\" --excludeExternals --excludePrivate --out docs-v2 --disableSources --readme none --entryFileName v2-dynamics-web-api.md",
     "typedoc-v2-rename": "cd docs-v2 && rname Home.md v2-{{f}}",
-    "typedoc-v2-replace": "replace-in-file --configFile replace-in-files-v2.js",
-    "typedoc-promises-v1": "typedoc \"./v1/dynamics-web-api.d.ts\" --plugin typedoc-plugin-markdown --plugin typedoc-github-wiki-theme --tsconfig \"./tsconfig.json\" --excludeExternals --exclude \"./v1/dynamics-web-api-callbacks.d.ts\" --out docs-v1 --disableSources --readme none --entryDocument v1-dynamics-web-api.md",
+    "typedoc-v2-replace": "replace-in-file --configFile replace-in-files-v2.json",
+    "typedoc-promises-v1": "typedoc \"./v1/dynamics-web-api.d.ts\" --plugin typedoc-plugin-markdown --plugin typedoc-github-wiki-theme --tsconfig \"./tsconfig.json\" --excludeExternals --exclude \"./v1/dynamics-web-api-callbacks.d.ts\" --out docs-v1 --disableSources --readme none --entryFileName v1-dynamics-web-api.md",
     "typedoc-promises-v1-rename": "cd docs-v1 && rname *.md v1-{{f}}",
-    "typedoc-promises-v1-replace": "replace-in-file --configFile replace-in-files.js",
-    "typedoc-callbacks-v1": "typedoc \"./v1/dynamics-web-api-callbacks.d.ts\" --plugin typedoc-plugin-markdown --plugin typedoc-github-wiki-theme --tsconfig \"./tsconfig.json\" --excludeExternals --exclude \"./v1/dynamics-web-api.d.ts\" --out docs-v1-callbacks --disableSources --readme none --entryDocument v1-dynamics-web-api-callbacks.md",
+    "typedoc-promises-v1-replace": "replace-in-file --configFile replace-in-files.json",
+    "typedoc-callbacks-v1": "typedoc \"./v1/dynamics-web-api-callbacks.d.ts\" --plugin typedoc-plugin-markdown --plugin typedoc-github-wiki-theme --tsconfig \"./tsconfig.json\" --excludeExternals --exclude \"./v1/dynamics-web-api.d.ts\" --out docs-v1-callbacks --disableSources --readme none --entryFileName v1-dynamics-web-api-callbacks.md",
     "typedoc-callbacks-v1-rename": "cd docs-v1-callbacks && rname *.md callbacks-{{f}}",
-    "typedoc-callbacks-v1-replace": "replace-in-file --configFile replace-in-files-callbacks.js",
+    "typedoc-callbacks-v1-replace": "replace-in-file --configFile replace-in-files-callbacks.json",
     "unused:doc": "npm run doc-promises && npm run doc-callbacks",
     "unused:doc-promises": "jsdoc2md ../DynamicsWebApi-v1/lib/dynamics-web-api.js > DynamicsWebApi-Promises-API.md",
     "unused:doc-callbacks": "jsdoc2md ../DynamicsWebApi-v1/lib/dynamics-web-api-callbacks.js > DynamicsWebApi-Callbacks-API.md",

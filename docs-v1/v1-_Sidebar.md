@@ -1,7 +1,9 @@
-## dynamics-web-api-wiki
-
-- [Home](../wiki/v1-Home)
+## API
 
 ### Namespaces
 
-- [DynamicsWebApi](../wiki/v1-DynamicsWebApi)
+- [DynamicsWebApi](../wiki/v1-Namespace.DynamicsWebApi)
+
+### Classes
+
+- [DynamicsWebApi](../wiki/v1-Class.DynamicsWebApi)
