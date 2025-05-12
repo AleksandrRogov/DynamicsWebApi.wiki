@@ -8,66 +8,18 @@
 
 ## Type Parameters
 
-### T
-
-`T`
+| Type Parameter |
+| ------ |
+| `T` |
 
 ## Properties
 
-### @Microsoft.Dynamics.CRM.totalrecordcount?
-
-> `optional` **totalrecordcount**: `number`
-
-***
-
-### @Microsoft.Dynamics.CRM.totalrecordcountlimitexceeded?
-
-> `optional` **totalrecordcountlimitexceeded**: `boolean`
-
-***
-
-### oDataContext?
-
-> `optional` **oDataContext**: `string`
-
-#### Inherited from
-
-[`MultipleResponse`](../wiki/v1-DynamicsWebApi.Interface.MultipleResponse).[`oDataContext`](../wiki/v1-DynamicsWebApi.Interface.MultipleResponse#odatacontext)
-
-***
-
-### oDataCount?
-
-> `optional` **oDataCount**: `number`
-
-#### Inherited from
-
-[`MultipleResponse`](../wiki/v1-DynamicsWebApi.Interface.MultipleResponse).[`oDataCount`](../wiki/v1-DynamicsWebApi.Interface.MultipleResponse#odatacount)
-
-***
-
-### oDataDeltaLink?
-
-> `optional` **oDataDeltaLink**: `string`
-
-@odata.deltaLink value
-
-***
-
-### oDataNextLink?
-
-> `optional` **oDataNextLink**: `string`
-
-@odata.nextLink value
-
-***
-
-### value
-
-> **value**: `T`[]
-
-Multiple respone entities
-
-#### Inherited from
-
-[`MultipleResponse`](../wiki/v1-DynamicsWebApi.Interface.MultipleResponse).[`value`](../wiki/v1-DynamicsWebApi.Interface.MultipleResponse#value)
+| Property | Type | Description | Inherited from |
+| ------ | ------ | ------ | ------ |
+| <a id="microsoftdynamicscrmtotalrecordcount"></a> `@Microsoft.Dynamics.CRM.totalrecordcount?` | `number` | - | - |
+| <a id="microsoftdynamicscrmtotalrecordcountlimitexceeded"></a> `@Microsoft.Dynamics.CRM.totalrecordcountlimitexceeded?` | `boolean` | - | - |
+| <a id="odatacontext"></a> `oDataContext?` | `string` | - | [`MultipleResponse`](../wiki/v1-DynamicsWebApi.Interface.MultipleResponse).[`oDataContext`](../wiki/v1-DynamicsWebApi.Interface.MultipleResponse#odatacontext) |
+| <a id="odatacount"></a> `oDataCount?` | `number` | - | [`MultipleResponse`](../wiki/v1-DynamicsWebApi.Interface.MultipleResponse).[`oDataCount`](../wiki/v1-DynamicsWebApi.Interface.MultipleResponse#odatacount) |
+| <a id="odatadeltalink"></a> `oDataDeltaLink?` | `string` | @odata.deltaLink value | - |
+| <a id="odatanextlink"></a> `oDataNextLink?` | `string` | @odata.nextLink value | - |
+| <a id="value"></a> `value` | `T`[] | Multiple respone entities | [`MultipleResponse`](../wiki/v1-DynamicsWebApi.Interface.MultipleResponse).[`value`](../wiki/v1-DynamicsWebApi.Interface.MultipleResponse#value) |

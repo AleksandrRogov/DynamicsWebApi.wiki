@@ -10,9 +10,9 @@ Callback with an acquired token called by DynamicsWebApi; "token" argument can b
 
 ## Parameters
 
-### token
-
-`any`
+| Parameter | Type |
+| ------ | ------ |
+| `token` | `any` |
 
 ## Returns
 

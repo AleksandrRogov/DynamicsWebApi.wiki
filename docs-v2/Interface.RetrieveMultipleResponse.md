@@ -8,98 +8,22 @@
 
 ## Type Parameters
 
-### TValue
-
-`TValue`
+| Type Parameter |
+| ------ |
+| `TValue` |
 
 ## Properties
 
-### @Microsoft.Dynamics.CRM.totalrecordcount?
-
-> `optional` **totalrecordcount**: `number`
-
-***
-
-### @Microsoft.Dynamics.CRM.totalrecordcountlimitexceeded?
-
-> `optional` **totalrecordcountlimitexceeded**: `boolean`
-
-***
-
-### @odata.context?
-
-> `optional` **context**: `number`
-
-#### Inherited from
-
-[`MultipleResponse`](../wiki/Interface.MultipleResponse).[`@odata.context`](../wiki/Interface.MultipleResponse#odatacontext)
-
-***
-
-### @odata.count?
-
-> `optional` **count**: `number`
-
-#### Inherited from
-
-[`MultipleResponse`](../wiki/Interface.MultipleResponse).[`@odata.count`](../wiki/Interface.MultipleResponse#odatacount)
-
-***
-
-### @odata.deltaLink?
-
-> `optional` **deltaLink**: `string`
-
-***
-
-### @odata.nextLink?
-
-> `optional` **nextLink**: `string`
-
-***
-
-### oDataContext?
-
-> `optional` **oDataContext**: `string`
-
-#### Inherited from
-
-[`MultipleResponse`](../wiki/Interface.MultipleResponse).[`oDataContext`](../wiki/Interface.MultipleResponse#odatacontext-1)
-
-***
-
-### oDataCount?
-
-> `optional` **oDataCount**: `number`
-
-#### Inherited from
-
-[`MultipleResponse`](../wiki/Interface.MultipleResponse).[`oDataCount`](../wiki/Interface.MultipleResponse#odatacount-1)
-
-***
-
-### oDataDeltaLink?
-
-> `optional` **oDataDeltaLink**: `string`
-
-@odata.deltaLink value
-
-***
-
-### oDataNextLink?
-
-> `optional` **oDataNextLink**: `string`
-
-@odata.nextLink value
-
-***
-
-### value
-
-> **value**: `TValue`[]
-
-Multiple respone entities
-
-#### Inherited from
-
-[`MultipleResponse`](../wiki/Interface.MultipleResponse).[`value`](../wiki/Interface.MultipleResponse#value)
+| Property | Type | Description | Inherited from |
+| ------ | ------ | ------ | ------ |
+| <a id="microsoftdynamicscrmtotalrecordcount"></a> `@Microsoft.Dynamics.CRM.totalrecordcount?` | `number` | - | - |
+| <a id="microsoftdynamicscrmtotalrecordcountlimitexceeded"></a> `@Microsoft.Dynamics.CRM.totalrecordcountlimitexceeded?` | `boolean` | - | - |
+| <a id="odatacontext"></a> `@odata.context?` | `number` | - | [`MultipleResponse`](../wiki/Interface.MultipleResponse).[`@odata.context`](../wiki/Interface.MultipleResponse#odatacontext) |
+| <a id="odatacount"></a> `@odata.count?` | `number` | - | [`MultipleResponse`](../wiki/Interface.MultipleResponse).[`@odata.count`](../wiki/Interface.MultipleResponse#odatacount) |
+| <a id="odatadeltalink"></a> `@odata.deltaLink?` | `string` | - | - |
+| <a id="odatanextlink"></a> `@odata.nextLink?` | `string` | - | - |
+| <a id="odatacontext-1"></a> `oDataContext?` | `string` | - | [`MultipleResponse`](../wiki/Interface.MultipleResponse).[`oDataContext`](../wiki/Interface.MultipleResponse#odatacontext-1) |
+| <a id="odatacount-1"></a> `oDataCount?` | `number` | - | [`MultipleResponse`](../wiki/Interface.MultipleResponse).[`oDataCount`](../wiki/Interface.MultipleResponse#odatacount-1) |
+| <a id="odatadeltalink-1"></a> `oDataDeltaLink?` | `string` | @odata.deltaLink value | - |
+| <a id="odatanextlink-1"></a> `oDataNextLink?` | `string` | @odata.nextLink value | - |
+| <a id="value"></a> `value` | `TValue`[] | Multiple respone entities | [`MultipleResponse`](../wiki/Interface.MultipleResponse).[`value`](../wiki/Interface.MultipleResponse#value) |

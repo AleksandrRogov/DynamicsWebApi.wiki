@@ -1,0 +1,17 @@
+{
+  "$schema": "https://typedoc-plugin-markdown.org/schema.json",
+  "entryPoints": ["./v1/dynamics-web-api-callbacks.d.ts"],
+  "out": "docs-v1-callbacks",
+  "plugin": ["typedoc-plugin-markdown", "typedoc-github-wiki-theme"],
+  "excludeExternals": true,
+  "excludePrivate": true,
+  "disableSources": true,
+  "readme": "none",
+  "entryFileName": "v1-dynamics-web-api-callbacks.md",
+  "exclude": ["./v1/dynamics-web-api.d.ts"],
+  "parametersFormat": "table",
+  "interfacePropertiesFormat": "table",
+  "classPropertiesFormat": "table",
+  "typeAliasPropertiesFormat": "table",
+  "typeDeclarationFormat": "table"
+}

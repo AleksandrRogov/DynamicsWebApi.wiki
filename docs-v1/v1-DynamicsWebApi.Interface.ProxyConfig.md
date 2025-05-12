@@ -4,28 +4,9 @@
 
 ## Properties
 
-### auth?
-
-> `optional` **auth**: `object`
-
-Basic authentication credentials
-
-#### password
-
-> **password**: `string`
-
-Password
-
-#### username
-
-> **username**: `string`
-
-Username
-
-***
-
-### url
-
-> **url**: `string`
-
-Proxy server url
+| Property | Type | Description |
+| ------ | ------ | ------ |
+| <a id="auth"></a> `auth?` | `object` | Basic authentication credentials |
+| `auth.password` | `string` | Password |
+| `auth.username` | `string` | Username |
+| <a id="url"></a> `url` | `string` | Proxy server url |

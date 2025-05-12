@@ -29,91 +29,16 @@
 
 ## Properties
 
-### async?
-
-> `optional` **async**: `boolean`
-
-XHR requests only! Indicates whether the requests should be made synchronously or asynchronously.Default value is 'true'(asynchronously).
-
-***
-
-### headers?
-
-> `optional` **headers**: [`HeaderCollection`](../wiki/TypeAlias.HeaderCollection)
-
-Headers to supply with a request. These headers will override configuraiton headers if the identical ones were set.
-
-***
-
-### impersonate?
-
-> `optional` **impersonate**: `string`
-
-Impersonates a user based on their systemuserid by adding "MSCRMCallerID" header.
-A String representing the GUID value for the Dynamics 365 systemuserid.
-
-***
-
-### impersonateAAD?
-
-> `optional` **impersonateAAD**: `string`
-
-Impersonates a user based on their Azure Active Directory (AAD) object id by passing that value along with the header "CallerObjectId". A String should represent a GUID value.
-
-***
-
-### inChangeSet?
-
-> `optional` **inChangeSet**: `boolean`
-
-Indicates if an operation must be included in a Change Set or not. Works in Batch Operations only.
-By default, it's "true", except for GET operations - they are not allowed in Change Sets.
-
-***
-
-### noCache?
-
-> `optional` **noCache**: `boolean`
-
-If set to 'true', DynamicsWebApi adds a request header 'Cache-Control: no-cache'.Default value is 'false'.
-
-***
-
-### queryParams?
-
-> `optional` **queryParams**: `string`[]
-
-Custom query parameters. Can be used to set parameter aliases for "$filter" and "$orderBy".
-Important! These parameters ARE NOT URI encoded!
-
-***
-
-### signal?
-
-> `optional` **signal**: `AbortSignal`
-
-The AbortSignal interface represents a signal object that allows you to communicate with a DOM request and abort it if required via an AbortController object.
-
-***
-
-### tag?
-
-> `optional` **tag**: `string`
-
-Use this parameter to include a shared variable value that is accessible within a plug-in.
-
-***
-
-### timeout?
-
-> `optional` **timeout**: `number`
-
-Sets a number of milliseconds before a request times out.
-
-***
-
-### token?
-
-> `optional` **token**: `string`
-
-Authorization Token. If set, onTokenRefresh will not be called.
+| Property | Type | Description |
+| ------ | ------ | ------ |
+| <a id="async"></a> `async?` | `boolean` | XHR requests only! Indicates whether the requests should be made synchronously or asynchronously.Default value is 'true'(asynchronously). |
+| <a id="headers"></a> `headers?` | [`HeaderCollection`](../wiki/TypeAlias.HeaderCollection) | Headers to supply with a request. These headers will override configuraiton headers if the identical ones were set. |
+| <a id="impersonate"></a> `impersonate?` | `string` | Impersonates a user based on their systemuserid by adding "MSCRMCallerID" header. A String representing the GUID value for the Dynamics 365 systemuserid. |
+| <a id="impersonateaad"></a> `impersonateAAD?` | `string` | Impersonates a user based on their Azure Active Directory (AAD) object id by passing that value along with the header "CallerObjectId". A String should represent a GUID value. |
+| <a id="inchangeset"></a> `inChangeSet?` | `boolean` | Indicates if an operation must be included in a Change Set or not. Works in Batch Operations only. By default, it's "true", except for GET operations - they are not allowed in Change Sets. |
+| <a id="nocache"></a> `noCache?` | `boolean` | If set to 'true', DynamicsWebApi adds a request header 'Cache-Control: no-cache'.Default value is 'false'. |
+| <a id="queryparams"></a> `queryParams?` | `string`[] | Custom query parameters. Can be used to set parameter aliases for "$filter" and "$orderBy". Important! These parameters ARE NOT URI encoded! |
+| <a id="signal"></a> `signal?` | `AbortSignal` | The AbortSignal interface represents a signal object that allows you to communicate with a DOM request and abort it if required via an AbortController object. |
+| <a id="tag"></a> `tag?` | `string` | Use this parameter to include a shared variable value that is accessible within a plug-in. |
+| <a id="timeout"></a> `timeout?` | `number` | Sets a number of milliseconds before a request times out. |
+| <a id="token"></a> `token?` | `string` | Authorization Token. If set, onTokenRefresh will not be called. |

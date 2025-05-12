@@ -9,48 +9,11 @@
 
 ## Properties
 
-### async?
-
-> `optional` **async**: `boolean`
-
-XHR requests only! Indicates whether the requests should be made synchronously or asynchronously.Default value is 'true'(asynchronously).
-
-***
-
-### impersonate?
-
-> `optional` **impersonate**: `string`
-
-Impersonates the user.A String representing the GUID value for the Dynamics 365 system user id.
-
-***
-
-### impersonateAAD?
-
-> `optional` **impersonateAAD**: `string`
-
-Impersonates the user.A String representing the GUID value for the Azure active directory object id.
-
-***
-
-### noCache?
-
-> `optional` **noCache**: `boolean`
-
-If set to 'true', DynamicsWebApi adds a request header 'Cache-Control: no-cache'.Default value is 'false'.
-
-***
-
-### timeout?
-
-> `optional` **timeout**: `number`
-
-Sets a number of milliseconds before a request times out.
-
-***
-
-### token?
-
-> `optional` **token**: `string`
-
-Authorization Token. If set, onTokenRefresh will not be called.
+| Property | Type | Description |
+| ------ | ------ | ------ |
+| <a id="async"></a> `async?` | `boolean` | XHR requests only! Indicates whether the requests should be made synchronously or asynchronously.Default value is 'true'(asynchronously). |
+| <a id="impersonate"></a> `impersonate?` | `string` | Impersonates the user.A String representing the GUID value for the Dynamics 365 system user id. |
+| <a id="impersonateaad"></a> `impersonateAAD?` | `string` | Impersonates the user.A String representing the GUID value for the Azure active directory object id. |
+| <a id="nocache"></a> `noCache?` | `boolean` | If set to 'true', DynamicsWebApi adds a request header 'Cache-Control: no-cache'.Default value is 'false'. |
+| <a id="timeout"></a> `timeout?` | `number` | Sets a number of milliseconds before a request times out. |
+| <a id="token"></a> `token?` | `string` | Authorization Token. If set, onTokenRefresh will not be called. |

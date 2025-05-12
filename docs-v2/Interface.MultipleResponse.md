@@ -10,38 +10,16 @@
 
 ## Type Parameters
 
-### TValue
-
-`TValue` = `any`
+| Type Parameter | Default type |
+| ------ | ------ |
+| `TValue` | `any` |
 
 ## Properties
 
-### @odata.context?
-
-> `optional` **context**: `number`
-
-***
-
-### @odata.count?
-
-> `optional` **count**: `number`
-
-***
-
-### oDataContext?
-
-> `optional` **oDataContext**: `string`
-
-***
-
-### oDataCount?
-
-> `optional` **oDataCount**: `number`
-
-***
-
-### value
-
-> **value**: `TValue`[]
-
-Multiple respone entities
+| Property | Type | Description |
+| ------ | ------ | ------ |
+| <a id="odatacontext"></a> `@odata.context?` | `number` | - |
+| <a id="odatacount"></a> `@odata.count?` | `number` | - |
+| <a id="odatacontext-1"></a> `oDataContext?` | `string` | - |
+| <a id="odatacount-1"></a> `oDataCount?` | `number` | - |
+| <a id="value"></a> `value` | `TValue`[] | Multiple respone entities |

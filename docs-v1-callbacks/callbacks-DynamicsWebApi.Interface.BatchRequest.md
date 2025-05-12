@@ -8,78 +8,12 @@
 
 ## Properties
 
-### async?
-
-> `optional` **async**: `boolean`
-
-XHR requests only! Indicates whether the requests should be made synchronously or asynchronously.Default value is 'true'(asynchronously).
-
-#### Inherited from
-
-[`RequestBase`](../wiki/callbacks-DynamicsWebApi.Interface.RequestBase).[`async`](../wiki/callbacks-DynamicsWebApi.Interface.RequestBase#async)
-
-***
-
-### continueOnError?
-
-> `optional` **continueOnError**: `boolean`
-
-***
-
-### impersonate?
-
-> `optional` **impersonate**: `string`
-
-Impersonates the user.A String representing the GUID value for the Dynamics 365 system user id.
-
-#### Inherited from
-
-[`RequestBase`](../wiki/callbacks-DynamicsWebApi.Interface.RequestBase).[`impersonate`](../wiki/callbacks-DynamicsWebApi.Interface.RequestBase#impersonate)
-
-***
-
-### impersonateAAD?
-
-> `optional` **impersonateAAD**: `string`
-
-Impersonates the user.A String representing the GUID value for the Azure active directory object id.
-
-#### Inherited from
-
-[`RequestBase`](../wiki/callbacks-DynamicsWebApi.Interface.RequestBase).[`impersonateAAD`](../wiki/callbacks-DynamicsWebApi.Interface.RequestBase#impersonateaad)
-
-***
-
-### noCache?
-
-> `optional` **noCache**: `boolean`
-
-If set to 'true', DynamicsWebApi adds a request header 'Cache-Control: no-cache'.Default value is 'false'.
-
-#### Inherited from
-
-[`RequestBase`](../wiki/callbacks-DynamicsWebApi.Interface.RequestBase).[`noCache`](../wiki/callbacks-DynamicsWebApi.Interface.RequestBase#nocache)
-
-***
-
-### timeout?
-
-> `optional` **timeout**: `number`
-
-Sets a number of milliseconds before a request times out.
-
-#### Inherited from
-
-[`RequestBase`](../wiki/callbacks-DynamicsWebApi.Interface.RequestBase).[`timeout`](../wiki/callbacks-DynamicsWebApi.Interface.RequestBase#timeout)
-
-***
-
-### token?
-
-> `optional` **token**: `string`
-
-Authorization Token. If set, onTokenRefresh will not be called.
-
-#### Inherited from
-
-[`RequestBase`](../wiki/callbacks-DynamicsWebApi.Interface.RequestBase).[`token`](../wiki/callbacks-DynamicsWebApi.Interface.RequestBase#token)
+| Property | Type | Description | Inherited from |
+| ------ | ------ | ------ | ------ |
+| <a id="async"></a> `async?` | `boolean` | XHR requests only! Indicates whether the requests should be made synchronously or asynchronously.Default value is 'true'(asynchronously). | [`RequestBase`](../wiki/callbacks-DynamicsWebApi.Interface.RequestBase).[`async`](../wiki/callbacks-DynamicsWebApi.Interface.RequestBase#async) |
+| <a id="continueonerror"></a> `continueOnError?` | `boolean` | - | - |
+| <a id="impersonate"></a> `impersonate?` | `string` | Impersonates the user.A String representing the GUID value for the Dynamics 365 system user id. | [`RequestBase`](../wiki/callbacks-DynamicsWebApi.Interface.RequestBase).[`impersonate`](../wiki/callbacks-DynamicsWebApi.Interface.RequestBase#impersonate) |
+| <a id="impersonateaad"></a> `impersonateAAD?` | `string` | Impersonates the user.A String representing the GUID value for the Azure active directory object id. | [`RequestBase`](../wiki/callbacks-DynamicsWebApi.Interface.RequestBase).[`impersonateAAD`](../wiki/callbacks-DynamicsWebApi.Interface.RequestBase#impersonateaad) |
+| <a id="nocache"></a> `noCache?` | `boolean` | If set to 'true', DynamicsWebApi adds a request header 'Cache-Control: no-cache'.Default value is 'false'. | [`RequestBase`](../wiki/callbacks-DynamicsWebApi.Interface.RequestBase).[`noCache`](../wiki/callbacks-DynamicsWebApi.Interface.RequestBase#nocache) |
+| <a id="timeout"></a> `timeout?` | `number` | Sets a number of milliseconds before a request times out. | [`RequestBase`](../wiki/callbacks-DynamicsWebApi.Interface.RequestBase).[`timeout`](../wiki/callbacks-DynamicsWebApi.Interface.RequestBase#timeout) |
+| <a id="token"></a> `token?` | `string` | Authorization Token. If set, onTokenRefresh will not be called. | [`RequestBase`](../wiki/callbacks-DynamicsWebApi.Interface.RequestBase).[`token`](../wiki/callbacks-DynamicsWebApi.Interface.RequestBase#token) |

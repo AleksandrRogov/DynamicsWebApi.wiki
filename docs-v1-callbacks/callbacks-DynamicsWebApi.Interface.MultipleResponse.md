@@ -10,26 +10,14 @@
 
 ## Type Parameters
 
-### T
-
-`T` = `any`
+| Type Parameter | Default type |
+| ------ | ------ |
+| `T` | `any` |
 
 ## Properties
 
-### oDataContext?
-
-> `optional` **oDataContext**: `string`
-
-***
-
-### oDataCount?
-
-> `optional` **oDataCount**: `number`
-
-***
-
-### value?
-
-> `optional` **value**: `T`[]
-
-Multiple respone entities
+| Property | Type | Description |
+| ------ | ------ | ------ |
+| <a id="odatacontext"></a> `oDataContext?` | `string` | - |
+| <a id="odatacount"></a> `oDataCount?` | `number` | - |
+| <a id="value"></a> `value?` | `T`[] | Multiple respone entities |

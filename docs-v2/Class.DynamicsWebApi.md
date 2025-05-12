@@ -15,11 +15,9 @@ Initializes a new instance of DynamicsWebApi
 
 #### Parameters
 
-##### config?
-
-[`Config`](../wiki/Interface.Config)
-
-Configuration object
+| Parameter | Type | Description |
+| ------ | ------ | ------ |
+| `config?` | [`Config`](../wiki/Interface.Config) | Configuration object |
 
 #### Returns
 
@@ -27,141 +25,16 @@ Configuration object
 
 ## Properties
 
-### autocomplete
-
-> **autocomplete**: `AutocompleteFunction`
-
-Provides autocompletion of input as the user enters text into a form field.
-
-#### Param
-
-An object that represents all possible options for a current request.
-
-#### Returns
-
-Result of an autocomplete.
-
-***
-
-### callAction
-
-> **callAction**: `CallAction`
-
-Calls a Web API action
-
-#### Param
-
-An object that represents all possible options for a current request.
-
-#### Template
-
-Type of the response to be returned.
-
-#### Template
-
-Type of the action to be executed.
-
-#### Returns
-
-D365 Web Api Response
-
-***
-
-### callFunction
-
-> **callFunction**: `CallFunction`
-
-Calls a Web API function
-
-#### Param
-
-An object that represents all possible options for a current request.
-
-#### Template
-
-Type of the response to be returned.
-
-#### Returns
-
-D365 Web Api Response
-
-***
-
-### query
-
-> **query**: `QueryFunction`
-
-The query operation returns search results based on a search term.
-
-#### Param
-
-An object that represents all possible options for a current request.
-
-#### Returns
-
-Query result.
-
-***
-
-### ~~search~~
-
-> **search**: `SearchFunction`
-
-#### Deprecated
-
-Use "query" instead.
-Provides a search results page.
-
-#### Param
-
-An object that represents all possible options for a current request.
-
-#### Returns
-
-Search result.
-
-***
-
-### suggest
-
-> **suggest**: `SuggestFunction`
-
-Provides suggestions as the user enters text into a form field.
-
-#### Param
-
-An object that represents all possible options for a current request.
-
-#### Returns
-
-Suggestions result.
-
-***
-
-### Utility
-
-> **Utility**: `object`
-
-#### getCollectionName()
-
-> **getCollectionName**: (`entityName`) => `null` \| `string`
-
-Searches for a collection name by provided entity name in a cached entity metadata.
-The returned collection name can be null.
-
-##### Parameters
-
-###### entityName
-
-`string`
-
-entity name
-
-##### Returns
-
-`null` \| `string`
-
-collection name
+| Property | Type | Description |
+| ------ | ------ | ------ |
+| <a id="autocomplete"></a> `autocomplete` | `AutocompleteFunction` | Provides autocompletion of input as the user enters text into a form field. **Param** An object that represents all possible options for a current request. |
+| <a id="callaction"></a> `callAction` | `CallAction` | Calls a Web API action **Param** An object that represents all possible options for a current request. **Template** Type of the response to be returned. **Template** Type of the action to be executed. |
+| <a id="callfunction"></a> `callFunction` | `CallFunction` | Calls a Web API function **Param** An object that represents all possible options for a current request. **Template** Type of the response to be returned. |
+| <a id="query"></a> `query` | `QueryFunction` | The query operation returns search results based on a search term. **Param** An object that represents all possible options for a current request. |
+| <a id="search"></a> ~~`search`~~ | `SearchFunction` | **Deprecated** Use "query" instead. Provides a search results page. **Param** An object that represents all possible options for a current request. |
+| <a id="suggest"></a> `suggest` | `SuggestFunction` | Provides suggestions as the user enters text into a form field. **Param** An object that represents all possible options for a current request. |
+| <a id="utility"></a> `Utility` | `object` | - |
+| `Utility.getCollectionName` | (`entityName`) => `null` \| `string` | Searches for a collection name by provided entity name in a cached entity metadata. The returned collection name can be null. |
 
 ## Methods
 
@@ -173,11 +46,9 @@ Associate for a collection-valued navigation property. (1:N or N:N)
 
 #### Parameters
 
-##### request
-
-[`AssociateRequest`](../wiki/Interface.AssociateRequest)
-
-An object that represents all possible options for a current request.
+| Parameter | Type | Description |
+| ------ | ------ | ------ |
+| `request` | [`AssociateRequest`](../wiki/Interface.AssociateRequest) | An object that represents all possible options for a current request. |
 
 #### Returns
 
@@ -195,11 +66,9 @@ Associate for a single-valued navigation property. (1:N)
 
 #### Parameters
 
-##### request
-
-[`AssociateSingleValuedRequest`](../wiki/Interface.AssociateSingleValuedRequest)
-
-An object that represents all possible options for a current request.
+| Parameter | Type | Description |
+| ------ | ------ | ------ |
+| `request` | [`AssociateSingleValuedRequest`](../wiki/Interface.AssociateSingleValuedRequest) | An object that represents all possible options for a current request. |
 
 #### Returns
 
@@ -217,11 +86,9 @@ Cancels a background operation via the status monitor resource.
 
 #### Parameters
 
-##### backgroundOperationId
-
-`string`
-
-The ID of the background operation.
+| Parameter | Type | Description |
+| ------ | ------ | ------ |
+| `backgroundOperationId` | `string` | The ID of the background operation. |
 
 #### Returns
 
@@ -240,11 +107,9 @@ It is limited by the maximum number of entities that can be returned. Returns: N
 
 #### Parameters
 
-##### request
-
-[`CountRequest`](../wiki/Interface.CountRequest)
-
-An object that represents all possible options for a current request.
+| Parameter | Type | Description |
+| ------ | ------ | ------ |
+| `request` | [`CountRequest`](../wiki/Interface.CountRequest) | An object that represents all possible options for a current request. |
 
 #### Returns
 
@@ -262,11 +127,9 @@ Sends an asynchronous request to count records. Returns: Number
 
 #### Parameters
 
-##### request
-
-[`CountAllRequest`](../wiki/Interface.CountAllRequest)
-
-An object that represents all possible options for a current request.
+| Parameter | Type | Description |
+| ------ | ------ | ------ |
+| `request` | [`CountAllRequest`](../wiki/Interface.CountAllRequest) | An object that represents all possible options for a current request. |
 
 #### Returns
 
@@ -284,25 +147,16 @@ Sends an asynchronous request to create a new record.
 
 #### Type Parameters
 
-##### TData
-
-`TData` = `any`
-
-Type of the data to be created.
-
-##### TResponse
-
-`TResponse` = `TData`
-
-Type of the response to be returned.
+| Type Parameter | Default type | Description |
+| ------ | ------ | ------ |
+| `TData` | `any` | Type of the data to be created. |
+| `TResponse` | `TData` | Type of the response to be returned. |
 
 #### Parameters
 
-##### request
-
-[`CreateRequest`](../wiki/Interface.CreateRequest)\<`TData`\>
-
-An object that represents all possible options for a current request.
+| Parameter | Type | Description |
+| ------ | ------ | ------ |
+| `request` | [`CreateRequest`](../wiki/Interface.CreateRequest)\<`TData`\> | An object that represents all possible options for a current request. |
 
 #### Returns
 
@@ -339,19 +193,15 @@ Sends an asynchronous request to create an attribute.
 
 #### Type Parameters
 
-##### TResponse
-
-`TResponse` = `any`
-
-Type of the metadata to be returned.
+| Type Parameter | Default type | Description |
+| ------ | ------ | ------ |
+| `TResponse` | `any` | Type of the metadata to be returned. |
 
 #### Parameters
 
-##### request
-
-[`CreateAttributeRequest`](../wiki/Interface.CreateAttributeRequest)
-
-An object that represents all possible options for a current request.
+| Parameter | Type | Description |
+| ------ | ------ | ------ |
+| `request` | [`CreateAttributeRequest`](../wiki/Interface.CreateAttributeRequest) | An object that represents all possible options for a current request. |
 
 #### Returns
 
@@ -369,19 +219,15 @@ Sends an asynchronous request to create an entity definition.
 
 #### Type Parameters
 
-##### TResponse
-
-`TResponse` = `any`
-
-Type of the metadata to be returned.
+| Type Parameter | Default type | Description |
+| ------ | ------ | ------ |
+| `TResponse` | `any` | Type of the metadata to be returned. |
 
 #### Parameters
 
-##### request
-
-[`CreateEntityRequest`](../wiki/Interface.CreateEntityRequest)
-
-An object that represents all possible options for a current request.
+| Parameter | Type | Description |
+| ------ | ------ | ------ |
+| `request` | [`CreateEntityRequest`](../wiki/Interface.CreateEntityRequest) | An object that represents all possible options for a current request. |
 
 #### Returns
 
@@ -399,19 +245,15 @@ Sends an asynchronous request to create a Global Option Set definition
 
 #### Type Parameters
 
-##### TResponse
-
-`TResponse` = `any`
-
-Type of the metadata to be returned.
+| Type Parameter | Default type | Description |
+| ------ | ------ | ------ |
+| `TResponse` | `any` | Type of the metadata to be returned. |
 
 #### Parameters
 
-##### request
-
-[`CreateGlobalOptionSetRequest`](../wiki/Interface.CreateGlobalOptionSetRequest)
-
-An object that represents all possible options for a current request.
+| Parameter | Type | Description |
+| ------ | ------ | ------ |
+| `request` | [`CreateGlobalOptionSetRequest`](../wiki/Interface.CreateGlobalOptionSetRequest) | An object that represents all possible options for a current request. |
 
 #### Returns
 
@@ -429,19 +271,15 @@ Sends an asynchronous request to create a relationship definition.
 
 #### Type Parameters
 
-##### TResponse
-
-`TResponse` = `any`
-
-Type of the metadata to be returned.
+| Type Parameter | Default type | Description |
+| ------ | ------ | ------ |
+| `TResponse` | `any` | Type of the metadata to be returned. |
 
 #### Parameters
 
-##### request
-
-[`CreateRelationshipRequest`](../wiki/Interface.CreateRelationshipRequest)
-
-An object that represents all possible options for a current request.
+| Parameter | Type | Description |
+| ------ | ------ | ------ |
+| `request` | [`CreateRelationshipRequest`](../wiki/Interface.CreateRelationshipRequest) | An object that represents all possible options for a current request. |
 
 #### Returns
 
@@ -459,11 +297,9 @@ Sends an asynchronous request to delete a Global Option Set.
 
 #### Parameters
 
-##### request
-
-[`DeleteGlobalOptionSetRequest`](../wiki/Interface.DeleteGlobalOptionSetRequest)
-
-An object that represents all possible options for a current request.
+| Parameter | Type | Description |
+| ------ | ------ | ------ |
+| `request` | [`DeleteGlobalOptionSetRequest`](../wiki/Interface.DeleteGlobalOptionSetRequest) | An object that represents all possible options for a current request. |
 
 #### Returns
 
@@ -481,11 +317,9 @@ Sends an asynchronous request to delete a record.
 
 #### Parameters
 
-##### request
-
-[`DeleteRequest`](../wiki/Interface.DeleteRequest)
-
-An object that represents all possible options for a current request.
+| Parameter | Type | Description |
+| ------ | ------ | ------ |
+| `request` | [`DeleteRequest`](../wiki/Interface.DeleteRequest) | An object that represents all possible options for a current request. |
 
 #### Returns
 
@@ -503,11 +337,9 @@ Sends an asynchronous request to delete a relationship definition.
 
 #### Parameters
 
-##### request
-
-[`DeleteRelationshipRequest`](../wiki/Interface.DeleteRelationshipRequest)
-
-An object that represents all possible options for a current request.
+| Parameter | Type | Description |
+| ------ | ------ | ------ |
+| `request` | [`DeleteRelationshipRequest`](../wiki/Interface.DeleteRelationshipRequest) | An object that represents all possible options for a current request. |
 
 #### Returns
 
@@ -525,11 +357,9 @@ Disassociate for a collection-valued navigation property.
 
 #### Parameters
 
-##### request
-
-[`DisassociateRequest`](../wiki/Interface.DisassociateRequest)
-
-An object that represents all possible options for a current request.
+| Parameter | Type | Description |
+| ------ | ------ | ------ |
+| `request` | [`DisassociateRequest`](../wiki/Interface.DisassociateRequest) | An object that represents all possible options for a current request. |
 
 #### Returns
 
@@ -547,11 +377,9 @@ Removes a reference to an entity for a single-valued navigation property. (1:N)
 
 #### Parameters
 
-##### request
-
-[`DisassociateSingleValuedRequest`](../wiki/Interface.DisassociateSingleValuedRequest)
-
-An object that represents all possible options for a current request.
+| Parameter | Type | Description |
+| ------ | ------ | ------ |
+| `request` | [`DisassociateSingleValuedRequest`](../wiki/Interface.DisassociateSingleValuedRequest) | An object that represents all possible options for a current request. |
 
 #### Returns
 
@@ -569,11 +397,9 @@ Download a file from a File Attribute
 
 #### Parameters
 
-##### request
-
-[`DownloadRequest`](../wiki/Interface.DownloadRequest)
-
-An object that represents all possible options for a current request.
+| Parameter | Type | Description |
+| ------ | ------ | ------ |
+| `request` | [`DownloadRequest`](../wiki/Interface.DownloadRequest) | An object that represents all possible options for a current request. |
 
 #### Returns
 
@@ -589,11 +415,9 @@ Executes a batch request. Please call DynamicsWebApi.startBatch() first to start
 
 #### Parameters
 
-##### request?
-
-[`BatchRequest`](../wiki/Interface.BatchRequest)
-
-An object that represents all possible options for a current request.
+| Parameter | Type | Description |
+| ------ | ------ | ------ |
+| `request?` | [`BatchRequest`](../wiki/Interface.BatchRequest) | An object that represents all possible options for a current request. |
 
 #### Returns
 
@@ -611,19 +435,15 @@ Sends an asynchronous request to execute FetchXml to retrieve records. Returns: 
 
 #### Type Parameters
 
-##### TValue
-
-`TValue` = `any`
-
-Type of the item returned in the "value" array.
+| Type Parameter | Default type | Description |
+| ------ | ------ | ------ |
+| `TValue` | `any` | Type of the item returned in the "value" array. |
 
 #### Parameters
 
-##### request
-
-[`FetchXmlRequest`](../wiki/Interface.FetchXmlRequest)
-
-An object that represents all possible options for a current request.
+| Parameter | Type | Description |
+| ------ | ------ | ------ |
+| `request` | [`FetchXmlRequest`](../wiki/Interface.FetchXmlRequest) | An object that represents all possible options for a current request. |
 
 #### Returns
 
@@ -641,19 +461,15 @@ Sends an asynchronous request to execute FetchXml to retrieve all records.
 
 #### Type Parameters
 
-##### TValue
-
-`TValue` = `any`
-
-Type of the item returned in the "value" array.
+| Type Parameter | Default type | Description |
+| ------ | ------ | ------ |
+| `TValue` | `any` | Type of the item returned in the "value" array. |
 
 #### Parameters
 
-##### request
-
-[`FetchAllRequest`](../wiki/Interface.FetchAllRequest)
-
-An object that represents all possible options for a current request.
+| Parameter | Type | Description |
+| ------ | ------ | ------ |
+| `request` | [`FetchAllRequest`](../wiki/Interface.FetchAllRequest) | An object that represents all possible options for a current request. |
 
 #### Returns
 
@@ -671,11 +487,9 @@ Sends a request to the status monitor resource.
 
 #### Parameters
 
-##### backgroundOperationId
-
-`string`
-
-The ID of the background operation.
+| Parameter | Type | Description |
+| ------ | ------ | ------ |
+| `backgroundOperationId` | `string` | The ID of the background operation. |
 
 #### Returns
 
@@ -693,11 +507,9 @@ Creates a new instance of DynamicsWebApi. If config is not provided, it is copie
 
 #### Parameters
 
-##### config?
-
-[`Config`](../wiki/Interface.Config)
-
-configuration object.
+| Parameter | Type | Description |
+| ------ | ------ | ------ |
+| `config?` | [`Config`](../wiki/Interface.Config) | configuration object. |
 
 #### Returns
 
@@ -715,19 +527,15 @@ Sends an asynchronous request to retrieve a record.
 
 #### Type Parameters
 
-##### TResponse
-
-`TResponse` = `any`
-
-Type of the response to be returned.
+| Type Parameter | Default type | Description |
+| ------ | ------ | ------ |
+| `TResponse` | `any` | Type of the response to be returned. |
 
 #### Parameters
 
-##### request
-
-[`RetrieveRequest`](../wiki/Interface.RetrieveRequest)
-
-An object that represents all possible options for a current request.
+| Parameter | Type | Description |
+| ------ | ------ | ------ |
+| `request` | [`RetrieveRequest`](../wiki/Interface.RetrieveRequest) | An object that represents all possible options for a current request. |
 
 #### Returns
 
@@ -759,19 +567,15 @@ Sends an asynchronous request to retrieve all records.
 
 #### Type Parameters
 
-##### TValue
-
-`TValue` = `any`
-
-Type of the item returned in the "value" array.
+| Type Parameter | Default type | Description |
+| ------ | ------ | ------ |
+| `TValue` | `any` | Type of the item returned in the "value" array. |
 
 #### Parameters
 
-##### request
-
-[`RetrieveMultipleRequest`](../wiki/Interface.RetrieveMultipleRequest)
-
-An object that represents all possible options for a current request.
+| Parameter | Type | Description |
+| ------ | ------ | ------ |
+| `request` | [`RetrieveMultipleRequest`](../wiki/Interface.RetrieveMultipleRequest) | An object that represents all possible options for a current request. |
 
 #### Returns
 
@@ -789,19 +593,15 @@ Sends an asynchronous request to retrieve a specific attribute metadata for a sp
 
 #### Type Parameters
 
-##### TResponse
-
-`TResponse` = `any`
-
-Type of the metadata to be returned.
+| Type Parameter | Default type | Description |
+| ------ | ------ | ------ |
+| `TResponse` | `any` | Type of the metadata to be returned. |
 
 #### Parameters
 
-##### request
-
-[`RetrieveAttributeRequest`](../wiki/Interface.RetrieveAttributeRequest)
-
-An object that represents all possible options for a current request.
+| Parameter | Type | Description |
+| ------ | ------ | ------ |
+| `request` | [`RetrieveAttributeRequest`](../wiki/Interface.RetrieveAttributeRequest) | An object that represents all possible options for a current request. |
 
 #### Returns
 
@@ -819,19 +619,15 @@ Sends an asynchronous request to retrieve attribute metadata for a specified ent
 
 #### Type Parameters
 
-##### TValue
-
-`TValue` = `any`
-
-Type of the item returned in the "value" array.
+| Type Parameter | Default type | Description |
+| ------ | ------ | ------ |
+| `TValue` | `any` | Type of the item returned in the "value" array. |
 
 #### Parameters
 
-##### request
-
-[`RetrieveAttributesRequest`](../wiki/Interface.RetrieveAttributesRequest)
-
-An object that represents all possible options for a current request.
+| Parameter | Type | Description |
+| ------ | ------ | ------ |
+| `request` | [`RetrieveAttributesRequest`](../wiki/Interface.RetrieveAttributesRequest) | An object that represents all possible options for a current request. |
 
 #### Returns
 
@@ -849,11 +645,9 @@ Retrieves a CSDL Document Metadata
 
 #### Parameters
 
-##### request?
-
-[`CsdlMetadataRequest`](../wiki/Interface.CsdlMetadataRequest)
-
-An object that represents all possible options for a current request.
+| Parameter | Type | Description |
+| ------ | ------ | ------ |
+| `request?` | [`CsdlMetadataRequest`](../wiki/Interface.CsdlMetadataRequest) | An object that represents all possible options for a current request. |
 
 #### Returns
 
@@ -871,19 +665,15 @@ Sends an asynchronous request to retrieve entity definitions.
 
 #### Type Parameters
 
-##### TValue
-
-`TValue` = `any`
-
-Type of the item returned in the "value" array.
+| Type Parameter | Default type | Description |
+| ------ | ------ | ------ |
+| `TValue` | `any` | Type of the item returned in the "value" array. |
 
 #### Parameters
 
-##### request?
-
-[`RetrieveEntitiesRequest`](../wiki/Interface.RetrieveEntitiesRequest)
-
-An object that represents all possible options for a current request.
+| Parameter | Type | Description |
+| ------ | ------ | ------ |
+| `request?` | [`RetrieveEntitiesRequest`](../wiki/Interface.RetrieveEntitiesRequest) | An object that represents all possible options for a current request. |
 
 #### Returns
 
@@ -901,19 +691,15 @@ Sends an asynchronous request to retrieve a specific entity definition.
 
 #### Type Parameters
 
-##### TResponse
-
-`TResponse` = `any`
-
-Type of the metadata to be returned.
+| Type Parameter | Default type | Description |
+| ------ | ------ | ------ |
+| `TResponse` | `any` | Type of the metadata to be returned. |
 
 #### Parameters
 
-##### request
-
-[`RetrieveEntityRequest`](../wiki/Interface.RetrieveEntityRequest)
-
-An object that represents all possible options for a current request.
+| Parameter | Type | Description |
+| ------ | ------ | ------ |
+| `request` | [`RetrieveEntityRequest`](../wiki/Interface.RetrieveEntityRequest) | An object that represents all possible options for a current request. |
 
 #### Returns
 
@@ -931,19 +717,15 @@ Sends an asynchronous request to retrieve Global Option Set definitions.
 
 #### Type Parameters
 
-##### TResponse
-
-`TResponse` = `any`
-
-Type of the metadata to be returned.
+| Type Parameter | Default type | Description |
+| ------ | ------ | ------ |
+| `TResponse` | `any` | Type of the metadata to be returned. |
 
 #### Parameters
 
-##### request
-
-[`RetrieveGlobalOptionSetRequest`](../wiki/Interface.RetrieveGlobalOptionSetRequest)
-
-An object that represents all possible options for a current request.
+| Parameter | Type | Description |
+| ------ | ------ | ------ |
+| `request` | [`RetrieveGlobalOptionSetRequest`](../wiki/Interface.RetrieveGlobalOptionSetRequest) | An object that represents all possible options for a current request. |
 
 #### Returns
 
@@ -961,19 +743,15 @@ Sends an asynchronous request to retrieve Global Option Set definitions.
 
 #### Type Parameters
 
-##### TValue
-
-`TValue` = `any`
-
-Type of the item returned in the "value" array.
+| Type Parameter | Default type | Description |
+| ------ | ------ | ------ |
+| `TValue` | `any` | Type of the item returned in the "value" array. |
 
 #### Parameters
 
-##### request?
-
-[`RetrieveGlobalOptionSetsRequest`](../wiki/Interface.RetrieveGlobalOptionSetsRequest)
-
-An object that represents all possible options for a current request.
+| Parameter | Type | Description |
+| ------ | ------ | ------ |
+| `request?` | [`RetrieveGlobalOptionSetsRequest`](../wiki/Interface.RetrieveGlobalOptionSetsRequest) | An object that represents all possible options for a current request. |
 
 #### Returns
 
@@ -991,25 +769,16 @@ Sends an asynchronous request to retrieve records.
 
 #### Type Parameters
 
-##### TValue
-
-`TValue` = `any`
-
-Type of the item returned in the "value" array.
+| Type Parameter | Default type | Description |
+| ------ | ------ | ------ |
+| `TValue` | `any` | Type of the item returned in the "value" array. |
 
 #### Parameters
 
-##### request
-
-[`RetrieveMultipleRequest`](../wiki/Interface.RetrieveMultipleRequest)
-
-An object that represents all possible options for a current request.
-
-##### nextPageLink?
-
-`string`
-
-Use the value of the @odata.nextLink property with a new GET request to return the next page of data. Pass null to retrieveMultipleOptions.
+| Parameter | Type | Description |
+| ------ | ------ | ------ |
+| `request` | [`RetrieveMultipleRequest`](../wiki/Interface.RetrieveMultipleRequest) | An object that represents all possible options for a current request. |
+| `nextPageLink?` | `string` | Use the value of the @odata.nextLink property with a new GET request to return the next page of data. Pass null to retrieveMultipleOptions. |
 
 #### Returns
 
@@ -1027,19 +796,15 @@ Sends an asynchronous request to retrieve a specific relationship definition.
 
 #### Type Parameters
 
-##### TResponse
-
-`TResponse` = `any`
-
-Type of the metadata to be returned.
+| Type Parameter | Default type | Description |
+| ------ | ------ | ------ |
+| `TResponse` | `any` | Type of the metadata to be returned. |
 
 #### Parameters
 
-##### request
-
-[`RetrieveRelationshipRequest`](../wiki/Interface.RetrieveRelationshipRequest)
-
-An object that represents all possible options for a current request.
+| Parameter | Type | Description |
+| ------ | ------ | ------ |
+| `request` | [`RetrieveRelationshipRequest`](../wiki/Interface.RetrieveRelationshipRequest) | An object that represents all possible options for a current request. |
 
 #### Returns
 
@@ -1057,19 +822,15 @@ Sends an asynchronous request to retrieve relationship definitions.
 
 #### Type Parameters
 
-##### TValue
-
-`TValue` = `any`
-
-Type of the item returned in the "value" array.
+| Type Parameter | Default type | Description |
+| ------ | ------ | ------ |
+| `TValue` | `any` | Type of the item returned in the "value" array. |
 
 #### Parameters
 
-##### request?
-
-[`RetrieveRelationshipsRequest`](../wiki/Interface.RetrieveRelationshipsRequest)
-
-An object that represents all possible options for a current request.
+| Parameter | Type | Description |
+| ------ | ------ | ------ |
+| `request?` | [`RetrieveRelationshipsRequest`](../wiki/Interface.RetrieveRelationshipsRequest) | An object that represents all possible options for a current request. |
 
 #### Returns
 
@@ -1087,11 +848,9 @@ Merges provided configuration properties with an existing one.
 
 #### Parameters
 
-##### config
-
-[`Config`](../wiki/Interface.Config)
-
-Configuration
+| Parameter | Type | Description |
+| ------ | ------ | ------ |
+| `config` | [`Config`](../wiki/Interface.Config) | Configuration |
 
 #### Returns
 
@@ -1125,25 +884,16 @@ Sends an asynchronous request to update a record.
 
 #### Type Parameters
 
-##### TData
-
-`TData` = `any`
-
-Type of the data to be created.
-
-##### TResponse
-
-`TResponse` = `TData`
-
-Type of the response to be returned.
+| Type Parameter | Default type | Description |
+| ------ | ------ | ------ |
+| `TData` | `any` | Type of the data to be created. |
+| `TResponse` | `TData` | Type of the response to be returned. |
 
 #### Parameters
 
-##### request
-
-[`UpdateRequest`](../wiki/Interface.UpdateRequest)\<`TData`\>
-
-An object that represents all possible options for a current request.
+| Parameter | Type | Description |
+| ------ | ------ | ------ |
+| `request` | [`UpdateRequest`](../wiki/Interface.UpdateRequest)\<`TData`\> | An object that represents all possible options for a current request. |
 
 #### Returns
 
@@ -1161,19 +911,15 @@ Sends an asynchronous request to update an attribute.
 
 #### Type Parameters
 
-##### TResponse
-
-`TResponse` = `any`
-
-Type of the metadata to be returned.
+| Type Parameter | Default type | Description |
+| ------ | ------ | ------ |
+| `TResponse` | `any` | Type of the metadata to be returned. |
 
 #### Parameters
 
-##### request
-
-[`UpdateAttributeRequest`](../wiki/Interface.UpdateAttributeRequest)
-
-An object that represents all possible options for a current request.
+| Parameter | Type | Description |
+| ------ | ------ | ------ |
+| `request` | [`UpdateAttributeRequest`](../wiki/Interface.UpdateAttributeRequest) | An object that represents all possible options for a current request. |
 
 #### Returns
 
@@ -1191,19 +937,15 @@ Sends an asynchronous request to update an entity definition.
 
 #### Type Parameters
 
-##### TResponse
-
-`TResponse` = `any`
-
-Type of the metadata to be returned.
+| Type Parameter | Default type | Description |
+| ------ | ------ | ------ |
+| `TResponse` | `any` | Type of the metadata to be returned. |
 
 #### Parameters
 
-##### request
-
-[`UpdateEntityRequest`](../wiki/Interface.UpdateEntityRequest)
-
-An object that represents all possible options for a current request.
+| Parameter | Type | Description |
+| ------ | ------ | ------ |
+| `request` | [`UpdateEntityRequest`](../wiki/Interface.UpdateEntityRequest) | An object that represents all possible options for a current request. |
 
 #### Returns
 
@@ -1221,19 +963,15 @@ Sends an asynchronous request to update a Global Option Set.
 
 #### Type Parameters
 
-##### TResponse
-
-`TResponse` = `any`
-
-Type of the metadata to be returned.
+| Type Parameter | Default type | Description |
+| ------ | ------ | ------ |
+| `TResponse` | `any` | Type of the metadata to be returned. |
 
 #### Parameters
 
-##### request
-
-[`UpdateGlobalOptionSetRequest`](../wiki/Interface.UpdateGlobalOptionSetRequest)
-
-An object that represents all possible options for a current request.
+| Parameter | Type | Description |
+| ------ | ------ | ------ |
+| `request` | [`UpdateGlobalOptionSetRequest`](../wiki/Interface.UpdateGlobalOptionSetRequest) | An object that represents all possible options for a current request. |
 
 #### Returns
 
@@ -1251,19 +989,15 @@ Sends an asynchronous request to update a relationship definition.
 
 #### Type Parameters
 
-##### TResponse
-
-`TResponse` = `any`
-
-Type of the metadata to be returned.
+| Type Parameter | Default type | Description |
+| ------ | ------ | ------ |
+| `TResponse` | `any` | Type of the metadata to be returned. |
 
 #### Parameters
 
-##### request
-
-[`UpdateRelationshipRequest`](../wiki/Interface.UpdateRelationshipRequest)
-
-An object that represents all possible options for a current request.
+| Parameter | Type | Description |
+| ------ | ------ | ------ |
+| `request` | [`UpdateRelationshipRequest`](../wiki/Interface.UpdateRelationshipRequest) | An object that represents all possible options for a current request. |
 
 #### Returns
 
@@ -1281,19 +1015,15 @@ Sends an asynchronous request to update a single value in the record.
 
 #### Type Parameters
 
-##### TResponse
-
-`TResponse` = `any`
-
-Type of the response to be returned.
+| Type Parameter | Default type | Description |
+| ------ | ------ | ------ |
+| `TResponse` | `any` | Type of the response to be returned. |
 
 #### Parameters
 
-##### request
-
-[`UpdateSinglePropertyRequest`](../wiki/Interface.UpdateSinglePropertyRequest)
-
-An object that represents all possible options for a current request.
+| Parameter | Type | Description |
+| ------ | ------ | ------ |
+| `request` | [`UpdateSinglePropertyRequest`](../wiki/Interface.UpdateSinglePropertyRequest) | An object that represents all possible options for a current request. |
 
 #### Returns
 
@@ -1311,11 +1041,9 @@ Upload file to a File Attribute
 
 #### Parameters
 
-##### request
-
-[`UploadRequest`](../wiki/Interface.UploadRequest)
-
-An object that represents all possible options for a current request.
+| Parameter | Type | Description |
+| ------ | ------ | ------ |
+| `request` | [`UploadRequest`](../wiki/Interface.UploadRequest) | An object that represents all possible options for a current request. |
 
 #### Returns
 
@@ -1331,25 +1059,16 @@ Sends an asynchronous request to upsert a record.
 
 #### Type Parameters
 
-##### TData
-
-`TData` = `any`
-
-Type of the data to be created.
-
-##### TResponse
-
-`TResponse` = `TData`
-
-Type of the response to be returned.
+| Type Parameter | Default type | Description |
+| ------ | ------ | ------ |
+| `TData` | `any` | Type of the data to be created. |
+| `TResponse` | `TData` | Type of the response to be returned. |
 
 #### Parameters
 
-##### request
-
-[`UpsertRequest`](../wiki/Interface.UpsertRequest)\<`TData`\>
-
-An object that represents all possible options for a current request.
+| Parameter | Type | Description |
+| ------ | ------ | ------ |
+| `request` | [`UpsertRequest`](../wiki/Interface.UpsertRequest)\<`TData`\> | An object that represents all possible options for a current request. |
 
 #### Returns
 

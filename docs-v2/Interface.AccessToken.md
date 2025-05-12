@@ -4,8 +4,6 @@
 
 ## Properties
 
-### accessToken
-
-> **accessToken**: `string`
-
-Access Token
+| Property | Type | Description |
+| ------ | ------ | ------ |
+| <a id="accesstoken"></a> `accessToken` | `string` | Access Token |

@@ -6,16 +6,7 @@
 
 ## Properties
 
-### backgroundOperationId
-
-> **backgroundOperationId**: `string`
-
-The ID of the background operation.
-
-***
-
-### location
-
-> **location**: `string`
-
-Location URL of the background operation.
+| Property | Type | Description |
+| ------ | ------ | ------ |
+| <a id="backgroundoperationid"></a> `backgroundOperationId` | `string` | The ID of the background operation. |
+| <a id="location"></a> `location` | `string` | Location URL of the background operation. |

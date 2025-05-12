@@ -4,24 +4,8 @@
 
 ## Properties
 
-### data
-
-> **data**: `Uint8Array`\<`ArrayBufferLike`\> \| `Buffer`\<`ArrayBufferLike`\>
-
-File Data
-
-***
-
-### fileName
-
-> **fileName**: `string`
-
-The name of the file
-
-***
-
-### fileSize
-
-> **fileSize**: `number`
-
-File size
+| Property | Type | Description |
+| ------ | ------ | ------ |
+| <a id="data"></a> `data` | `Uint8Array`\<`ArrayBufferLike`\> \| `Buffer`\<`ArrayBufferLike`\> | File Data |
+| <a id="filename"></a> `fileName` | `string` | The name of the file |
+| <a id="filesize"></a> `fileSize` | `number` | File size |

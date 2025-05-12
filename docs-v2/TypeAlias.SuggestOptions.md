@@ -6,8 +6,6 @@
 
 ## Type declaration
 
-### advancedSuggestEnabled?
-
-> `optional` **advancedSuggestEnabled**: `boolean`
-
-Enables advanced suggestions for the search query. The default is false.
+| Name | Type | Description |
+| ------ | ------ | ------ |
+| `advancedSuggestEnabled?` | `boolean` | Enables advanced suggestions for the search query. The default is false. |

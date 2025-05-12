@@ -8,46 +8,15 @@
 
 ## Type Parameters
 
-### T
-
-`T`
+| Type Parameter |
+| ------ |
+| `T` |
 
 ## Properties
 
-### oDataContext?
-
-> `optional` **oDataContext**: `string`
-
-#### Inherited from
-
-[`MultipleResponse`](../wiki/callbacks-DynamicsWebApi.Interface.MultipleResponse).[`oDataContext`](../wiki/callbacks-DynamicsWebApi.Interface.MultipleResponse#odatacontext)
-
-***
-
-### oDataCount?
-
-> `optional` **oDataCount**: `number`
-
-#### Inherited from
-
-[`MultipleResponse`](../wiki/callbacks-DynamicsWebApi.Interface.MultipleResponse).[`oDataCount`](../wiki/callbacks-DynamicsWebApi.Interface.MultipleResponse#odatacount)
-
-***
-
-### oDataDeltaLink?
-
-> `optional` **oDataDeltaLink**: `string`
-
-@odata.deltaLink value
-
-***
-
-### value?
-
-> `optional` **value**: `T`[]
-
-Multiple respone entities
-
-#### Inherited from
-
-[`MultipleResponse`](../wiki/callbacks-DynamicsWebApi.Interface.MultipleResponse).[`value`](../wiki/callbacks-DynamicsWebApi.Interface.MultipleResponse#value)
+| Property | Type | Description | Inherited from |
+| ------ | ------ | ------ | ------ |
+| <a id="odatacontext"></a> `oDataContext?` | `string` | - | [`MultipleResponse`](../wiki/callbacks-DynamicsWebApi.Interface.MultipleResponse).[`oDataContext`](../wiki/callbacks-DynamicsWebApi.Interface.MultipleResponse#odatacontext) |
+| <a id="odatacount"></a> `oDataCount?` | `number` | - | [`MultipleResponse`](../wiki/callbacks-DynamicsWebApi.Interface.MultipleResponse).[`oDataCount`](../wiki/callbacks-DynamicsWebApi.Interface.MultipleResponse#odatacount) |
+| <a id="odatadeltalink"></a> `oDataDeltaLink?` | `string` | @odata.deltaLink value | - |
+| <a id="value"></a> `value?` | `T`[] | Multiple respone entities | [`MultipleResponse`](../wiki/callbacks-DynamicsWebApi.Interface.MultipleResponse).[`value`](../wiki/callbacks-DynamicsWebApi.Interface.MultipleResponse#value) |

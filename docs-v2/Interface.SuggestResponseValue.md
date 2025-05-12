@@ -4,46 +4,15 @@
 
 ## Type Parameters
 
-### TDocument
-
-`TDocument` = `any`
+| Type Parameter | Default type |
+| ------ | ------ |
+| `TDocument` | `any` |
 
 ## Properties
 
-### ~~document~~
-
-> **document**: `TDocument`
-
-The document.
-
-#### Deprecated
-
-Use "Document" instead.
-
-***
-
-### Document
-
-> **Document**: `TDocument`
-
-The document.
-
-***
-
-### ~~text~~
-
-> **text**: `string`
-
-Provides the suggested text.
-
-#### Deprecated
-
-Use "Text" instead.
-
-***
-
-### Text
-
-> **Text**: `string`
-
-Provides the suggested text.
+| Property | Type | Description |
+| ------ | ------ | ------ |
+| <a id="document"></a> ~~`document`~~ | `TDocument` | The document. **Deprecated** Use "Document" instead. |
+| <a id="document-1"></a> `Document` | `TDocument` | The document. |
+| <a id="text"></a> ~~`text`~~ | `string` | Provides the suggested text. **Deprecated** Use "Text" instead. |
+| <a id="text-1"></a> `Text` | `string` | Provides the suggested text. |

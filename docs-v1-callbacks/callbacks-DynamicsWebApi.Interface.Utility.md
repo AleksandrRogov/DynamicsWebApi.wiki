@@ -13,11 +13,9 @@ The returned collection name can be null.
 
 #### Parameters
 
-##### entityName
-
-`string`
-
-entity name
+| Parameter | Type | Description |
+| ------ | ------ | ------ |
+| `entityName` | `string` | entity name |
 
 #### Returns
 
